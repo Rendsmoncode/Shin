@@ -397,7 +397,7 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 
 ✅ Décidé (Ayoub, 28/11) : une carte par attaque spéciale, nom de l'attaque dans une bande façon Dokkan Battle, styles variés. Les noms ci-dessous sont des **propositions de Claude** : c'est Ayoub qui choisit les noms. Chaque image est une génération payante (accord d'Ayoub pour chacune).
 
-✅ **Principe (Ayoub, 28/11)** : pas de détail historique ni de style d'art par époque. Chaque personnage a **un pouvoir** (un élément ou un thème), comme s'il attaquait avec ce pouvoir. Le personnage est en pleine action, entouré d'un grand effet coloré qui représente le pouvoir (inspiration : les dessins aux feutres « Blox Fruits » de JessV25Art envoyés par Ayoub : feu, foudre, gravité, glace…). On s'inspire de l'esprit, on ne copie pas ses dessins. La variété vient des pouvoirs et des couleurs.
+✅ **Principe (Ayoub, 28/11)** : pas de détail historique ni de style d'art par époque. Chaque personnage a **un pouvoir** (un élément ou un thème), comme s'il attaquait avec ce pouvoir. ✅ **Le personnage au centre est un vrai personnage, en couleur, dessiné en style manga seinen** (ressemblant à la vraie figure historique, pas une silhouette), en pleine action, entouré d'un grand effet coloré qui représente le pouvoir (inspiration : les dessins aux feutres « Blox Fruits » de JessV25Art envoyés par Ayoub : feu, foudre, gravité, glace…). On s'inspire de l'esprit, on ne copie pas ses dessins. La variété vient des pouvoirs et des couleurs.
 
 | Personnage | Pouvoir | Couleurs |
 |---|---|---|
