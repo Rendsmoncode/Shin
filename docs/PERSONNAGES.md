@@ -409,8 +409,8 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 | Musashi | 💡 Le Vide (le dernier de ses « cinq anneaux ») | noir, blanc |
 | Sasaki Kojirō | 💡 Vent tranchant, hirondelles | bleu ciel, blanc |
 | Alexandre le Grand | 💡 Foudre (fils de Zeus selon sa légende) | or, bleu électrique |
-| Gengis Khan | 💡 Quelque chose de démesuré (Ayoub) : le ciel s'ouvre en orage et une horde fantôme de cavaliers à perte de vue charge à travers le ciel derrière lui | or, violet d'orage |
-| Hannibal | 💡 L'enfer (pas la glace, Ayoub) : éléphants de feu surgissant des flammes, Rome en feu au loin | rouge, orange, noir |
+| Gengis Khan | à réfléchir : il en faut encore plus que la horde fantôme dans le ciel (Ayoub). 💡 Pistes : il se dresse au-dessus du monde entier vu de l'espace, sa horde déferle sur les continents comme une marée ; ou le Ciel éternel (Tengri) se déchire et une cascade de cavaliers géants tombe du ciel sur la terre | or, bleu du Ciel éternel |
+| Hannibal | ✅ L'enfer : flammes infernales, Rome en feu au loin (les éléphants : à voir) | rouge, orange, noir |
 | Napoléon | 💡 Le tonnerre des canons | orange, fumée |
 | César | 💡 L'aigle d'or | or, pourpre |
 | Ouki | 💡 L'oiseau millénaire (oiseau de lumière) | bleu, blanc |
@@ -424,8 +424,8 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 | Yi Sun-sin | ✅ La mer, vagues | bleu profond |
 | Hulagu | 💡 L'encre noire (le Tigre noirci par les livres de Bagdad) | noir |
 | Sun Tzu | 💡 Brouillard, illusions | gris, vert pâle |
-| Bruce Lee | ✅ Une vraie image de lui (même remarque sur le droit à l'image) | — |
-| Muhammad Ali | ✅ Une vraie image de lui (attention : droit à l'image, voir avec ses ayants droit avant la sortie) | — |
+| Bruce Lee | ✅ Une vraie image de lui | — |
+| Muhammad Ali | ✅ Une vraie image de lui (jeu privé, entre amis : pas de souci de droits) | — |
 | Richard Cœur de Lion | ✅ Les croisés | blanc, rouge (croix) |
 | Ragnar | ✅ La glace et l'univers viking | bleu glacier, gris |
 | Vercingétorix | 💡 La terre, le rocher | brun, vert |
