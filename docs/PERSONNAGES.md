@@ -409,7 +409,7 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 | Musashi | 💡 Le Vide (le dernier de ses « cinq anneaux ») | noir, blanc |
 | Sasaki Kojirō | 💡 Vent tranchant, hirondelles | bleu ciel, blanc |
 | Alexandre le Grand | 💡 Foudre (fils de Zeus selon sa légende) | or, bleu électrique |
-| Gengis Khan | à réfléchir : il en faut encore plus que la horde fantôme dans le ciel (Ayoub). 💡 Pistes : il se dresse au-dessus du monde entier vu de l'espace, sa horde déferle sur les continents comme une marée ; ou le Ciel éternel (Tengri) se déchire et une cascade de cavaliers géants tombe du ciel sur la terre | or, bleu du Ciel éternel |
+| Gengis Khan | ✅ Le Ciel éternel se déchire : derrière lui, un Gengis Khan géant fait de nuages d'orage, grand comme le ciel, lève son sabre, et une cascade de cavaliers géants tombe du ciel sur la terre qui se fissure | or, bleu du Ciel éternel, éclairs |
 | Hannibal | ✅ L'enfer : flammes infernales, Rome en feu au loin (les éléphants : à voir) | rouge, orange, noir |
 | Napoléon | 💡 Le tonnerre des canons | orange, fumée |
 | César | 💡 L'aigle d'or | or, pourpre |
