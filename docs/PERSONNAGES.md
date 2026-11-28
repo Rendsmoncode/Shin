@@ -402,7 +402,7 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 | Personnage | Pouvoir | Couleurs |
 |---|---|---|
 | Vlad III | ✅ Vampire (Dracula) : chauves-souris, sang | rouge sang, noir |
-| Jeanne d'Arc | ✅ Lumière | blanc, or |
+| Jeanne d'Arc | ✅ Lumière, dans un style vitrail | blanc, or, couleurs de vitrail |
 | Jan Žižka | ✅ Feu noir | noir, braises rouges |
 | Bai Qi | ✅ La mort : fosse, squelettes, ambiance lugubre | noir, gris os, rouge sombre |
 | Saladin | à réfléchir (💡 soleil brûlant, ou sable du désert) | — |
