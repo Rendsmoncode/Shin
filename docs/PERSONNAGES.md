@@ -397,14 +397,14 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 
 ✅ Décidé (Ayoub, 28/11) : une carte par attaque spéciale, nom de l'attaque dans une bande façon Dokkan Battle, styles variés. Les noms ci-dessous sont des **propositions de Claude** : c'est Ayoub qui choisit les noms. Chaque image est une génération payante (accord d'Ayoub pour chacune).
 
-✅ **Principe (Ayoub, 28/11)** : pas de détail historique ni de style d'art par époque. Chaque personnage a **un pouvoir** (un élément ou un thème), comme s'il attaquait avec ce pouvoir. ✅ **Le personnage au centre est un vrai personnage, en couleur, dessiné en style manga seinen** (ressemblant à la vraie figure historique, pas une silhouette), en pleine action, entouré d'un grand effet coloré qui représente le pouvoir (inspiration : les dessins aux feutres « Blox Fruits » de JessV25Art envoyés par Ayoub : feu, foudre, gravité, glace…). On s'inspire de l'esprit, on ne copie pas ses dessins. La variété vient des pouvoirs et des couleurs.
+✅ **Principe (Ayoub, 28/11)** : pas de détail historique ni de style d'art par époque. Chaque personnage a **un pouvoir** (un élément ou un thème), comme s'il attaquait avec ce pouvoir. ✅ **Pose (Ayoub, 28/11)** : le personnage est **statique**, ou saisi sur un **coup net et défini** (l'épée déjà abattue ou sur le point de s'abattre), jamais en plein mouvement flou. Pour une attaque qui n'est pas un coup (Bai Qi et la fosse), il est immobile et on doit **lire sa décision et son caractère** : prestance, supériorité, côté sombre. ✅ **Le personnage au centre est un vrai personnage, en couleur, dessiné en style manga seinen** (ressemblant à la vraie figure historique, pas une silhouette), en pleine action, entouré d'un grand effet coloré qui représente le pouvoir (inspiration : les dessins aux feutres « Blox Fruits » de JessV25Art envoyés par Ayoub : feu, foudre, gravité, glace…). On s'inspire de l'esprit, on ne copie pas ses dessins. La variété vient des pouvoirs et des couleurs.
 
 | Personnage | Pouvoir | Couleurs |
 |---|---|---|
-| Vlad III | ✅ Vampire (Dracula) : chauves-souris, sang | rouge sang, noir |
+| Vlad III | ✅ Le sang (pas Dracula : c'est Vlad III, l'homme). Des gens empalés autour de lui, obligatoire. On doit voir sa folie | rouge sang, noir |
 | Jeanne d'Arc | ✅ Lumière, dans un style vitrail | blanc, or, couleurs de vitrail |
 | Jan Žižka | ✅ Feu noir | noir, braises rouges |
-| Bai Qi | ✅ La mort : fosse, squelettes, ambiance lugubre | noir, gris os, rouge sombre |
+| Bai Qi | ✅ La mort : immobile au bord de la fosse, on le voit décider d'enterrer 400 000 hommes vivants. Prestance, il se pense très au-dessus des autres, côté presque blasphématoire | noir, gris os, rouge sombre |
 | Saladin | à réfléchir (💡 soleil brûlant, ou sable du désert) | — |
 | Musashi | 💡 Le Vide (le dernier de ses « cinq anneaux ») | noir, blanc |
 | Sasaki Kojirō | 💡 Vent tranchant, hirondelles | bleu ciel, blanc |
