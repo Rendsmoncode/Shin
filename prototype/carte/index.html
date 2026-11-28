@@ -74,6 +74,8 @@ const JOUEURS=[
 ];
 // Positions de secours (longitude, latitude) si un quartier n'est pas nommé dans OpenStreetMap : approximatives, à vérifier
 const SECOURS={'les passons':[5.5935,43.2905],'pin vert':[5.5855,43.3045]};
+// Lieux de l'histoire (approximatifs, à vérifier) : le centre-ville ravagé par Attila (autour de l'hôtel de ville), le sommet du Garlaban
+const CENTRE_VILLE=[5.5704,43.2927],RAYON_CENTRE=350,GARLABAN=[5.5522,43.3350];
 const VILLES_JEU=['Aubagne'];                  // découpées en quartiers
 const VILLES_HORS_JEU=['La Penne-sur-Huveaune'];  // affichées, pas encore dans le jeu
 const RAYON_MAX=700;                           // un quartier ne s'étend pas à plus de 700 m de son centre (au-delà : collines sans habitants)
@@ -155,9 +157,12 @@ if(!zoneVal){const p=lieux.find(p=>norm(p.nom)==='la valentine');if(p)zoneVal=ce
 let zone=communes['Aubagne']||zoneVal;
 if(communes['Aubagne']&&zoneVal){try{zone=turf.union(communes['Aubagne'],zoneVal)||zone;}catch(e){}}
 const quartiers=[];
+// le centre-ville : un quartier commun, hors des secteurs, tenu par Attila (les trois l'attaquent ensemble)
+const [ccx,ccz]=(()=>{const p=lieux.find(p=>norm(p.nom)==='centre ville');return p?[p.x,p.z]:ll2xz(...CENTRE_VILLE);})();
+const zoneCentre=cercle(ccx,ccz,RAYON_CENTRE);
 if(zone){
   const BH=V.champsBat.length,pts=[];
-  for(const b of V.batiments){let x=0,z=0;const n=(b.length-BH)/2;if(!n)continue;for(let i=0;i<n;i++){x+=b[BH+2*i];z+=b[BH+1+2*i];}x/=n;z/=n;if(turf.booleanPointInPolygon([x,z],zone))pts.push([x,z]);}
+  for(const b of V.batiments){let x=0,z=0;const n=(b.length-BH)/2;if(!n)continue;for(let i=0;i<n;i++){x+=b[BH+2*i];z+=b[BH+1+2*i];}x/=n;z/=n;if(Math.hypot(x-ccx,z-ccz)>RAYON_CENTRE&&turf.booleanPointInPolygon([x,z],zone))pts.push([x,z]);}
   const departs=JOUEURS.map(j=>{const p=lieux.find(p=>norm(p.nom)===norm(j.quartier));
     if(p)return [p.x,p.z];const f=norm(j.quartier)==='la valentine'&&zoneVal;return f?turf.centroid(f).geometry.coordinates:turf.centroid(zone).geometry.coordinates;});
   const res=ShinDecoupage.decouper(pts,departs,d3.Delaunay);
@@ -167,7 +172,7 @@ if(zone){
     const ordre=res.centres.map((c,i)=>i).sort((a,b)=>res.rang[a]-res.rang[b]);
     for(const i of ordre){
       const cell=vor.cellPolygon(i);if(!cell)continue;const [cx,cz]=res.centres[i];
-      let g=null;try{g=turf.intersect(turf.polygon([cell]),zone);if(g)g=turf.intersect(g,cercle(cx,cz,RAYON_MAX));}catch(e){g=null;}
+      let g=null;try{g=turf.intersect(turf.polygon([cell]),zone);if(g)g=turf.intersect(g,cercle(cx,cz,RAYON_MAX));if(g)g=turf.difference(g,zoneCentre);}catch(e){g=null;}
       if(!g)continue;
       const jo=JOUEURS[res.secteur[i]],r=res.rang[i];
       let nom=jo.quartier;
@@ -178,6 +183,8 @@ if(zone){
       const enVal=zoneVal&&turf.booleanPointInPolygon([cx,cz],zoneVal);
       quartiers.push({nom,ville:enVal?'Marseille (11ᵉ)':'Aubagne',geo:g.geometry,secteur:jo,rang:r,owner:r===1?jo:null,adv:ShinDecoupage.adversaire(r,jo.nom)});
     }
+    let gc=null;try{gc=turf.intersect(zoneCentre,zone);}catch(e){}
+    if(gc)quartiers.push({nom:'Centre-ville',ville:'Aubagne',geo:gc.geometry,commun:true,adv:ShinDecoupage.ATTILA});
   }
 }
 quartiers.forEach(q=>{q.rings=ringsOf(q.geo);
@@ -898,13 +905,14 @@ function label(text,x,z,lift,size,color){
 }
 const qLabels=[],vLabels=[];
 for(const q of quartiers){
-  q.border=q.owner?curtain(q.rings,q.owner.couleur,40,.75):curtain(q.rings,q.secteur?q.secteur.couleur:'#fff4dc',14,.45);
+  q.border=q.commun?curtain(q.rings,'#e3b54a',30,.6):q.owner?curtain(q.rings,q.owner.couleur,40,.75):curtain(q.rings,q.secteur?q.secteur.couleur:'#fff4dc',14,.45);
   const p=turf.pointOnFeature(q.feature).geometry.coordinates;q.c=p;
-  qLabels.push(label(q.owner?`${q.nom} · ${q.owner.nom}`:`${q.rang} · ${q.nom}`,p[0],p[1],30,q.owner?46:36,q.owner?'#fff':'#f3ead2'));
+  qLabels.push(label(q.commun?`${q.nom} · Attila`:q.owner?`${q.nom} · ${q.owner.nom}`:`${q.rang} · ${q.nom}`,p[0],p[1],30,q.owner?46:36,q.owner?'#fff':'#f3ead2'));
 }
 for(const v of VILLES_JEU.concat(VILLES_HORS_JEU)){const f=communes[v];if(!f)continue;
   curtain(ringsOf(f.geometry),VILLES_JEU.includes(v)?'#f3e6c4':'#9a968c',VILLES_JEU.includes(v)?70:30,.55);
   const c=turf.centroid(f).geometry.coordinates;vLabels.push(label(VILLES_JEU.includes(v)?v:v+' (pas encore en jeu)',c[0],c[1],200,VILLES_JEU.includes(v)?72:48,'#f3e6c4'));}
+{const [x,z]=ll2xz(...GARLABAN);vLabels.push(label('Le Garlaban (s\'ouvre après la 1ʳᵉ guerre)',x,z,200,48,'#f3e6c4'));}
 {const q=quartiers.find(q=>q.nom==='La Valentine');if(q)vLabels.push(label('Marseille',q.c[0]-600,q.c[1]-500,200,64,'#f3e6c4'));}
 
 // ---------- vues ----------
@@ -940,6 +948,9 @@ function montrer(q){
   const add=h=>{const s=document.createElement('span');s.innerHTML=h;info.appendChild(s);};
   add(`<span class="k">Ville :</span> ${q.ville}`);
   add(`<span class="k">Superficie :</span> ${(q.area/1e6).toFixed(2).replace('.',',')} km² · ${nb} bâtiments`);
+  if(q.commun){add('<span class="k">Quartier commun</span> (hors des secteurs) : ravagé par Attila le jour de la faille');
+    add(`<span class="k">Adversaire :</span> ${q.adv.nom} (difficulté ${q.adv.diff}) · ${q.adv.soldats} hommes`);
+    add(`<span class="k">Quand :</span> les trois joueurs l'attaquent ensemble quand ils ont ${ShinDecoupage.PORTES[0].n} quartiers (${ShinDecoupage.PORTES[0].n*ShinDecoupage.SOLDATS} soldats chacun). Ensuite, c'est le point de rencontre des trois.`);}
   if(q.secteur)add(`<span class="k">Secteur de</span> ${q.secteur.nom} · quartier n° ${q.rang} sur ${ShinDecoupage.PAR_JOUEUR}`);
   if(q.owner)add(`<span class="k">Roi :</span> ${q.owner.nom} (capitale)`);
   else if(q.adv)add(`<span class="k">Adversaire :</span> ${q.adv.nom} (${q.adv.texte}, difficulté ${q.adv.diff}) · environ ${q.adv.soldats} hommes`);
