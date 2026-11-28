@@ -122,6 +122,10 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 - Xerxès Iᵉʳ (Perse, Vᵉ siècle av. J.-C.), « Le Roi des rois »
   - Tyran du lore (difficulté 8) : rareté Légendaire selon sa difficulté (26/11).
 
+- Cléopâtre (Égypte, Iᵉʳ siècle av. J.-C.), « La Reine des rois » (titre que lui donne Marc Antoine en 34 av. J.-C.)
+  - Exception à la règle « pas de pharaons », décidée par Ayoub.
+  - Lore : dernière reine de l'Égypte des pharaons. Elle parle une dizaine de langues ; pour rencontrer César en secret, elle se fait porter dans son palais cachée dans un sac. Elle séduit les deux hommes les plus puissants de Rome, César puis Marc Antoine, pour sauver son royaume. Vaincue à Actium (31 av. J.-C.), elle se donne la mort plutôt que d'être exhibée à Rome (selon la légende, mordue par un serpent). Liens : César.
+
 ## Généraux épiques
 
 - Abd el-Krim (Maroc, XXᵉ siècle), « L'Émir du Rif »
