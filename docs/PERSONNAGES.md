@@ -409,25 +409,25 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 | Musashi | 💡 Le Vide (le dernier de ses « cinq anneaux ») | noir, blanc |
 | Sasaki Kojirō | 💡 Vent tranchant, hirondelles | bleu ciel, blanc |
 | Alexandre le Grand | 💡 Foudre (fils de Zeus selon sa légende) | or, bleu électrique |
-| Gengis Khan | 💡 Orage (le Ciel éternel des Mongols) | gris, violet |
-| Hannibal | 💡 Glace (la traversée des Alpes) | bleu glacier |
+| Gengis Khan | 💡 Quelque chose de démesuré (Ayoub) : le ciel s'ouvre en orage et une horde fantôme de cavaliers à perte de vue charge à travers le ciel derrière lui | or, violet d'orage |
+| Hannibal | 💡 L'enfer (pas la glace, Ayoub) : éléphants de feu surgissant des flammes, Rome en feu au loin | rouge, orange, noir |
 | Napoléon | 💡 Le tonnerre des canons | orange, fumée |
 | César | 💡 L'aigle d'or | or, pourpre |
 | Ouki | 💡 L'oiseau millénaire (oiseau de lumière) | bleu, blanc |
 | Khalid ibn al-Walid | 💡 L'épée de Dieu : lame de lumière | or |
 | Achille | 💡 La rage | rouge |
 | Guan Yu | 💡 Dragon vert | vert jade |
-| Lü Bu | 💡 Démon rouge | rouge, noir |
+| Lü Bu | ✅ Exception : juste une aura autour de lui, rien ne peut le représenter tant il était puissant | noir et rouge lugubre (ou autre couleur) |
 | Attila | 💡 Le fléau : cendres, nuée | gris, vert maladif |
 | Tamerlan | 💡 Le fer (Timur veut dire « fer ») : métal en fusion | orange, acier |
 | Oda Nobunaga | 💡 Flammes du Roi démon | violet, rouge |
-| Yi Sun-sin | 💡 La mer, vagues | bleu profond |
+| Yi Sun-sin | ✅ La mer, vagues | bleu profond |
 | Hulagu | 💡 L'encre noire (le Tigre noirci par les livres de Bagdad) | noir |
 | Sun Tzu | 💡 Brouillard, illusions | gris, vert pâle |
-| Bruce Lee | 💡 L'eau (« Be water ») | bleu |
-| Muhammad Ali | 💡 Papillon et abeille (« vole comme le papillon, pique comme l'abeille ») | jaune, noir |
-| Richard Cœur de Lion | 💡 Le lion | or, rouge |
-| Ragnar | 💡 Corbeaux d'Odin | noir, bleu nuit |
+| Bruce Lee | ✅ Une vraie image de lui (même remarque sur le droit à l'image) | — |
+| Muhammad Ali | ✅ Une vraie image de lui (attention : droit à l'image, voir avec ses ayants droit avant la sortie) | — |
+| Richard Cœur de Lion | ✅ Les croisés | blanc, rouge (croix) |
+| Ragnar | ✅ La glace et l'univers viking | bleu glacier, gris |
 | Vercingétorix | 💡 La terre, le rocher | brun, vert |
 
 Les autres personnages : même méthode, à proposer au fur et à mesure.
