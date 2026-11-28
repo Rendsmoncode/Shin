@@ -20,7 +20,7 @@ Liste de travail des personnages du gacha. Stats et aptitudes à définir ensemb
 - ✅ Une animation d'obtention pour chacun des 7 Grands Généraux Sous les Cieux et des 2 généraux cachés.
 - ✅ Une animation d'obtention aussi pour les guerriers mystiques.
 - Pas d'animation propre à chaque personnage pour les attaques spéciales.
-- ✅ **Carte d'attaque spéciale** (Ayoub, 28/11) : à chaque attaque spéciale, une image façon carte apparaît à l'écran (le personnage en pleine attaque), avec le nom de l'attaque dans une **bande** en travers, comme dans Dokkan Battle. **Toutes** les attaques spéciales en ont une. Les **styles sont variés** (pas seulement du dessin) : chaque style colle à l'histoire du personnage. Détail plus bas : « Cartes d'attaque spéciale ».
+- ✅ **Carte d'attaque spéciale** (Ayoub, 28/11) : à chaque attaque spéciale, une image façon carte apparaît à l'écran (le personnage en pleine attaque), avec le nom de l'attaque dans une **bande** en travers, comme dans Dokkan Battle. **Toutes** les attaques spéciales en ont une. Chaque personnage attaque avec **un pouvoir** (lumière, feu noir, vampire…) tiré de son histoire ou de sa légende. Détail plus bas : « Cartes d'attaque spéciale ».
 - 💡 Voix du narrateur (à décider après l'écriture du lore) : une voix de synthèse sous licence (ElevenLabs), dans l'esprit d'un narrateur épique. Pas d'imitation de la voix d'un vrai comédien sans son accord.
 
 ## Identité visuelle des personnages
@@ -397,38 +397,37 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 
 ✅ Décidé (Ayoub, 28/11) : une carte par attaque spéciale, nom de l'attaque dans une bande façon Dokkan Battle, styles variés. Les noms ci-dessous sont des **propositions de Claude** : c'est Ayoub qui choisit les noms. Chaque image est une génération payante (accord d'Ayoub pour chacune).
 
-**Styles proposés (💡)** : feutres sur papier ; encre japonaise au pinceau (sumi-e) ; estampe japonaise (ukiyo-e) ; peinture chinoise sur rouleau ; miniature persane ou ottomane ; céramique grecque (figures noires sur fond orange) ; mosaïque ou fresque romaine ; vitrail ; tapisserie de Bayeux ; gravure noire façon Gustave Doré ; tableau d'histoire à l'huile ; manga noir et blanc ; affiche de propagande ; pop art ou affiche de boxe ; clair-obscur (fond noir, une seule lumière).
+✅ **Principe (Ayoub, 28/11)** : pas de détail historique ni de style d'art par époque. Chaque personnage a **un pouvoir** (un élément ou un thème), comme s'il attaquait avec ce pouvoir. Le personnage est en pleine action, entouré d'un grand effet coloré qui représente le pouvoir (inspiration : les dessins aux feutres « Blox Fruits » de JessV25Art envoyés par Ayoub : feu, foudre, gravité, glace…). On s'inspire de l'esprit, on ne copie pas ses dessins. La variété vient des pouvoirs et des couleurs.
 
-| Personnage | Nom proposé (💡) | Thème du visuel | Style |
-|---|---|---|---|
-| Bai Qi | « La Fosse de Changping » (idée d'Ayoub : « La Fosse du génocide ») | Une fosse immense, des squelettes à perte de vue, ciel rouge sombre, Bai Qi debout au bord. Rappel de Changping (260 av. J.-C.) : 400 000 soldats de Zhao enterrés vivants | Gravure noire façon Doré, touches de rouge |
-| Miyamoto Musashi | « Les Deux Cieux » | Ses deux sabres, un trait d'encre qui coupe l'image en deux | Encre japonaise, éclaboussure rouge |
-| Sasaki Kojirō | « Le Retour de l'hirondelle » (sa vraie botte, *Tsubame gaeshi*) | Hirondelles, la mer de Ganryūjima, le long sabre | Estampe japonaise |
-| Alexandre le Grand | « Droit sur Darius » | La charge à Gaugamèles, Bucéphale cabré | Céramique grecque, rehauts d'or |
-| Gengis Khan | « La Tempête de la steppe » | Un ciel noir de flèches au-dessus de la steppe | Miniature persane |
-| Hannibal Barca | « Les Éléphants des Alpes » | Éléphants dans la neige et le vent | Tableau d'histoire à l'huile |
-| Napoléon | (scène de Laffrey) | Il ouvre sa redingote face aux fusils, les soldats baissent les armes | Tableau d'histoire à l'huile |
-| Saladin | « Les Cornes de Hattin » | Soleil écrasant, herbes en feu, croisés assoiffés | Miniature, tons or et orange |
-| Ouki | « L'Oiseau millénaire » | Le guandao, un grand oiseau de lumière derrière lui | Manga noir et blanc |
-| César | « Alea jacta est » | La double ligne de siège d'Alésia, aigles romaines | Mosaïque romaine |
-| Khalid ibn al-Walid | « L'Épée de Dieu » | Tempête de sable dorée à Yarmouk, une lame de lumière | Calligraphie et sable doré |
-| Jan Žižka | « Le Feu sans lumière » | Noir total, seuls brillent les tirs des chariots | Clair-obscur |
-| Vercingétorix | « Le Rempart de la Gaule » | Gergovie, entrelacs gaulois | Gravure ou motifs celtes |
-| Jeanne d'Arc | « La Bannière » | Bannière levée, lumière qui traverse | Vitrail |
-| Achille | « La Colère d'Achille » | Le bouclier, la rage devant Troie | Céramique grecque |
-| Guan Yu | « Le Dragon vert sous la lune » | Le guandao, pleine lune | Peinture chinoise sur rouleau |
-| Lü Bu | « Le Lièvre rouge » | Son cheval rouge au galop, éclats rouges | Encre chinoise rouge et noir |
-| Benkei | « Mort debout » | Debout sur le pont, criblé de flèches, sans tomber | Estampe japonaise |
-| Ragnar, Thorfinn | à choisir | Drakkars, runes, mer grise | Tapisserie de Bayeux |
-| Bruce Lee, Muhammad Ali | à choisir | Mouvement saisi en plein vol | Pop art, affiche de boxe |
-| Vlad III | « La Forêt des pals » | Forêt de pals sous la lune | Gravure sur bois allemande (XVᵉ) |
-| Attila | « Le Fléau de Dieu » | Steppe brûlée, cavaliers sans fin | Gravure noire façon Doré |
-| Tamerlan | « Les Tours de crânes » | Tours de crânes devant une ville | Miniature persane sombre |
-| Hulagu | « Le Tigre noir d'encre » | Le Tigre noirci par les livres de Bagdad | Miniature persane |
-| Oda Nobunaga | « Le Roi démon » | Salves d'arquebuses, flammes | Encre japonaise rouge et noir |
-| Yi Sun-sin | « 13 contre 133 » | Bateaux-tortues dans une vague | Estampe japonaise ou coréenne |
-| Shaka Zulu | « La Corne du buffle » | La formation vue du ciel | Motifs et couleurs de terre |
-| Sun Tzu | « L'Art de la guerre » | Rouleau de bambou, armée en encre | Peinture chinoise sur rouleau |
-| Mehmed II | « Les Navires sur la colline » | Navires tirés sur terre, canon géant | Miniature ottomane |
+| Personnage | Pouvoir | Couleurs |
+|---|---|---|
+| Vlad III | ✅ Vampire (Dracula) : chauves-souris, sang | rouge sang, noir |
+| Jeanne d'Arc | ✅ Lumière | blanc, or |
+| Jan Žižka | ✅ Feu noir | noir, braises rouges |
+| Bai Qi | ✅ La mort : fosse, squelettes, ambiance lugubre | noir, gris os, rouge sombre |
+| Saladin | à réfléchir (💡 soleil brûlant, ou sable du désert) | — |
+| Musashi | 💡 Le Vide (le dernier de ses « cinq anneaux ») | noir, blanc |
+| Sasaki Kojirō | 💡 Vent tranchant, hirondelles | bleu ciel, blanc |
+| Alexandre le Grand | 💡 Foudre (fils de Zeus selon sa légende) | or, bleu électrique |
+| Gengis Khan | 💡 Orage (le Ciel éternel des Mongols) | gris, violet |
+| Hannibal | 💡 Glace (la traversée des Alpes) | bleu glacier |
+| Napoléon | 💡 Le tonnerre des canons | orange, fumée |
+| César | 💡 L'aigle d'or | or, pourpre |
+| Ouki | 💡 L'oiseau millénaire (oiseau de lumière) | bleu, blanc |
+| Khalid ibn al-Walid | 💡 L'épée de Dieu : lame de lumière | or |
+| Achille | 💡 La rage | rouge |
+| Guan Yu | 💡 Dragon vert | vert jade |
+| Lü Bu | 💡 Démon rouge | rouge, noir |
+| Attila | 💡 Le fléau : cendres, nuée | gris, vert maladif |
+| Tamerlan | 💡 Le fer (Timur veut dire « fer ») : métal en fusion | orange, acier |
+| Oda Nobunaga | 💡 Flammes du Roi démon | violet, rouge |
+| Yi Sun-sin | 💡 La mer, vagues | bleu profond |
+| Hulagu | 💡 L'encre noire (le Tigre noirci par les livres de Bagdad) | noir |
+| Sun Tzu | 💡 Brouillard, illusions | gris, vert pâle |
+| Bruce Lee | 💡 L'eau (« Be water ») | bleu |
+| Muhammad Ali | 💡 Papillon et abeille (« vole comme le papillon, pique comme l'abeille ») | jaune, noir |
+| Richard Cœur de Lion | 💡 Le lion | or, rouge |
+| Ragnar | 💡 Corbeaux d'Odin | noir, bleu nuit |
+| Vercingétorix | 💡 La terre, le rocher | brun, vert |
 
-Pour les autres personnages : même méthode (un moment célèbre de leur histoire + un style lié à leur époque ou leur pays), à proposer au fur et à mesure.
+Les autres personnages : même méthode, à proposer au fur et à mesure.
