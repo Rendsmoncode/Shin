@@ -21,7 +21,7 @@ const PORTES=[
 const TYRANS={12:['Dong Zhuo',4],14:['Hernán Cortés',5],15:['Francisco Pizarro',5],
   17:['Sylla',6],19:['Cao Cao',6],20:['Basile II',6],
   25:['Bai Qi',7],30:['Hulagu',7],35:['Oda Nobunaga',7],
-  38:['Tamerlan',8],42:['Xerxès',8],46:['Charlemagne',8],50:['Jules César',8],
+  38:['Tamerlan',8],42:['Nader Shah',8],46:['Charlemagne',8],50:['Jules César',8],
   51:['Alexandre le Grand',9],52:['Gengis Khan',9],53:['Napoléon',9],54:['Staline',9],55:['Hitler',9]};
 const ATTILA={nom:'Attila',type:'tyran',diff:4,soldats:2000,texte:'le premier tyran commun, battu à trois'};
 const ENNEMI_PERSO={Ayoub:'Kyou',Mathieu:'le colonel Morgan',Nico:'le Comte'};

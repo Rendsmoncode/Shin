@@ -89,7 +89,7 @@ Shin contre **Hou Ken** (8) · Koby contre **Kizaru** (8) · Guts contre **Grunb
 
 ## Tyrans ⚔️ (avant la 4ᵉ guerre)
 
-Tamerlan (8) et ses pyramides de crânes ; Xerxès (8), le roi des rois de Perse ; Charlemagne (8) et ses trente ans de guerre contre les Saxons ; **Jules César** (8).
+Tamerlan (8) et ses pyramides de crânes ; Nader Shah (8), le Shah de Perse qui a pillé Delhi et emporté le Trône du Paon ; Charlemagne (8) et ses trente ans de guerre contre les Saxons ; **Jules César** (8).
 
 ## 10. 4ᵉ guerre 🎬 (~5 000 soldats), la dernière avant la triade
 
@@ -137,7 +137,7 @@ Contre **Nostradamus** (10+). En plein combat, il révèle ce qu'est la pierre :
 | 8 | 🎬 2ᵉ guerre et sauveurs | 2 000+ | Rinko 6, Doflamingo 6, Rosine 6 ; Richard 7, Akainu 8, Vlad III 6 |
 | — | ⚔️ Tyrans | | Bai Qi 7, Hulagu 7, Oda Nobunaga 7 |
 | 9 | 🎬 3ᵉ guerre | ~3 500 | Hou Ken 8, Kizaru 8, Grunbeld 7 |
-| — | ⚔️ Tyrans | | Tamerlan 8, Xerxès 8, Charlemagne 8, César 8 |
+| — | ⚔️ Tyrans | | Tamerlan 8, Nader Shah 8, Charlemagne 8, César 8 |
 | 10 | 🎬 4ᵉ guerre | ~5 000 | Ri Boku 9, Akainu 9, Ganishka 9 |
 | — | ⚔️ Tyrans, les derniers | | Alexandre 9, Gengis Khan 9, Napoléon 9, puis Staline 9 et Hitler 9 |
 | 11 | 🎬 Vengeance contre la triade | ❓ | Qin Shi Huang, Imu, Griffith 10 |
@@ -151,7 +151,7 @@ Contre **Nostradamus** (10+). En plein combat, il révèle ce qu'est la pierre :
 | 1-2 | Un ennemi de quartier | Kyou, Morgan, le Comte |
 | 3-4 | Un vrai chef, il faut une stratégie | Attila, Mangoku, Dong Zhuo |
 | 5-6 | Un grand nom, un adversaire de guerre | Crocodile, Zodd, Cortés, Sylla, Basile II, Doflamingo, Rinko, Rosine, Vlad III |
-| 7-8 | Un des plus forts de son univers | Richard Cœur de Lion, Bai Qi, Hulagu, Oda Nobunaga, Hou Ken, Kizaru, Grunbeld, Tamerlan, Xerxès, Charlemagne, César |
+| 7-8 | Un des plus forts de son univers | Richard Cœur de Lion, Bai Qi, Hulagu, Oda Nobunaga, Hou Ken, Kizaru, Grunbeld, Tamerlan, Nader Shah, Charlemagne, César |
 | 9 | Le sommet avant la fin | Ri Boku, Akainu, Ganishka, Alexandre, Gengis Khan, Napoléon, Staline, Hitler |
 | 10 | Les grands méchants | Qin Shi Huang, Imu, Griffith |
 | 10+ | Le boss final | Nostradamus |
@@ -205,7 +205,7 @@ Le **palier du gacha** (les taux des coffres communs achetés avec les pièces) 
 | — | ⚔️ Tyran | Oda Nobunaga 7 | 500 pièces ; chance d'avoir le tyran 10 % + 5 coffres épiques | Épique |
 | 9 | 🎬 3ᵉ guerre | Hou Ken 8 · Kizaru 8 · Grunbeld 7 | XP + 500 pièces + 5 coffres épiques + 3 coffres légendaires | Épique |
 | — | ⚔️ Tyran | Tamerlan 8 | 500 pièces ; chance d'avoir le tyran 10 % + 5 coffres épiques | Épique |
-| — | ⚔️ Tyran | Xerxès 8 | 500 pièces ; chance d'avoir le tyran 10 % + 5 coffres épiques | Épique |
+| — | ⚔️ Tyran | Nader Shah 8 | 500 pièces ; chance d'avoir le tyran 10 % + 5 coffres épiques | Épique |
 | — | ⚔️ Tyran | Charlemagne 8 | 500 pièces ; chance d'avoir le tyran 10 % + 5 coffres épiques + 1 coffre légendaire | Épique |
 | — | ⚔️ Tyran | Jules César 8 | 500 pièces ; chance d'avoir le tyran 10 % + 5 coffres épiques + 1 coffre légendaire | Épique |
 | 10 | 🎬 4ᵉ guerre | Ri Boku 9 · Akainu 9 · Ganishka 9 | XP + 800 pièces ; palier 4 + 5 coffres épiques + 3 coffres légendaires + 1 coffre ultime | Légendaire |

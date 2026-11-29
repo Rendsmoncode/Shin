@@ -80,6 +80,7 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 - Shaka Zulu, « La Corne du Buffle »
 - Subötaï, « Le Chien de guerre »
 - Nader Shah, « Le Berger de la nation »
+  - 🔒 Tyran du mode histoire (quartier 42, difficulté 8, à la place de Xerxès) : jouable seulement une fois vaincu dans l'histoire.
 - Mehmed II, « Fatih, le Conquérant »
 - Toussaint Louverture, « Le Spartacus noir »
 - Ri Boku, « Le Dernier Rempart de Zhao »
@@ -129,8 +130,6 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 - Ménélik II, « Le Lion de Juda »
 - Minamoto no Yoshitsune (Japon, XIIᵉ siècle), « Le Cavalier de la falaise »
   - Lore : à Ichi-no-Tani (1184), il descend à cheval une falaise jugée infranchissable et prend l'ennemi à revers ; à Dan-no-ura (1185), il anéantit le clan Taira. Pourchassé par son propre frère, il se donne la mort pendant que Benkei meurt debout pour le protéger. Légende : il aurait survécu et serait devenu Gengis Khan. Lien : Benkei (son fidèle), Gengis Khan (la légende).
-- Xerxès Iᵉʳ (Perse, Vᵉ siècle av. J.-C.), « Le Roi des rois »
-  - Tyran du lore (difficulté 8) : rareté Légendaire selon sa difficulté (26/11).
 - Abd el-Krim (Maroc, XXᵉ siècle), « L'Émir du Rif »
   - Lore : en 1921, à la tête des tribus du Rif, il écrase l'armée espagnole à Anoual (plus de 8 000 soldats espagnols tués), l'un des pires désastres coloniaux de l'histoire. Ses méthodes de guérilla inspireront Mao et Hô Chi Minh. Il faut la France (maréchal Pétain) et l'Espagne réunies pour le vaincre en 1926.
 - Tariq ibn Ziyad (VIIIᵉ siècle), « La Montagne de Tariq » (Gibraltar vient de *Djebel Tariq*)
@@ -339,9 +338,9 @@ Raretés : rare et épique (environ 30 épiques). Les guerriers mystiques sont a
 | Sous les Cieux (5 / 2) | Alexandre le Grand, César, Gengis Khan, Hannibal Barca, Napoléon | Ouki, Saladin |
 | Généraux cachés (0 / 2) |  | Khalid ibn al-Walid, Jan Žižka |
 | Guerriers mystiques (7 / 11) | Achille, Cristiano Ronaldo, Hou Ken, Le Chevalier squelette, Lü Bu, Ragnar, Sasaki Kojirō | Benkei, Bruce Lee, Guan Yu, Jeanne d'Arc, Kyoukai, Lionel Messi, Livaï, Miyamoto Musashi, Muhammad Ali, Thorfinn, Vercingétorix |
-| Généraux légendaires (17 / 10) | Attila, Bai Qi, Cao Cao, Hulagu, Kanki, Mehmed II, Minamoto no Yoshitsune, Nader Shah, Oda Nobunaga, Ousen, Richard Cœur de Lion, Shaka Zulu, Simón Bolívar, Subötaï, Tamerlan, Võ Nguyên Giáp, Xerxès Iᵉʳ | Abd el-Kader, Alexandre Souvorov, Garp, Le roi Arthur, Ménélik II, Ri Boku, Shivaji, Sun Tzu, Toussaint Louverture, Yi Sun-sin |
-| Généraux épiques (18 / 21) | Basile II, Baybars, Charlemagne, Clovis, Dong Zhuo, Erwin Smith, Foch, Harald Hardrada, José Mourinho, Knut le Grand, La reine Nzinga, Lelouch, Samori Touré, Scipion l'Africain, Sylla, Takeda Shingen, Tariq ibn Ziyad, Vlad III | Abd el-Krim, Aragorn, Baudouin IV, Charles Martel, Crazy Horse, Jean Hunyadi, Koutouzov, Leclerc, Luis Enrique, Mavis Vermillion, Maximus, Pep Guardiola, Rani Lakshmibai, Shikamaru, Skanderbeg, Soundiata Keïta, Spartacus, Tecumseh, Trần Hưng Đạo, Uesugi Kenshin, Zhuge Liang |
-| **Total** | **47** | **46** |
+| Généraux légendaires (14 / 7) | Attila, Bai Qi, Cao Cao, Hulagu, Kanki, Mehmed II, Nader Shah, Oda Nobunaga, Ousen, Richard Cœur de Lion, Shaka Zulu, Subötaï, Tamerlan, Võ Nguyên Giáp | Alexandre Souvorov, Garp, Le roi Arthur, Ri Boku, Sun Tzu, Toussaint Louverture, Yi Sun-sin |
+| Généraux épiques (20 / 24) | Basile II, Baybars, Charlemagne, Clovis, Dong Zhuo, Erwin Smith, Foch, Harald Hardrada, José Mourinho, Knut le Grand, La reine Nzinga, Lelouch, Minamoto no Yoshitsune, Samori Touré, Scipion l'Africain, Simón Bolívar, Sylla, Takeda Shingen, Tariq ibn Ziyad, Vlad III | Abd el-Kader, Abd el-Krim, Aragorn, Baudouin IV, Charles Martel, Crazy Horse, Jean Hunyadi, Koutouzov, Leclerc, Luis Enrique, Mavis Vermillion, Maximus, Ménélik II, Pep Guardiola, Rani Lakshmibai, Shikamaru, Shivaji, Skanderbeg, Soundiata Keïta, Spartacus, Tecumseh, Trần Hưng Đạo, Uesugi Kenshin, Zhuge Liang |
+| **Total** | **46** | **46** |
 
 Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix d'Ayoub, pour équilibrer) ; Simón Bolívar (son décret de « guerre à mort ») ; Giáp (des pertes énormes acceptées pour vaincre) ; Erwin Smith (il sacrifie ses soldats pour l'objectif) ; Cristiano Ronaldo (l'obsession d'être le meilleur, comme Kojirō) ; Vercingétorix (il se rend pour sauver ses hommes à Alésia) ; Uesugi Kenshin (il envoie du sel à son ennemi Takeda Shingen) ; Ouki (« le général porte la vie de ses hommes »).
 
