@@ -126,6 +126,9 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
   - Exception à la règle « pas de pharaons », décidée par Ayoub.
   - Lore : dernière reine de l'Égypte des pharaons. Elle parle une dizaine de langues ; pour rencontrer César en secret, elle se fait porter dans son palais cachée dans un sac. Elle séduit les deux hommes les plus puissants de Rome, César puis Marc Antoine, pour sauver son royaume. Vaincue à Actium (31 av. J.-C.), elle se donne la mort plutôt que d'être exhibée à Rome (selon la légende, mordue par un serpent). Liens : César.
 
+- Gwanggaeto le Grand (Damdeok, Corée, IVᵉ-Vᵉ siècle), « Celui qui a élargi le territoire » (sens de son nom de règne)
+  - Lore : roi de Goguryeo à 18 ans, mort à 39. En une vingtaine d'années, il fait de Goguryeo le plus grand empire de l'histoire coréenne (Mandchourie, victoires sur Baekje, les Yan et les Khitans) ; en 400, il envoie 50 000 hommes chasser les envahisseurs venus du Japon. Ses exploits sont gravés sur une stèle de plus de 6 m, toujours debout. Force signature : la cavalerie lourde cuirassée. Lien : Yi Sun-sin, Cheok Jun-gyeong (Corée).
+
 ## Généraux épiques
 
 - Abd el-Krim (Maroc, XXᵉ siècle), « L'Émir du Rif »
