@@ -77,14 +77,10 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 - Garp (One Piece), « Le Héros » (aussi mentor de Koby)
 - Kanki, « L'Obscurité de Qin »
-- Abd el-Kader, « L'Émir »
 - Shaka Zulu, « La Corne du Buffle »
-- Simón Bolívar, « El Libertador »
 - Subötaï, « Le Chien de guerre »
-- Shivaji, « Le Seigneur de l'ombre » (son vrai titre, *Chhatrapati*, veut dire « Seigneur de l'ombrelle »)
 - Nader Shah, « Le Berger de la nation »
 - Mehmed II, « Fatih, le Conquérant »
-- Ménélik II, « Le Lion de Juda »
 - Toussaint Louverture, « Le Spartacus noir »
 - Ri Boku, « Le Dernier Rempart de Zhao »
 - Ousen, « L'Homme le plus dangereux de Qin »
@@ -100,8 +96,6 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 - Oda Nobunaga (Japon, XVIᵉ siècle), « Le Roi démon du sixième ciel » (titre qu'il se donnait lui-même)
   - Lore : à Okehazama (1560), avec 2 000 à 3 000 hommes, il attaque 25 000 ennemis sous l'orage et tue leur chef. À Nagashino (1575), ses arquebusiers tirent par rangs successifs et écrasent la cavalerie Takeda. Il unifie la moitié du Japon ; trahi par un de ses généraux, il se donne la mort dans le temple en flammes de Honnō-ji (1582).
-- Minamoto no Yoshitsune (Japon, XIIᵉ siècle), « Le Cavalier de la falaise »
-  - Lore : à Ichi-no-Tani (1184), il descend à cheval une falaise jugée infranchissable et prend l'ennemi à revers ; à Dan-no-ura (1185), il anéantit le clan Taira. Pourchassé par son propre frère, il se donne la mort pendant que Benkei meurt debout pour le protéger. Légende : il aurait survécu et serait devenu Gengis Khan. Lien : Benkei (son fidèle), Gengis Khan (la légende).
 
 - Le roi Arthur (légende bretonne, Vᵉ-VIᵉ siècle), « Le Roi d'hier et de demain » (*Rex quondam, rexque futurus*, l'épitaphe que lui donne Thomas Malory)
   - Lore : existence incertaine (peut-être un chef de guerre breton contre les Saxons). La plus ancienne source, l'*Historia Brittonum* (vers 830), lui attribue douze victoires et affirme qu'au mont Badon il tua à lui seul 960 ennemis en une seule charge. Puis la légende : l'épée tirée du rocher, Excalibur, la Table ronde, Merlin. Détail signature : Excalibur. Liens possibles : Roland (autre héros de chanson de geste), Charlemagne.
@@ -119,8 +113,6 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
   - Lore : seigneur de guerre des Trois Royaumes. À Guandu (200), il bat Yuan Shao, à la tête d'une armée bien plus nombreuse, en brûlant ses réserves de vivres, puis il unifie tout le nord de la Chine. Battu à la Falaise rouge (208). Aussi grand poète. Phrase célèbre (rapportée par une source tardive) : « Je préfère trahir le monde plutôt que le monde me trahisse. » Liens : Guan Yu (qu'il laisse partir), Lü Bu (qu'il fait exécuter), Xu Chu et Dian Wei (ses gardes du corps), Liu Bei (son rival).
 - Hulagu (Mongols, XIIIᵉ siècle), « Le Destructeur de Bagdad » (✅ surnom provisoire)
   - Tyran du lore (difficulté 7) : rareté Légendaire selon sa difficulté (26/11).
-- Xerxès Iᵉʳ (Perse, Vᵉ siècle av. J.-C.), « Le Roi des rois »
-  - Tyran du lore (difficulté 8) : rareté Légendaire selon sa difficulté (26/11).
 
 - Cléopâtre (Égypte, Iᵉʳ siècle av. J.-C.), « La Reine des rois » (titre que lui donne Marc Antoine en 34 av. J.-C.)
   - Exception à la règle « pas de pharaons », décidée par Ayoub.
@@ -131,6 +123,14 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 ## Généraux épiques
 
+- Abd el-Kader, « L'Émir »
+- Simón Bolívar, « El Libertador »
+- Shivaji, « Le Seigneur de l'ombre » (son vrai titre, *Chhatrapati*, veut dire « Seigneur de l'ombrelle »)
+- Ménélik II, « Le Lion de Juda »
+- Minamoto no Yoshitsune (Japon, XIIᵉ siècle), « Le Cavalier de la falaise »
+  - Lore : à Ichi-no-Tani (1184), il descend à cheval une falaise jugée infranchissable et prend l'ennemi à revers ; à Dan-no-ura (1185), il anéantit le clan Taira. Pourchassé par son propre frère, il se donne la mort pendant que Benkei meurt debout pour le protéger. Légende : il aurait survécu et serait devenu Gengis Khan. Lien : Benkei (son fidèle), Gengis Khan (la légende).
+- Xerxès Iᵉʳ (Perse, Vᵉ siècle av. J.-C.), « Le Roi des rois »
+  - Tyran du lore (difficulté 8) : rareté Légendaire selon sa difficulté (26/11).
 - Abd el-Krim (Maroc, XXᵉ siècle), « L'Émir du Rif »
   - Lore : en 1921, à la tête des tribus du Rif, il écrase l'armée espagnole à Anoual (plus de 8 000 soldats espagnols tués), l'un des pires désastres coloniaux de l'histoire. Ses méthodes de guérilla inspireront Mao et Hô Chi Minh. Il faut la France (maréchal Pétain) et l'Espagne réunies pour le vaincre en 1926.
 - Tariq ibn Ziyad (VIIIᵉ siècle), « La Montagne de Tariq » (Gibraltar vient de *Djebel Tariq*)
