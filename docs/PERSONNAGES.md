@@ -124,6 +124,12 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 ## Généraux épiques
 
+- Jebe (Mongolie, XIIIᵉ siècle), « La Flèche »
+  - Lore : archer ennemi qui blesse Gengis Khan d'une flèche (1201). Capturé, il avoue : « Si tu me tues, je ne serai qu'une tache de sang ; si tu m'épargnes, je te servirai. » Gengis l'épargne et le rebaptise Jebe, « la pointe de flèche ». L'un des « Quatre Chiens » : il conquiert les Kara-Khitaï et fait avec Subötaï le grand raid autour de la Caspienne (victoire de la Kalka, 1223). Liens : Gengis Khan, Subötaï, Jelme.
+- Jelme (Mongolie, XIIᵉ-XIIIᵉ siècle), « Celui qui a sauvé le Khan »
+  - Lore : grand frère de Subötaï, l'un des « Quatre Chiens ». Quand Gengis est blessé au cou, il aspire le sang de la plaie toute la nuit, puis se glisse nu dans le camp ennemi pour lui voler du lait caillé. La flèche venait sans doute de Jebe. Liens : Gengis Khan, Subötaï, Jebe.
+- Kubilai Khan (Mongolie et Chine, XIIIᵉ siècle), « Le Khan des khans »
+  - Lore : petit-fils de Gengis Khan, il conquiert toute la Chine et fonde la dynastie Yuan ; c'est l'empereur que rencontre Marco Polo. Ses deux invasions du Japon (1274, 1281) sont détruites par des typhons, les « kamikaze » ; au Vietnam, il est battu par Trần Hưng Đạo. Liens : Gengis Khan, Trần Hưng Đạo.
 - Abd el-Kader, « L'Émir »
 - Simón Bolívar, « El Libertador »
 - Shivaji, « Le Seigneur de l'ombre » (son vrai titre, *Chhatrapati*, veut dire « Seigneur de l'ombrelle »)
