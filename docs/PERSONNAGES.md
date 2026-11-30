@@ -129,7 +129,7 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas de lien clair connu : à trouver).
 - Barberousse (Hayreddin, Empire ottoman, XVIᵉ siècle), « Le Roi d'Alger »
   - Lore : corsaire devenu amiral de toute la flotte de Soliman le Magnifique. Il terrorise la Méditerranée et écrase la flotte de la Sainte Ligue à Préveza (1538), malgré l'infériorité numérique.
-  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (peut-être Barbe Blanche, par le nom : non confirmé).
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas d'équivalent direct ; clin d'œil possible à Ace et Sabo : comme Sabo reprend le fruit d'Ace, Hayreddin reprend le surnom et Alger de son grand frère Oruç, mort au combat).
 - Henry Morgan (Pays de Galles et Caraïbes, XVIIᵉ siècle), « Le Pirate gouverneur »
   - Lore : il pille Portobelo, Maracaibo puis Panama (1671) à la tête d'une véritable armée de pirates, avant d'être anobli et nommé gouverneur adjoint de la Jamaïque.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : le capitaine Morgan « Main de hache » (arc de Koby, lien avec Mathieu).
