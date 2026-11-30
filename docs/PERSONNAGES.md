@@ -149,6 +149,7 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 - Renpa (Lian Po, royaume de Zhao, IIIᵉ siècle av. J.-C.), « Le Grand Ciel de Zhao » (l'un des « Trois Grands Cieux de Zhao » dans *Kingdom*) — Classe : Cavalier lourd · Profil : Guerrier
   - Lore : l'un des quatre grands généraux de la fin des Royaumes combattants, avec Bai Qi, Wang Jian (Ousen) et Li Mu (Ri Boku). Jaloux du ministre Lin Xiangru, il se présente chez lui torse nu, des ronces sur le dos, pour demander pardon : « porter les ronces » est devenu une expression chinoise. À plus de 80 ans, il dévore un énorme repas en armure pour prouver sa vigueur, mais l'envoyé du roi, acheté, rapporte qu'il « est allé trois fois aux toilettes ». Dans *Kingdom*, grand rival d'Ouki. Liens : Ouki, Bai Qi, Ousen, Ri Boku.
+  - ✅ Attaque spéciale : « **Les Ronces du remords** », sur le thème des ronces portées sur son dos (effet à définir ; 💡 piste : ses troupes renvoient une partie des dégâts reçus, comme des épines).
 
 ## Généraux épiques
 
