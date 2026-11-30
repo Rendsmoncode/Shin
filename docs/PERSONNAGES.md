@@ -71,7 +71,8 @@ Les fiches remplies sont dans le jeu (onglet **Fiches**), fichier de référence
 
 ## Raretés
 
-- ✅ **Les rares** (Ayoub, 30/11) : ils tombent très souvent. Ils ont la même utilité que les autres personnages : **homme clé** ou **troupe**. Chaque rare a une **classe** (un type d'unité de `REGLES.md`) qui correspond à ce qu'il était : un cavalier parthe est forcément cavalier, un archer forcément archer.
+- ✅ **Les rares** (Ayoub, 30/11) : ils tombent très souvent. Comme tous les personnages du gacha, ils peuvent être **homme clé** ou servir dans les **troupes**.
+- ✅ **La classe** : chaque personnage a une classe (un type d'unité de `REGLES.md`) qui correspond à ce qu'il était : un cavalier parthe est forcément cavalier, un archer forcément archer. Faite pour les rares ; reste à faire pour les autres raretés.
 
 - ✅ **30 généraux légendaires au maximum** (décision d'Ayoub, 30/11) : pour en monter un nouveau, il faut en descendre un.
 
