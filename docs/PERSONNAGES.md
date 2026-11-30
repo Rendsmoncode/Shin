@@ -101,7 +101,7 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 - Võ Nguyên Giáp, « Le Traumatisme » — Classe : Soldat à pied · Profil : Stratège
   - Lore : il a vaincu deux des cinq plus grandes puissances militaires de son temps (la France, puis les États-Unis). On parle encore du « syndrome du Vietnam » aux États-Unis et du « traumatisme de Diên Biên Phu » en France.
 - Sun Tzu, « Le Père de la guerre » — Classe : Archer · Profil : Stratège
-- Alexandre Souvorov, « Le Soldat » — Classe : Soldat à pied · Profil : Stratège
+- Alexandre Souvorov, « Le Soldat » — Classe : Soldat à pied · Profil : Guerrier
 - Attila, « Le Fléau de Dieu » — Classe : Cavalier · Profil : Guerrier
   - Lore : roi des Huns (Vᵉ siècle), il fait trembler les deux empires romains, ravage les Balkans, rançonne Constantinople, envahit la Gaule puis l'Italie ; en 452, le pape vient en personne le supplier d'épargner Rome. Arrêté aux Champs Catalauniques (451). Aussi tyran dans le lore (il ouvre le jeu) : recrutable une fois vaincu, comme Lü Bu.
 - Yi Sun-sin (Corée, XVIᵉ siècle), « L'Amiral invaincu » — Classe : Soldat à pied · Profil : Guerrier
