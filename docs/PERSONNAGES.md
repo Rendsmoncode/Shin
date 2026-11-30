@@ -652,7 +652,6 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 - Cuauhtémoc, « L'Aigle qui tombe » — Classe : Soldat à pied · Profil : Guerrier
 - Tupac Amaru II, « Le Dernier Inca rebelle » — Classe : Soldat à pied · Profil : Stratège
 - Osman Iᵉʳ, « Le Fondateur » — Classe : Cavalier · Profil : Guerrier
-- Saad ibn Abi Waqqas, « Le Vainqueur de Qadisiyya » — Classe : Archer · Profil : Guerrier
 ## De côté (à ressortir si besoin)
 
 - ✅ Les anciens « de côté » (Godefroy de Bouillon, Du Guesclin, le Grand Condé, Turenne, La Fayette, Davout, Guillaume le Conquérant, Wellington, Dessalines, Geronimo) sont entrés en généraux rares le 30/11.
