@@ -31,8 +31,9 @@ Ce cadre passe avant tout le reste du document. Les anciennes règles qui le con
   - la bataille finale contre Nostradamus a lieu aux **Passons**, le quartier de Mathieu (la pierre est son manteau).
 - ✅ **Le grand redécoupage (Ayoub, 30/11 ; à faire, tâche 247)** :
   - **toute la carte se prend** : d'abord tout Aubagne (Garlaban et campagne compris), puis toute la périphérie présente sur la carte. Les quartiers de campagne sont plus grands que ceux de la ville. À la fin du jeu, toute la carte est à vous trois ;
-  - **les bases** : chaque joueur part d'une **base** (son hôtel de ville), placée près de chez lui mais jamais à l'adresse exacte (le site est public) ;
+  - **les bases** : chaque joueur part d'une **base** (son hôtel de ville), placée exactement chez lui ; dans le jeu, on n'écrit que « Base » ou « Hôtel de ville », jamais d'adresse ni de nom de rue ;
   - **une mission par joueur avant Attila** : au moment où on apprend à prendre des quartiers, chacun reçoit une zone stratégique à atteindre. **Ayoub** : vers le Garlaban et La Penne (bois et ressources) et la Légion étrangère. **Mathieu** : vers le sud, l'Huveaune (l'eau) et l'autoroute (déplacements). **Nico** : vers l'est, le centre commercial (nourriture et industrie) ;
+  - **Attila arrive vite, sans prendre tout Aubagne** : les premiers quartiers (vers sa mission et autour d'Attila) sont **plus grands**, pour que missions et encerclement se fassent en peu de quartiers ; il doit rester beaucoup de carte à prendre après Attila. Le nombre exact de quartiers avant Attila sera fixé par le calcul (moins de 12 à 15).
   - **Attila tient une grande partie de la ville** : la mairie, les stades de foot, le lycée, l'hôpital et le commissariat. Il contrôle tout. **Pour l'attaquer, il faut l'encercler** (tous les quartiers autour de son territoire pris par les trois joueurs) ;
   - un petit lore autour de la boutique de Théo, un ami où les joueurs vont souvent (à écrire avec Ayoub).
 - ✅ **Tout le monde avance au même rythme pour l'histoire (Ayoub, 26/11)** :
