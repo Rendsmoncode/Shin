@@ -69,11 +69,14 @@ const say=async t=>{status.textContent=t;await pause();};
 // Les joueurs et leur quartier de départ (docs/REGLES.md, section 2)
 const JOUEURS=[
   {nom:'Mathieu',quartier:'Les Passons',couleur:'#3f7fd6'},
-  {nom:'Nico',quartier:'La Valentine',couleur:'#c94b3f'},
+  // Nico habite à La Valentine, mais c'est une zone de haut niveau : il se replie tout de suite chez son père, voisin de Mathieu
+  {nom:'Nico',quartier:'Chez le père de Nico',maison:'La Valentine',couleur:'#c94b3f'},
   {nom:'Ayoub',quartier:'Pin Vert',couleur:'#e3b54a'},
 ];
 // Positions de secours (longitude, latitude) si un quartier n'est pas nommé dans OpenStreetMap : approximatives, à vérifier
-const SECOURS={'les passons':[5.5935,43.2905],'pin vert':[5.5855,43.3045]};
+const SECOURS={'les passons':[5.5935,43.2905],'pin vert':[5.5855,43.3045],'chez le pere de nico':[5.5917,43.2905]};
+// Direction de chaque secteur (même ordre que JOUEURS) : Mathieu vers le sud-est, Nico vers l'ouest (la route de chez lui), Ayoub vers le nord-est
+const ANCRES=[[5.615,43.278],[5.535,43.290],[5.598,43.318]];
 // Lieux de l'histoire (approximatifs, à vérifier) : le centre-ville ravagé par Attila (autour de l'hôtel de ville), le sommet du Garlaban
 const CENTRE_VILLE=[5.5704,43.2927],RAYON_CENTRE=350,GARLABAN=[5.5522,43.3350];
 const VILLES_JEU=['Aubagne'];                  // découpées en quartiers
@@ -165,7 +168,9 @@ if(zone){
   for(const b of V.batiments){let x=0,z=0;const n=(b.length-BH)/2;if(!n)continue;for(let i=0;i<n;i++){x+=b[BH+2*i];z+=b[BH+1+2*i];}x/=n;z/=n;if(Math.hypot(x-ccx,z-ccz)>RAYON_CENTRE&&turf.booleanPointInPolygon([x,z],zone))pts.push([x,z]);}
   const departs=JOUEURS.map(j=>{const p=lieux.find(p=>norm(p.nom)===norm(j.quartier));
     if(p)return [p.x,p.z];const f=norm(j.quartier)==='la valentine'&&zoneVal;return f?turf.centroid(f).geometry.coordinates:turf.centroid(zone).geometry.coordinates;});
-  const res=ShinDecoupage.decouper(pts,departs,d3.Delaunay);
+  const ancres=ANCRES.map(a=>ll2xz(...a));
+  const res=ShinDecoupage.decouper(pts,departs,d3.Delaunay,ShinDecoupage.PAR_JOUEUR,ancres,
+    (x,z)=>zoneVal&&turf.booleanPointInPolygon([x,z],zoneVal)?JOUEURS.findIndex(j=>j.maison==='La Valentine'):-1);
   if(res){
     const [w,s,e,n]=turf.bbox(zone),vor=res.del.voronoi([w-50,s-50,e+50,n+50]),vus={};
     const ROMAINS=['','',' II',' III',' IV',' V',' VI',' VII',' VIII',' IX',' X',' XI',' XII',' XIII',' XIV',' XV'];
@@ -176,7 +181,7 @@ if(zone){
       if(!g)continue;
       const jo=JOUEURS[res.secteur[i]],r=res.rang[i];
       let nom=jo.quartier;
-      if(r>1){let p=null,pv=Infinity;for(const l of lieux){const v=Math.hypot(l.x-cx,l.z-cz);if(v<pv){pv=v;p=l;}}
+      if(r>1){let p=null,pv=Infinity;for(const l of lieux){if(norm(l.nom)==='chez le pere de nico')continue;const v=Math.hypot(l.x-cx,l.z-cz);if(v<pv){pv=v;p=l;}}
         const base=p?p.nom:'Quartier';vus[norm(base)]=(vus[norm(base)]||(JOUEURS.some(j=>norm(j.quartier)===norm(base))?1:0))+1;
         const k=vus[norm(base)];nom=base+(k<ROMAINS.length?ROMAINS[k]:' '+k);}
       else vus[norm(nom)]=1;

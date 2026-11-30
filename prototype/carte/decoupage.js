@@ -48,23 +48,47 @@ function hasard(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let x=Math.imul(
 
 // pts : positions des bâtiments [[x,z]…] (là où vivent les futurs soldats) ; departs : [[x,z]…] un par joueur.
 // Rend {centres, secteur, rang, del} : le centre de chaque quartier, son joueur (indice), son numéro (1 à K), la triangulation.
-function decouper(pts,departs,Delaunay,K=PAR_JOUEUR){
+// ancres (facultatif) : un point par joueur qui donne la direction de son secteur. Deux joueurs voisins (Mathieu et Nico)
+// partent alors dos à dos : la frontière passe entre leurs maisons et chacun avance de son côté.
+// reserve (facultatif) : fonction (x,z) -> numéro du joueur à qui ce morceau revient d'office, ou -1 (la Valentine pour Nico).
+function decouper(pts,departs,Delaunay,K=PAR_JOUEUR,ancres=null,reserve=null){
   const J=departs.length;
   let P=pts;
   if(P.length>MAX_POINTS){const s=P.length/MAX_POINTS;P=[];for(let i=0;i<MAX_POINTS;i++)P.push(pts[Math.floor(i*s)]);}
   if(P.length<J*K*3)return null;
   const N=P.length,dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 
-  // 1. trois secteurs avec autant de bâtiments chacun (on pousse la frontière du secteur trop gros)
-  const D=P.map(p=>departs.map(s=>dist(p,s))),sect=new Int32Array(N),w=new Float64Array(J);
-  let pas=1500;
-  for(let it=0;it<300;it++){
-    const cnt=new Array(J).fill(0);
-    for(let i=0;i<N;i++){let b=0,bv=Infinity;for(let j=0;j<J;j++){const v=D[i][j]+w[j];if(v<bv){bv=v;b=j;}}sect[i]=b;cnt[b]++;}
-    let ok=true;
-    for(let j=0;j<J;j++){const e=cnt[j]/N-1/J;if(Math.abs(e)>0.003)ok=false;w[j]+=pas*e*J;}
-    if(ok)break;pas*=0.98;
+  // 1. trois secteurs d'un seul tenant, avec autant de bâtiments chacun : on coupe la ville en petites cellules,
+  //    puis chaque secteur grandit cellule par cellule depuis la maison du joueur (le plus petit grandit en premier),
+  //    en préférant la direction de son ancre.
+  const U=departs.map((s,j)=>{if(!ancres)return [0,0];const l=dist(ancres[j],s)||1;return [(ancres[j][0]-s[0])/l,(ancres[j][1]-s[1])/l];});
+  const cout=(p,j)=>dist(p,departs[j])-0.6*((p[0]-departs[j][0])*U[j][0]+(p[1]-departs[j][1])*U[j][1]);
+  const M=Math.min(700,Math.floor(N/10)),R0=hasard(7);
+  let M_C=[];for(let m=0;m<M;m++)M_C.push(P[Math.floor(R0()*N)].slice());
+  const cel=new Int32Array(N);
+  for(let it=0;it<8;it++){
+    for(let i=0;i<N;i++){let b=0,bv=Infinity;for(let m=0;m<M;m++){const v=(P[i][0]-M_C[m][0])**2+(P[i][1]-M_C[m][1])**2;if(v<bv){bv=v;b=m;}}cel[i]=b;}
+    const sx=new Float64Array(M),sz=new Float64Array(M),n=new Int32Array(M);
+    for(let i=0;i<N;i++){sx[cel[i]]+=P[i][0];sz[cel[i]]+=P[i][1];n[cel[i]]++;}
+    for(let m=0;m<M;m++)if(n[m])M_C[m]=[sx[m]/n[m],sz[m]/n[m]];
   }
+  const poids=new Int32Array(M);for(let i=0;i<N;i++)poids[cel[i]]++;
+  const dm=Delaunay.from(M_C),aQui=new Int32Array(M).fill(-1),taille=new Array(J).fill(0);
+  if(reserve)for(let m=0;m<M;m++){const j=reserve(M_C[m][0],M_C[m][1]);if(j>=0&&poids[m]){aQui[m]=j;taille[j]+=poids[m];}}
+  for(let j=0;j<J;j++){let b=-1,bv=Infinity;for(let m=0;m<M;m++)if(aQui[m]<0&&poids[m]){const v=dist(M_C[m],departs[j]);if(v<bv){bv=v;b=m;}}
+    if(b<0)continue;aQui[b]=j;taille[j]+=poids[b];}
+  let libres=0;for(let m=0;m<M;m++)if(aQui[m]<0&&poids[m])libres++;
+  const bloque=new Array(J).fill(false);
+  while(libres>0){
+    let j=-1;for(let k=0;k<J;k++)if(!bloque[k]&&(j<0||taille[k]<taille[j]))j=k;
+    if(j<0){ // plus personne ne touche les cellules restantes (morceau isolé) : au plus proche
+      for(let m=0;m<M;m++)if(aQui[m]<0&&poids[m]){let b=0;for(let k=1;k<J;k++)if(cout(M_C[m],k)<cout(M_C[m],b))b=k;aQui[m]=b;taille[b]+=poids[m];libres--;}break;}
+    let best=-1,bv=Infinity;
+    for(let m=0;m<M;m++)if(aQui[m]===j)for(const v of dm.neighbors(m))if(aQui[v]<0&&poids[v]){const c=cout(M_C[v],j);if(c<bv){bv=c;best=v;}}
+    if(best<0){bloque[j]=true;continue;}
+    aQui[best]=j;taille[j]+=poids[best];libres--;
+  }
+  const sect=new Int32Array(N);for(let i=0;i<N;i++)sect[i]=Math.max(0,aQui[cel[i]]);
 
   // 2. dans chaque secteur, K quartiers qui regroupent à peu près autant de bâtiments (k-moyennes)
   const R=hasard(243),centres=[],secteur=[];
