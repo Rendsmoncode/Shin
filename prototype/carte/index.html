@@ -68,9 +68,9 @@ const say=async t=>{status.textContent=t;await pause();};
 // ---------- réglages ----------
 // Les joueurs et leur quartier de départ (docs/REGLES.md, section 2)
 const JOUEURS=[
-  {nom:'Mathieu',quartier:'Les Passons',couleur:'#3f7fd6'},
+  {nom:'Mathieu',quartier:'Les Passons',repere:'impasse des oliviers',couleur:'#3f7fd6'},
   // Nico habite à La Valentine, mais c'est une zone de haut niveau : il se replie tout de suite chez son père, voisin de Mathieu
-  {nom:'Nico',quartier:'Chez le père de Nico',maison:'La Valentine',couleur:'#c94b3f'},
+  {nom:'Nico',quartier:'Chez le père de Nico',repere:'quatre saisons',maison:'La Valentine',couleur:'#c94b3f'},
   {nom:'Ayoub',quartier:'Pin Vert',couleur:'#e3b54a'},
 ];
 // Positions de secours (longitude, latitude) si un quartier n'est pas nommé dans OpenStreetMap : approximatives, à vérifier
@@ -166,7 +166,13 @@ const zoneCentre=cercle(ccx,ccz,RAYON_CENTRE);
 if(zone){
   const BH=V.champsBat.length,pts=[];
   for(const b of V.batiments){let x=0,z=0;const n=(b.length-BH)/2;if(!n)continue;for(let i=0;i<n;i++){x+=b[BH+2*i];z+=b[BH+1+2*i];}x/=n;z/=n;if(Math.hypot(x-ccx,z-ccz)>RAYON_CENTRE&&turf.booleanPointInPolygon([x,z],zone))pts.push([x,z]);}
-  const departs=JOUEURS.map(j=>{const p=lieux.find(p=>norm(p.nom)===norm(j.quartier));
+  // maison exacte si la rue ou la résidence est dans OpenStreetMap (V.reperes, outils/carte_ville.py) : la plus proche des Passons
+  const passons=(()=>{const p=lieux.find(p=>norm(p.nom)==='les passons');return p?[p.x,p.z]:ll2xz(...SECOURS['les passons']);})();
+  const repere=(cle,pres)=>{const l=(V.reperes||{})[cle];if(!l||!l.length)return null;let b=l[0];for(const p of l)if(Math.hypot(p[0]-pres[0],p[1]-pres[1])<Math.hypot(b[0]-pres[0],b[1]-pres[1]))b=p;return Math.hypot(b[0]-pres[0],b[1]-pres[1])<2500?b:null;};
+  const repM=repere('impasse des oliviers',passons),repN=repere('quatre saisons',repM||passons);
+  if(repN){const k=manquants.indexOf('Chez le père de Nico');if(k>=0)manquants.splice(k,1);}
+  const departs=JOUEURS.map(j=>{if(j.repere==='impasse des oliviers'&&repM)return repM;if(j.repere==='quatre saisons'&&(repN||repM))return repN||[repM[0]-120,repM[1]];
+    const p=lieux.find(p=>norm(p.nom)===norm(j.quartier));
     if(p)return [p.x,p.z];const f=norm(j.quartier)==='la valentine'&&zoneVal;return f?turf.centroid(f).geometry.coordinates:turf.centroid(zone).geometry.coordinates;});
   const ancres=ANCRES.map(a=>ll2xz(...a));
   const res=ShinDecoupage.decouper(pts,departs,d3.Delaunay,ShinDecoupage.PAR_JOUEUR,ancres,

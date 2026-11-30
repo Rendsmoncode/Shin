@@ -505,6 +505,22 @@ def chainer_ponts(ponts, ancres):
 
 
 LIEUX = ("suburb", "quarter", "neighbourhood", "hamlet", "locality", "village")
+# Repères de l'histoire : rues ou résidences dont on garde la position (point de départ des joueurs).
+# Clé -> listes de mots (sans accents) qui doivent tous être dans le nom ; plusieurs listes = plusieurs écritures possibles.
+REPERES = {"impasse des oliviers": [["impasse", "oliviers"]],
+           "quatre saisons": [["4 saisons"], ["quatre saisons"]]}
+
+
+def centre_geo(c):
+    xs, zs = [], []
+    def parcourir(v):
+        if v and isinstance(v[0], (int, float)):
+            x, z = xz(*v[:2]); xs.append(x); zs.append(z)
+        else:
+            for w in v:
+                parcourir(w)
+    parcourir(c)
+    return [round(sum(xs) / len(xs), 1), round(sum(zs) / len(zs), 1)] if xs else None
 
 
 def lire(chemin):
@@ -535,6 +551,7 @@ def main(entree, sortie):
     DEM, src_relief = releve()
     print("Lecture d'OpenStreetMap…", flush=True)
     bat_osm, routes, ponts, ancres, rivieres, murs, sols, communes, lieux = [], [], [], set(), [], [], [], {}, []
+    reperes = {}
     arbres, rangees = [], []   # arbres OpenStreetMap : isolés (natural=tree) et alignements (natural=tree_row)
     for f in lire(entree):
         t = f.get("properties") or {}
@@ -544,6 +561,13 @@ def main(entree, sortie):
             continue
         polys = [c] if typ == "Polygon" else c if typ == "MultiPolygon" else []
         lignes = [c] if typ == "LineString" else c if typ == "MultiLineString" else [p[0] for p in polys]
+        if t.get("name"):
+            nom = sans_accent(t["name"])
+            for cle, ecritures in REPERES.items():
+                if any(all(m in nom for m in mots) for mots in ecritures):
+                    p = centre_geo(c)
+                    if p:
+                        reperes.setdefault(cle, []).append(p)
         if typ == "Point":
             if t.get("place") in LIEUX and t.get("name"):
                 lieux.append([t["name"], t["place"]] + list(xz(*c[:2])))
@@ -634,7 +658,7 @@ def main(entree, sortie):
                       "gn": [(NX - 1) // GK + 1, (NZ - 1) // GK + 1], "dossier": "relief/", "source": src_relief},
            "genres": GENRES, "champsBat": CHAMPS_BAT, "couleursBat": COULEURS, "batiments": batiments, "classes": ROUTES, "largeurs": LARGEUR,
            "routes": routes, "ponts": ponts, "rivieres": rivieres, "murs": murs, "typesSol": SOLS, "sols": sols,
-           "communes": communes, "lieux": lieux, "arbres": arbres, "rangees": rangees,
+           "communes": communes, "lieux": lieux, "reperes": reperes, "arbres": arbres, "rangees": rangees,
            "source": f"© les contributeurs d'OpenStreetMap (ODbL) ; relief : {src_relief} ; bâtiments : {src_bat}"}
     tmp = sortie + ".tmp"
     with open(tmp, "w") as f:
