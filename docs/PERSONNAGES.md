@@ -146,11 +146,14 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
   - Lore : à Manzikert (1071), il écrase l'armée byzantine et capture l'empereur Romain IV en personne, puis le relâche. Cette victoire ouvre l'Anatolie aux Turcs.
 - Tokugawa Ieyasu (Japon, XVIᵉ-XVIIᵉ siècle), « Le Vieux Tanuki » (son vrai surnom, pour sa ruse) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : otage enfant, battu par Takeda Shingen (il se fait peindre terrorisé pour ne pas oublier la leçon), il attend son heure trente ans, gagne Sekigahara (1600), devient shogun et fonde 265 ans de paix. Liens : Oda Nobunaga, Takeda Shingen, Sanada Yukimura (rival).
-- Tipu Sultan (Inde, XVIIIᵉ siècle), « Le Tigre de Mysore » — Classe : Soldat à pied · Profil : Guerrier
-  - Lore : il bat plusieurs fois les Britanniques avec des roquettes à tube de fer, ancêtres des roquettes modernes. Il meurt l'épée à la main en défendant sa capitale (1799).
+
+- Renpa (Lian Po, royaume de Zhao, IIIᵉ siècle av. J.-C.), « Le Grand Ciel de Zhao » (l'un des « Trois Grands Cieux de Zhao » dans *Kingdom*) — Classe : Cavalier lourd · Profil : Guerrier
+  - Lore : l'un des quatre grands généraux de la fin des Royaumes combattants, avec Bai Qi, Wang Jian (Ousen) et Li Mu (Ri Boku). Jaloux du ministre Lin Xiangru, il se présente chez lui torse nu, des ronces sur le dos, pour demander pardon : « porter les ronces » est devenu une expression chinoise. À plus de 80 ans, il dévore un énorme repas en armure pour prouver sa vigueur, mais l'envoyé du roi, acheté, rapporte qu'il « est allé trois fois aux toilettes ». Dans *Kingdom*, grand rival d'Ouki. Liens : Ouki, Bai Qi, Ousen, Ri Boku.
 
 ## Généraux épiques
 
+- Tipu Sultan (Inde, XVIIIᵉ siècle), « Le Tigre de Mysore » — Classe : Soldat à pied · Profil : Guerrier
+  - Lore : il bat plusieurs fois les Britanniques avec des roquettes à tube de fer, ancêtres des roquettes modernes. Il meurt l'épée à la main en défendant sa capitale (1799).
 - Zhou Yu (Chine, IIᵉ-IIIᵉ siècle), « Le Maître de la Falaise rouge » — Classe : Archer · Profil : Stratège
   - Lore : il écrase la flotte de Cao Cao par le feu à la Falaise rouge (208). Frère d'armes de Sun Ce. Liens : Sun Ce, Cao Cao, Zhuge Liang.
 - Sima Yi (Chine, IIIᵉ siècle), « Le Loup aux aguets » (la légende dit qu'il pouvait tourner la tête comme un loup) — Classe : Soldat à pied · Profil : Stratège
