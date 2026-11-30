@@ -71,6 +71,8 @@ Les fiches remplies sont dans le jeu (onglet **Fiches**), fichier de référence
 
 ## Raretés
 
+- ✅ **Les rares** (Ayoub, 30/11) : ils tombent très souvent. Ils ont la même utilité que les autres personnages : **homme clé** ou **troupe**. Chaque rare a une **classe** (un type d'unité de `REGLES.md`) qui correspond à ce qu'il était : un cavalier parthe est forcément cavalier, un archer forcément archer.
+
 - ✅ **30 généraux légendaires au maximum** (décision d'Ayoub, 30/11) : pour en monter un nouveau, il faut en descendre un.
 
 Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
@@ -420,84 +422,84 @@ Raretés : rare et épique (environ 30 épiques). Les guerriers mystiques sont a
 
 ### Rares
 
-- Alvin York, « Le Sergent York »
-- Roy Benavidez, « Le Béret vert aux 37 blessures »
-- Lachhiman Gurung, « Le Gurkha à une main »
-- Dipprasad Pun, « Le Gurkha du toit »
-- Ishar Singh, « Les 21 de Saragarhi »
-- Witold Pilecki, « Le Volontaire d'Auschwitz »
-- Missak Manouchian, « L'Affiche rouge »
-- Honda Tadakatsu, « Le Guerrier jamais blessé »
-- Tachibana Ginchiyo, « La Femme seigneur »
-- Nakano Takeko, « La Naginata d'Aizu »
-- Fūma Kotarō, « Le Démon du clan Fūma »
-- Ishikawa Goemon, « L'Homme du chaudron »
-- Taishi Ci, « Le Duelliste de Sun Ce »
-- Gan Ning, « Le Pirate aux grelots »
-- Pancho Villa, « Le Centaure du Nord »
-- Emiliano Zapata, « Terre et liberté »
-- François l'Olonnais, « Le Fléau des Espagnols »
-- Grace O'Malley, « La Reine pirate d'Irlande »
-- Calico Jack, « Le Drapeau aux sabres »
-- Louis Mandrin, « Le Robin des Bois du Dauphiné »
-- Cartouche, « Le Roi des voleurs de Paris »
-- Billy the Kid, « Le Kid »
-- Wyatt Earp, « Le Marshal d'OK Corral »
-- Davy Crockett, « Le Roi de la frontière »
-- Annie Oakley, « Petite Tireuse d'élite »
-- Cochise, « Le Chef jamais pris »
-- Milon de Crotone, « Le Lutteur au taureau »
-- Le Chevalier de Saint-Georges, « Le Mozart noir »
-- Théagène de Thasos, « L'Invaincu d'Olympie »
-- Flamma, « Le Gladiateur qui refusa la liberté »
-- Hussard ailé
-- Samouraï
-- Mamelouk
-- Cosaque
-- Highlander écossais
-- Zouave
-- Tirailleur sénégalais
-- Chasseur alpin
-- Garde suisse
-- Lansquenet
-- Arbalétrier génois
-- Archer mongol
-- Chevalier teutonique
-- Immortel perse
-- Moine-guerrier (sōhei)
-- Phalangiste macédonien
-- Cavalier parthe
-- Archer anglais
-- Conquistador
-- Hoplite athénien
-- Guerrier aztèque jaguar
-- Varègue
-- Chevalier hospitalier
-- Dragon (cavalier)
-- Sapeur du génie
-- Jean Lafitte (Louisiane, XIXᵉ siècle), « Le Gentilhomme pirate » ; 🎨 référence *One Piece* : Laffitte.
-- Hoplite spartiate
-- Légionnaire romain
-- Berserker viking
-- Chevalier templier
-- Archer gallois
-- Ninja
-- Janissaire
-- Mousquetaire
-- Grognard de la Garde
-- Poilu
-- Légionnaire d'Aubagne
-- Marin-pompier de Marseille
-- Videur de boîte de nuit
-- Manager de McDo
-- Livreur Uber Eats, « Ce vélo est motorisé diesel »
-- Contrôleur de la RTM, « Titre de transport, s'il vous plaît »
-- Supporter de l'OM, « On est encore guez cette année »
-- Joueur de pétanque, « Moi je pointe »
-- Mamie du marché, « Mets-moi 3 tomates, le sang »
-- Prof de sport, « Bonjour, je m'appelle Yoan »
-- Boulanger, « C'est toi le pain »
-- Vigile de Carrefour, « Ne suit que les noirs » (critique du contrôle au faciès : c'est le vigile qui est ridicule)
+- Alvin York, « Le Sergent York » — Classe : Fantassin moderne
+- Roy Benavidez, « Le Béret vert aux 37 blessures » — Classe : Fantassin moderne
+- Lachhiman Gurung, « Le Gurkha à une main » — Classe : Fantassin moderne
+- Dipprasad Pun, « Le Gurkha du toit » — Classe : Fantassin moderne
+- Ishar Singh, « Les 21 de Saragarhi » — Classe : Fusilier
+- Witold Pilecki, « Le Volontaire d'Auschwitz » — Classe : Espion
+- Missak Manouchian, « L'Affiche rouge » — Classe : Fantassin moderne
+- Honda Tadakatsu, « Le Guerrier jamais blessé » — Classe : Cavalier lourd
+- Tachibana Ginchiyo, « La Femme seigneur » — Classe : Fantassin lourd
+- Nakano Takeko, « La Naginata d'Aizu » — Classe : Fantassin léger
+- Fūma Kotarō, « Le Démon du clan Fūma » — Classe : Éclaireur
+- Ishikawa Goemon, « L'Homme du chaudron » — Classe : Espion
+- Taishi Ci, « Le Duelliste de Sun Ce » — Classe : Archer à cheval
+- Gan Ning, « Le Pirate aux grelots » — Classe : Fantassin léger
+- Pancho Villa, « Le Centaure du Nord » — Classe : Cavalier léger
+- Emiliano Zapata, « Terre et liberté » — Classe : Cavalier léger
+- François l'Olonnais, « Le Fléau des Espagnols » — Classe : Arquebusier, mousquetaire
+- Grace O'Malley, « La Reine pirate d'Irlande » — Classe : Fantassin léger
+- Calico Jack, « Le Drapeau aux sabres » — Classe : Arquebusier, mousquetaire
+- Louis Mandrin, « Le Robin des Bois du Dauphiné » — Classe : Arquebusier, mousquetaire
+- Cartouche, « Le Roi des voleurs de Paris » — Classe : Fantassin léger
+- Billy the Kid, « Le Kid » — Classe : Fusilier
+- Wyatt Earp, « Le Marshal d'OK Corral » — Classe : Fusilier
+- Davy Crockett, « Le Roi de la frontière » — Classe : Fusilier
+- Annie Oakley, « Petite Tireuse d'élite » — Classe : Fusilier
+- Cochise, « Le Chef jamais pris » — Classe : Cavalier léger
+- Milon de Crotone, « Le Lutteur au taureau » — Classe : Fantassin lourd
+- Le Chevalier de Saint-Georges, « Le Mozart noir » — Classe : Fantassin léger
+- Théagène de Thasos, « L'Invaincu d'Olympie » — Classe : Fantassin lourd
+- Flamma, « Le Gladiateur qui refusa la liberté » — Classe : Fantassin lourd
+- Hussard ailé — Classe : Cavalier lourd
+- Samouraï — Classe : Fantassin lourd
+- Mamelouk — Classe : Archer à cheval
+- Cosaque — Classe : Cavalier léger
+- Highlander écossais — Classe : Fantassin léger
+- Zouave — Classe : Fusilier
+- Tirailleur sénégalais — Classe : Fusilier
+- Chasseur alpin — Classe : Fantassin moderne
+- Garde suisse — Classe : Piquier
+- Lansquenet — Classe : Piquier
+- Arbalétrier génois — Classe : Arbalétrier
+- Archer mongol — Classe : Archer à cheval
+- Chevalier teutonique — Classe : Cavalier lourd
+- Immortel perse — Classe : Fantassin lourd
+- Moine-guerrier (sōhei) — Classe : Fantassin léger
+- Phalangiste macédonien — Classe : Piquier
+- Cavalier parthe — Classe : Archer à cheval
+- Archer anglais — Classe : Archer
+- Conquistador — Classe : Arquebusier, mousquetaire
+- Hoplite athénien — Classe : Fantassin lourd
+- Guerrier aztèque jaguar — Classe : Fantassin léger
+- Varègue — Classe : Fantassin lourd
+- Chevalier hospitalier — Classe : Cavalier lourd
+- Dragon (cavalier) — Classe : Dragon
+- Sapeur du génie — Classe : Grenadier
+- Jean Lafitte (Louisiane, XIXᵉ siècle), « Le Gentilhomme pirate » ; 🎨 référence *One Piece* : Laffitte. — Classe : Arquebusier, mousquetaire
+- Hoplite spartiate — Classe : Fantassin lourd
+- Légionnaire romain — Classe : Fantassin lourd
+- Berserker viking — Classe : Fantassin lourd
+- Chevalier templier — Classe : Cavalier lourd
+- Archer gallois — Classe : Archer
+- Ninja — Classe : Éclaireur
+- Janissaire — Classe : Arquebusier, mousquetaire
+- Mousquetaire — Classe : Arquebusier, mousquetaire
+- Grognard de la Garde — Classe : Grenadier
+- Poilu — Classe : Fusilier
+- Légionnaire d'Aubagne — Classe : Fantassin moderne
+- Marin-pompier de Marseille — Classe : Fantassin moderne
+- Videur de boîte de nuit — Classe : Fantassin moderne
+- Manager de McDo — Classe : Fantassin moderne
+- Livreur Uber Eats, « Ce vélo est motorisé diesel » — Classe : Cavalier à vélo (humour)
+- Contrôleur de la RTM, « Titre de transport, s'il vous plaît » — Classe : Fantassin moderne
+- Supporter de l'OM, « On est encore guez cette année » — Classe : Fantassin moderne
+- Joueur de pétanque, « Moi je pointe » — Classe : Archer
+- Mamie du marché, « Mets-moi 3 tomates, le sang » — Classe : Fantassin moderne
+- Prof de sport, « Bonjour, je m'appelle Yoan » — Classe : Éclaireur
+- Boulanger, « C'est toi le pain » — Classe : Fantassin moderne
+- Vigile de Carrefour, « Ne suit que les noirs » (critique du contrôle au faciès : c'est le vigile qui est ridicule) — Classe : Fantassin moderne
 
 ## Les deux voies (✅ validé par Ayoub le 26/11)
 
@@ -568,51 +570,51 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 
 ✅ Ajoutés le 30/11 (surnoms à revoir, lore à écrire) :
 
-- Michel Ney, « Le Brave des braves »
-- Joachim Murat, « Le Premier Cavalier d'Europe »
-- Louis-Nicolas Davout, « Le Maréchal de fer »
-- Jean Lannes, « Le Roland de l'armée »
-- André Masséna, « L'Enfant chéri de la victoire »
-- Jean-Baptiste Kléber, « Le Géant d'Égypte »
-- Bertrand du Guesclin, « Le Dogue noir de Brocéliande »
-- Le Grand Condé, « Le Vainqueur de Rocroi »
-- Turenne, « Le Maître de Napoléon »
-- La Fayette, « Le Héros des deux mondes »
-- Godefroy de Bouillon, « L'Avoué du Saint-Sépulcre »
-- Guillaume le Conquérant, « Le Bâtard »
-- Wellington, « Le Duc de fer »
-- Jean-Jacques Dessalines, « L'Empereur d'Haïti »
-- Geronimo, « Celui qui bâille »
-- Gustave II Adolphe, « Le Lion du Nord »
-- Pierre le Grand, « Le Tsar charpentier »
-- George Washington, « Le Père de la nation »
-- Horatio Nelson, « Le Héros de Trafalgar »
-- Giuseppe Garibaldi, « La Chemise rouge »
-- Gueorgui Joukov, « Le Maréchal de la victoire »
-- Mustafa Kemal Atatürk, « Le Père des Turcs »
-- José de San Martín, « Le Passeur des Andes »
-- Pachacutec, « Celui qui renverse le monde »
-- Bélisaire, « Le Dernier des Romains »
-- Han Xin, « Dos à la rivière »
-- Yue Fei, « Le Dos tatoué »
-- Toyotomi Hideyoshi, « Le Singe »
-- Akbar, « Le Grand »
-- Babur, « Le Tigre »
-- George S. Patton, « Vieux Sang et Tripes »
-- Ulysses S. Grant, « Reddition sans conditions »
-- Pyrrhus, « La Victoire à la Pyrrhus »
-- Épaminondas, « Le Tombeur de Sparte »
-- Brennus, « Malheur aux vaincus »
-- Ambiorix, « Le Roi des Éburons »
-- Tomyris, « La Reine qui a tué Cyrus »
-- Zénobie, « La Reine de Palmyre »
-- Quang Trung, « L'Éclair du Têt »
-- Tōgō Heihachirō, « Le Nelson de l'Orient »
-- Kusunoki Masashige, « Le Samouraï loyal »
-- Zhang Liao, « Celui qui fait taire les enfants »
-- Ma Chao, « Le Splendide »
-- Huang Zhong, « Le Vieux Général »
-- Lê Lợi, « Le Roi à l'épée du lac »
+- Michel Ney, « Le Brave des braves » — Classe : Cuirassier, hussard
+- Joachim Murat, « Le Premier Cavalier d'Europe » — Classe : Cuirassier, hussard
+- Louis-Nicolas Davout, « Le Maréchal de fer » — Classe : Fusilier
+- Jean Lannes, « Le Roland de l'armée » — Classe : Grenadier
+- André Masséna, « L'Enfant chéri de la victoire » — Classe : Fusilier
+- Jean-Baptiste Kléber, « Le Géant d'Égypte » — Classe : Fusilier
+- Bertrand du Guesclin, « Le Dogue noir de Brocéliande » — Classe : Cavalier lourd
+- Le Grand Condé, « Le Vainqueur de Rocroi » — Classe : Cuirassier, hussard
+- Turenne, « Le Maître de Napoléon » — Classe : Cuirassier, hussard
+- La Fayette, « Le Héros des deux mondes » — Classe : Fusilier
+- Godefroy de Bouillon, « L'Avoué du Saint-Sépulcre » — Classe : Cavalier lourd
+- Guillaume le Conquérant, « Le Bâtard » — Classe : Cavalier lourd
+- Wellington, « Le Duc de fer » — Classe : Fusilier
+- Jean-Jacques Dessalines, « L'Empereur d'Haïti » — Classe : Fusilier
+- Geronimo, « Celui qui bâille » — Classe : Cavalier léger
+- Gustave II Adolphe, « Le Lion du Nord » — Classe : Cuirassier, hussard
+- Pierre le Grand, « Le Tsar charpentier » — Classe : Fusilier
+- George Washington, « Le Père de la nation » — Classe : Fusilier
+- Horatio Nelson, « Le Héros de Trafalgar » — Classe : Artillerie
+- Giuseppe Garibaldi, « La Chemise rouge » — Classe : Fusilier
+- Gueorgui Joukov, « Le Maréchal de la victoire » — Classe : Fantassin moderne
+- Mustafa Kemal Atatürk, « Le Père des Turcs » — Classe : Fantassin moderne
+- José de San Martín, « Le Passeur des Andes » — Classe : Cuirassier, hussard
+- Pachacutec, « Celui qui renverse le monde » — Classe : Fantassin léger
+- Bélisaire, « Le Dernier des Romains » — Classe : Cavalier lourd
+- Han Xin, « Dos à la rivière » — Classe : Fantassin lourd
+- Yue Fei, « Le Dos tatoué » — Classe : Fantassin lourd
+- Toyotomi Hideyoshi, « Le Singe » — Classe : Fantassin léger
+- Akbar, « Le Grand » — Classe : Cavalier lourd
+- Babur, « Le Tigre » — Classe : Artillerie
+- George S. Patton, « Vieux Sang et Tripes » — Classe : Fantassin moderne
+- Ulysses S. Grant, « Reddition sans conditions » — Classe : Fusilier
+- Pyrrhus, « La Victoire à la Pyrrhus » — Classe : Piquier
+- Épaminondas, « Le Tombeur de Sparte » — Classe : Fantassin lourd
+- Brennus, « Malheur aux vaincus » — Classe : Fantassin lourd
+- Ambiorix, « Le Roi des Éburons » — Classe : Fantassin léger
+- Tomyris, « La Reine qui a tué Cyrus » — Classe : Archer à cheval
+- Zénobie, « La Reine de Palmyre » — Classe : Cavalier lourd
+- Quang Trung, « L'Éclair du Têt » — Classe : Fantassin léger
+- Tōgō Heihachirō, « Le Nelson de l'Orient » — Classe : Artillerie
+- Kusunoki Masashige, « Le Samouraï loyal » — Classe : Fantassin léger
+- Zhang Liao, « Celui qui fait taire les enfants » — Classe : Cavalier léger
+- Ma Chao, « Le Splendide » — Classe : Cavalier léger
+- Huang Zhong, « Le Vieux Général » — Classe : Archer
+- Lê Lợi, « Le Roi à l'épée du lac » — Classe : Fantassin léger
 ## De côté (à ressortir si besoin)
 
 - ✅ Les anciens « de côté » (Godefroy de Bouillon, Du Guesclin, le Grand Condé, Turenne, La Fayette, Davout, Guillaume le Conquérant, Wellington, Dessalines, Geronimo) sont entrés en généraux rares le 30/11.
