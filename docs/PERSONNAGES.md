@@ -93,7 +93,7 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 - Subötaï, « Le Chien de guerre » — Classe : Cavalier · Profil : Guerrier
 - Nader Shah, « Le Berger de la nation » — Classe : Cavalier · Profil : Guerrier
   - 🔒 Tyran du mode histoire (quartier 42, difficulté 8, à la place de Xerxès) : jouable seulement une fois vaincu dans l'histoire.
-- Mehmed II, « Fatih, le Conquérant » — Classe : Soldat à pied · Profil : Stratège
+- Mehmed II, « Fatih, le Conquérant » — Classe : Soldat à pied · Profil : Guerrier
 - Toussaint Louverture, « Le Spartacus noir » — Classe : Soldat à pied · Profil : Guerrier
 - Ri Boku, « Le Dernier Rempart de Zhao » — Classe : Cavalier · Profil : Stratège
 - Ousen, « L'Homme le plus dangereux de Qin » — Classe : Soldat à pied · Profil : Stratège
