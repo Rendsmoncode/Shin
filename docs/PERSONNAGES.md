@@ -279,6 +279,8 @@ Deux généraux invaincus, absents de la légende des 7. ✅ **Pas uniques, mais
 - Livaï (L'Attaque des Titans), « Le soldat le plus fort de l'humanité »
 - Benkei, « La Mort debout »
 - Achille, « Achille aux pieds légers »
+- Hercule (Héraclès, mythologie grecque), « Les Douze Travaux »
+  - Lore : le héros le plus fort de la mythologie grecque. Il étrangle des serpents au berceau, puis accomplit douze travaux impossibles : il tue le lion de Némée à mains nues (et porte sa peau en armure), l'hydre de Lerne aux têtes qui repoussent, nettoie les écuries d'Augias en détournant deux fleuves, ramène Cerbère des Enfers. Personnage de mythe (comme Achille), pas de dimension religieuse mise en avant. Détail signature : la peau de lion et la massue.
 - Cristiano Ronaldo, « El Bicho »
 - Lionel Messi, « La Pulga »
 - Muhammad Ali, « The Greatest »
