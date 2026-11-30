@@ -153,6 +153,14 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 ## Généraux épiques
 
+- Zhang Fei (Chine, IIᵉ-IIIᵉ siècle), « Le Rempart de Changban » — Classe : Soldat à pied · Profil : Guerrier
+  - Lore : frère juré de Liu Bei et Guan Yu (le serment du Jardin des pêchers). À Changban (208), seul sur un pont avec une vingtaine de cavaliers, il fait reculer l'armée de Cao Cao par son seul cri. Liens : Guan Yu, Liu Bei, Cao Cao.
+- Liu Bei (Chine, IIᵉ-IIIᵉ siècle), « Le Seigneur de la vertu » — Classe : Cavalier · Profil : Stratège
+  - Lore : vendeur de sandales devenu empereur du royaume de Shu ; il va trois fois chercher Zhuge Liang dans sa chaumière pour en faire son stratège. Liens : Guan Yu, Zhang Fei, Zhuge Liang, Cao Cao (rival).
+- Marc Antoine (Rome, Iᵉʳ siècle av. J.-C.), « Le Bras droit de César » — Classe : Cavalier · Profil : Guerrier
+  - Lore : officier de cavalerie de César, il venge son assassinat puis partage le monde romain avant de tout perdre avec Cléopâtre à Actium (31 av. J.-C.). Liens : César, Cléopâtre, Agrippa.
+- Pompée (Rome, Iᵉʳ siècle av. J.-C.), « Le Grand » (*Magnus*, son vrai surnom) — Classe : Cavalier · Profil : Stratège
+  - Lore : il nettoie la Méditerranée des pirates en trois mois et conquiert l'Orient, puis affronte César dans la guerre civile ; vaincu à Pharsale, il est assassiné en Égypte. Lien : César (rival).
 - Huo Qubing (Chine, IIᵉ siècle av. J.-C.), « Le Champion des armées » (son titre de « marquis Champion ») — Classe : Cavalier · Profil : Guerrier
   - Lore : général à 17 ans, il poursuit les Xiongnu jusqu'au fond de la Mongolie et remporte victoire sur victoire ; mort à 23 ans.
 - Eulji Mundeok (Corée, VIIᵉ siècle), « Le Vainqueur de Salsu » — Classe : Cavalier · Profil : Stratège
@@ -652,6 +660,13 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 - Cuauhtémoc, « L'Aigle qui tombe » — Classe : Soldat à pied · Profil : Guerrier
 - Tupac Amaru II, « Le Dernier Inca rebelle » — Classe : Soldat à pied · Profil : Stratège
 - Osman Iᵉʳ, « Le Fondateur » — Classe : Cavalier · Profil : Guerrier
+- Agrippa, « Le Vainqueur d'Actium » — Classe : Soldat à pied · Profil : Stratège
+- Marius, « Le Troisième Fondateur de Rome » — Classe : Soldat à pied · Profil : Guerrier
+- Hamilcar Barca, « La Foudre » (sens de *Barca*) — Classe : Cavalier · Profil : Stratège
+- Thémistocle, « Le Vainqueur de Salamine » — Classe : Soldat à pied · Profil : Stratège
+- Lü Meng, « Celui qui a piégé Guan Yu » — Classe : Soldat à pied · Profil : Stratège
+- Mou Ten (*Kingdom*), « Le Rival en génie de Shin » — Classe : Cavalier · Profil : Stratège
+- Ou Hon (*Kingdom*), « Le Rival à la lance de Shin » — Classe : Cavalier lourd · Profil : Guerrier
 ## De côté (à ressortir si besoin)
 
 - ✅ Les anciens « de côté » (Godefroy de Bouillon, Du Guesclin, le Grand Condé, Turenne, La Fayette, Davout, Guillaume le Conquérant, Wellington, Dessalines, Geronimo) sont entrés en généraux rares le 30/11.
