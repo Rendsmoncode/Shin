@@ -40,7 +40,7 @@ Le mentor apprend la **bataille rangée** (les trois en même temps). On rejoue 
 
 ## 5. Attila, à trois 🎬
 
-Le premier tyran commun. **Les trois s'allient dans la même bataille** : **500 soldats chacun contre 2 000**. Attila (4) devient recrutable.
+Le premier tyran commun. **Les trois s'allient dans la même bataille** : **chacun avec ses soldats de l'époque (N quartiers × 100, voir `REGLES.md`), contre une armée un peu plus grosse que les trois réunies**, une fois sa mission faite et Attila encerclé. Attila (4) devient recrutable.
 
 ## 6. La triade et la mort des mentors 🎬 (vers 1 000 soldats chacun)
 

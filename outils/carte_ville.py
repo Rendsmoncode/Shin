@@ -568,6 +568,26 @@ def main(entree, sortie):
                     p = centre_geo(c)
                     if p:
                         reperes.setdefault(cle, []).append(p)
+        # lieux de l'histoire repérés par leur genre (territoire d'Attila, missions des joueurs)
+        cat = None
+        if t.get("amenity") == "townhall":
+            cat = "mairie"
+        elif t.get("amenity") == "hospital":
+            cat = "hopital"
+        elif t.get("amenity") == "police":
+            cat = "police"
+        elif t.get("leisure") == "stadium":
+            cat = "stade"
+        elif t.get("amenity") in ("school", "college") and "lycee" in sans_accent(t.get("name", "")):
+            cat = "lycee"
+        elif t.get("shop") == "mall":
+            cat = "centre commercial"
+        elif t.get("landuse") == "military" or t.get("military"):
+            cat = "militaire"
+        if cat:
+            p = centre_geo(c)
+            if p:
+                reperes.setdefault(cat, []).append(p)
         if typ == "Point":
             if t.get("place") in LIEUX and t.get("name"):
                 lieux.append([t["name"], t["place"]] + list(xz(*c[:2])))

@@ -25,11 +25,11 @@ Ce cadre passe avant tout le reste du document. Les anciennes règles qui le con
   - ✅ **Chaque quartier donne 100 soldats** (le même nombre partout, pour que tout le monde soit à égalité). À la fin : 55 quartiers, **5 500 soldats** (au moins 5 000).
   - 💡 Les adversaires : n° 2 **Ray Dark** ; n° 5 **son propre ennemi** (Kyou, Henry Morgan, le Comte, ~500 hommes : perdu la première fois avec 400 soldats, puis battu après le tutoriel) ; les **tyrans** sur des numéros fixes (12 Dong Zhuo, 14 Cortés, 15 Pizarro, 17 Sylla, 19 Cao Cao, 20 Basile II, 25 Bai Qi, 30 Hulagu, 35 Oda Nobunaga, 38 Tamerlan, 42 Nader Shah, 46 Charlemagne, 50 César, 51 à 55 Alexandre, Gengis Khan, Napoléon, Staline, Hitler) ; ailleurs un **personnage du gacha**, de plus en plus fort (commun jusqu'au n° 10, rare jusqu'au 20, épique jusqu'au 35, légendaire après). Son armée : environ 70 % des soldats du joueur (un tyran : 110 %).
 - ✅ **Les lieux de l'histoire sur la carte** (Claude, 28/11, avec la confiance d'Ayoub) :
-  - le **centre-ville** (autour de l'hôtel de ville, 350 m) est un **quartier commun**, hors des trois secteurs : c'est le quartier ravagé par **Attila** le jour de la faille. Les trois joueurs l'attaquent ensemble à 5 quartiers (500 soldats chacun contre 2 000). Il ne compte pas dans les 55 : il devient ensuite le **point de rencontre** des trois ;
+  - ❌ ~~le centre-ville, cercle de 350 m~~ : remplacé par le **territoire d'Attila** (voir « Le grand redécoupage »), hors des secteurs ;
   - le **Garlaban** (les collines au nord, sans habitants) reste hors des secteurs et s'ouvre après la 1ʳᵉ guerre (lieu majeur, tâche 13) ;
   - les guerres et la triade viennent à soi (« aux portes de la ville ») : elles ne prennent pas de quartier, elles débloquent la suite ;
   - la bataille finale contre Nostradamus a lieu aux **Passons**, le quartier de Mathieu (la pierre est son manteau).
-- ✅ **Le grand redécoupage (Ayoub, 30/11 ; à faire, tâche 247)** :
+- ✅ **Le grand redécoupage (Ayoub, 30/11 ; fait, tâche 247, calcul dans `prototype/carte/decoupage.js`)** :
   - **toute la carte se prend** : d'abord tout Aubagne (Garlaban et campagne compris), puis toute la périphérie présente sur la carte. Les quartiers de campagne sont plus grands que ceux de la ville. À la fin du jeu, toute la carte est à vous trois ;
   - **les bases** : chaque joueur part d'une **base** (son hôtel de ville), placée exactement chez lui ; dans le jeu, on n'écrit que « Base » ou « Hôtel de ville », jamais d'adresse ni de nom de rue ;
   - **une mission par joueur avant Attila** : au moment où on apprend à prendre des quartiers, chacun reçoit une zone stratégique à atteindre. **Ayoub** : vers le Garlaban et La Penne (bois et ressources) et la Légion étrangère. **Mathieu** : vers le sud, l'Huveaune (l'eau) et l'autoroute (déplacements). **Nico** : vers l'est, le centre commercial (nourriture et industrie) ;
@@ -37,7 +37,7 @@ Ce cadre passe avant tout le reste du document. Les anciennes règles qui le con
   - **Attila tient une grande partie de la ville** : la mairie, les stades de foot, le lycée, l'hôpital et le commissariat. Il contrôle tout. **Pour l'attaquer, il faut l'encercler** (tous les quartiers autour de son territoire pris par les trois joueurs) ;
   - un petit lore autour de la boutique de Théo, un ami où les joueurs vont souvent (à écrire avec Ayoub).
 - ✅ **Tout le monde avance au même rythme pour l'histoire (Ayoub, 26/11)** :
-  - les grands moments demandent un nombre de soldats, donc de quartiers : **Attila 500 (5 quartiers), la triade 1 000 (10), 1ʳᵉ guerre 1 500 (15), 2ᵉ guerre 2 000 (20), 3ᵉ guerre 3 500 (35), 4ᵉ guerre 5 000 (50), vengeance 5 500 (55)** ;
+  - les grands moments demandent un nombre de soldats, donc de quartiers : **Attila à N quartiers (N = la mission + l'encerclement, le même pour les trois, calculé par la carte, environ 8 à 12), la triade à N + 5, la 1ʳᵉ guerre à N + 10, la 2ᵉ à N + 15, la 3ᵉ à 35, la 4ᵉ à 50, la vengeance à 55** (✅ redécoupage du 30/11) ;
   - celui qui a atteint le nombre ne peut plus attaquer de quartier : un message lui dit qu'**« une tempête approche, mieux vaut ne pas attaquer pour le moment »**, jusqu'à ce que le dernier le rattrape ;
   - quand les trois ont le nombre, le message **« Il est temps d'écrire l'histoire »** apparaît. Chacun accepte ou non ; le grand moment commence quand **les trois ont accepté**.
 - ✅ **Retirés** : les guerres entre joueurs (section 10), les alliances et les contrats (section 11), la trahison comme quête secrète, les quêtes de `QUETES.md`.
