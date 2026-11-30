@@ -124,6 +124,18 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 ## Généraux épiques
 
+- Ching Shih (Chine, XIXᵉ siècle), « La Reine des pirates »
+  - Lore : ancienne prostituée de Canton, elle prend la tête de la flotte de son mari pirate à sa mort et commande jusqu'à 70 000 pirates. Elle bat la marine chinoise, les Portugais et les Britanniques ; l'empire finit par lui offrir l'amnistie. Elle meurt libre et riche, à 69 ans.
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas de lien clair connu : à trouver).
+- Barberousse (Hayreddin, Empire ottoman, XVIᵉ siècle), « Le Roi d'Alger »
+  - Lore : corsaire devenu amiral de toute la flotte de Soliman le Magnifique. Il terrorise la Méditerranée et écrase la flotte de la Sainte Ligue à Préveza (1538), malgré l'infériorité numérique.
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (peut-être Barbe Blanche, par le nom : non confirmé).
+- Henry Morgan (Pays de Galles et Caraïbes, XVIIᵉ siècle), « Le Pirate gouverneur »
+  - Lore : il pille Portobelo, Maracaibo puis Panama (1671) à la tête d'une véritable armée de pirates, avant d'être anobli et nommé gouverneur adjoint de la Jamaïque.
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : le capitaine Morgan « Main de hache » (arc de Koby, lien avec Mathieu).
+- Francis Drake (Angleterre, XVIᵉ siècle), « Le Dragon » (*El Draque*, son surnom chez les Espagnols)
+  - Lore : pirate pour les Espagnols, chevalier pour les Anglais. Il fait le tour du monde (1577-1580), pille les colonies espagnoles et participe à la défaite de l'Invincible Armada (1588).
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : X Drake.
 - Che Guevara (Argentine et Cuba, XXᵉ siècle), « Guerrillero Heroico » (titre de sa photo la plus célèbre)
   - Lore : médecin argentin devenu guérillero. Il débarque à Cuba avec Fidel Castro en 1956 (82 hommes, une vingtaine de survivants). À Santa Clara (1958), avec environ 300 guérilleros, il fait dérailler un train blindé au bulldozer et prend la ville face à des milliers de soldats : le dictateur Batista s'enfuit. Côté sombre : il fait exécuter des dizaines d'opposants à la prison de La Cabaña. Capturé et exécuté en Bolivie en 1967 ; son visage est devenu l'une des images les plus reproduites au monde.
 - Jebe (Mongolie, XIIIᵉ siècle), « La Flèche »
@@ -297,9 +309,25 @@ Raretés : rare et épique (environ 30 épiques). Les guerriers mystiques sont a
 - Hua Mulan (Chine, légende, IVᵉ-VIᵉ siècle), « Ni vue ni connue »
   - Lore : personnage de légende (la *Ballade de Mulan*). Elle se fait passer pour un homme pour partir à la guerre à la place de son vieux père, se bat douze ans sans qu'aucun camarade ne découvre qu'elle est une femme, refuse tous les honneurs de l'empereur et rentre chez elle sur un chameau. 💡 Capacité possible : déguisement / infiltration (invisible dans le brouillard de guerre).
 - Lagertha, « La Skjaldmö »
+- Olivier Levasseur, « La Buse » (France, XVIIIᵉ siècle)
+  - Lore : pirate de l'océan Indien. Sur l'échafaud (1730), il aurait jeté un cryptogramme dans la foule en criant « Mon trésor à qui saura le comprendre ! ». On cherche encore ce trésor. 💡 Lien avec les trésors et l'archéologue.
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas de lien clair connu : à trouver).
+- Anne Bonny (Irlande et Caraïbes, XVIIIᵉ siècle)
+  - Lore : femme pirate de l'équipage de Calico Jack, réputée plus féroce que les hommes. Quand l'équipage, ivre, se rend sans combattre, elle et Mary Read se battent seules contre les soldats.
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : Jewelry Bonney.
+- Mary Read (Angleterre et Caraïbes, XVIIIᵉ siècle)
+  - Lore : déguisée en homme dès l'enfance, soldat puis pirate ; compagne d'armes d'Anne Bonny. Lien : Anne Bonny, Hua Mulan (le déguisement).
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas de lien clair connu : à trouver).
+- Bartholomew Roberts, « Black Bart » (Pays de Galles, XVIIIᵉ siècle)
+  - Lore : le pirate qui a capturé le plus de navires de l'âge d'or, plus de 400 en trois ans. Il ne buvait que du thé.
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : Bartholomew Kuma.
+- Jean Bart (France, XVIIᵉ siècle), « Le Corsaire de Louis XIV »
+  - Lore : corsaire de Dunkerque, il prend des centaines de navires ennemis. Capturé par les Anglais, il s'évade à la rame jusqu'en France. Anobli par Louis XIV.
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : Jean Bart (équipage de Trafalgar Law).
 - Björn Côtes-de-Fer, « Côtes-de-Fer »
 - Manfred von Richthofen, « Le Baron rouge »
 - Barbe Noire
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : Marshall D. Teach (Barbe Noire).
 - Simo Häyhä, « La Mort blanche »
 - Vassili Zaïtsev
 - Audie Murphy
