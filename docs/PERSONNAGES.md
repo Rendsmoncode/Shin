@@ -292,7 +292,7 @@ Raretés : rare et épique (environ 30 épiques). Les guerriers mystiques sont a
 - Le Cid, « El Campeador »
 - Robin des Bois, « Le Prince des voleurs »
 - Guillaume Tell
-- Hua Mulan (Chine, légende, IVᵉ-VIᵉ siècle), « Qui saurait dire ? » (dernier vers de la *Ballade de Mulan*)
+- Hua Mulan (Chine, légende, IVᵉ-VIᵉ siècle), « Douze ans sous l'armure »
   - Lore : personnage de légende (la *Ballade de Mulan*). Elle se fait passer pour un homme pour partir à la guerre à la place de son vieux père, se bat douze ans sans qu'aucun camarade ne découvre qu'elle est une femme, refuse tous les honneurs de l'empereur et rentre chez elle sur un chameau. 💡 Capacité possible : déguisement / infiltration (invisible dans le brouillard de guerre).
 - Lagertha, « La Skjaldmö »
 - Björn Côtes-de-Fer, « Côtes-de-Fer »
