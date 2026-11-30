@@ -420,6 +420,61 @@ Raretés : rare et épique (environ 30 épiques). Les guerriers mystiques sont a
 
 ### Rares
 
+- Alvin York, « Le Sergent York »
+- Roy Benavidez, « Le Béret vert aux 37 blessures »
+- Lachhiman Gurung, « Le Gurkha à une main »
+- Dipprasad Pun, « Le Gurkha du toit »
+- Ishar Singh, « Les 21 de Saragarhi »
+- Witold Pilecki, « Le Volontaire d'Auschwitz »
+- Missak Manouchian, « L'Affiche rouge »
+- Honda Tadakatsu, « Le Guerrier jamais blessé »
+- Tachibana Ginchiyo, « La Femme seigneur »
+- Nakano Takeko, « La Naginata d'Aizu »
+- Fūma Kotarō, « Le Démon du clan Fūma »
+- Ishikawa Goemon, « L'Homme du chaudron »
+- Taishi Ci, « Le Duelliste de Sun Ce »
+- Gan Ning, « Le Pirate aux grelots »
+- Pancho Villa, « Le Centaure du Nord »
+- Emiliano Zapata, « Terre et liberté »
+- François l'Olonnais, « Le Fléau des Espagnols »
+- Grace O'Malley, « La Reine pirate d'Irlande »
+- Calico Jack, « Le Drapeau aux sabres »
+- Louis Mandrin, « Le Robin des Bois du Dauphiné »
+- Cartouche, « Le Roi des voleurs de Paris »
+- Billy the Kid, « Le Kid »
+- Wyatt Earp, « Le Marshal d'OK Corral »
+- Davy Crockett, « Le Roi de la frontière »
+- Annie Oakley, « Petite Tireuse d'élite »
+- Cochise, « Le Chef jamais pris »
+- Milon de Crotone, « Le Lutteur au taureau »
+- Le Chevalier de Saint-Georges, « Le Mozart noir »
+- Théagène de Thasos, « L'Invaincu d'Olympie »
+- Flamma, « Le Gladiateur qui refusa la liberté »
+- Hussard ailé
+- Samouraï
+- Mamelouk
+- Cosaque
+- Highlander écossais
+- Zouave
+- Tirailleur sénégalais
+- Chasseur alpin
+- Garde suisse
+- Lansquenet
+- Arbalétrier génois
+- Archer mongol
+- Chevalier teutonique
+- Immortel perse
+- Moine-guerrier (sōhei)
+- Chauffeur de taxi marseillais, « Je connais un raccourci »
+- Vendeur de panisses, « Chaud, chaud ! »
+- Pêcheur du Vieux-Port, « Il était gros comme ça »
+- Agent de la CAF, « Il manque un justificatif »
+- Conseiller France Travail, « Vous avez bien actualisé ? »
+- Facteur, « Vous étiez absent »
+- Agent SNCF, « Train supprimé »
+- Kebabier, « Salade, tomate, oignon ? »
+- Coiffeur de quartier, « Je te fais un dégradé ? »
+- Gamer, « Attends, je finis ma game »
 - Jean Lafitte (Louisiane, XIXᵉ siècle), « Le Gentilhomme pirate » ; 🎨 référence *One Piece* : Laffitte.
 - Hoplite spartiate
 - Légionnaire romain
@@ -510,9 +565,57 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 
 - ❌ Pas de généraux rares (décision du 12/11).
 
+
+✅ Ajoutés le 30/11 (surnoms à revoir, lore à écrire) :
+
+- Michel Ney, « Le Brave des braves »
+- Joachim Murat, « Le Premier Cavalier d'Europe »
+- Louis-Nicolas Davout, « Le Maréchal de fer »
+- Jean Lannes, « Le Roland de l'armée »
+- André Masséna, « L'Enfant chéri de la victoire »
+- Jean-Baptiste Kléber, « Le Géant d'Égypte »
+- Bertrand du Guesclin, « Le Dogue noir de Brocéliande »
+- Le Grand Condé, « Le Vainqueur de Rocroi »
+- Turenne, « Le Maître de Napoléon »
+- La Fayette, « Le Héros des deux mondes »
+- Godefroy de Bouillon, « L'Avoué du Saint-Sépulcre »
+- Guillaume le Conquérant, « Le Bâtard »
+- Wellington, « Le Duc de fer »
+- Jean-Jacques Dessalines, « L'Empereur d'Haïti »
+- Geronimo, « Celui qui bâille »
+- Gustave II Adolphe, « Le Lion du Nord »
+- Pierre le Grand, « Le Tsar charpentier »
+- George Washington, « Le Père de la nation »
+- Horatio Nelson, « Le Héros de Trafalgar »
+- Giuseppe Garibaldi, « La Chemise rouge »
+- Gueorgui Joukov, « Le Maréchal de la victoire »
+- Mustafa Kemal Atatürk, « Le Père des Turcs »
+- José de San Martín, « Le Passeur des Andes »
+- Pachacutec, « Celui qui renverse le monde »
+- Bélisaire, « Le Dernier des Romains »
+- Han Xin, « Dos à la rivière »
+- Yue Fei, « Le Dos tatoué »
+- Toyotomi Hideyoshi, « Le Singe »
+- Akbar, « Le Grand »
+- Babur, « Le Tigre »
+- George S. Patton, « Vieux Sang et Tripes »
+- Ulysses S. Grant, « Reddition sans conditions »
+- Pyrrhus, « La Victoire à la Pyrrhus »
+- Épaminondas, « Le Tombeur de Sparte »
+- Brennus, « Malheur aux vaincus »
+- Ambiorix, « Le Roi des Éburons »
+- Tomyris, « La Reine qui a tué Cyrus »
+- Zénobie, « La Reine de Palmyre »
+- Quang Trung, « L'Éclair du Têt »
+- Tōgō Heihachirō, « Le Nelson de l'Orient »
+- Kusunoki Masashige, « Le Samouraï loyal »
+- Zhang Liao, « Celui qui fait taire les enfants »
+- Ma Chao, « Le Splendide »
+- Huang Zhong, « Le Vieux Général »
+- Lê Lợi, « Le Roi à l'épée du lac »
 ## De côté (à ressortir si besoin)
 
-- Proposés en épique, non retenus pour l'instant : Godefroy de Bouillon, Bertrand du Guesclin, le Grand Condé, Turenne, La Fayette, Davout, Guillaume le Conquérant, Wellington, Dessalines, Geronimo
+- ✅ Les anciens « de côté » (Godefroy de Bouillon, Du Guesclin, le Grand Condé, Turenne, La Fayette, Davout, Guillaume le Conquérant, Wellington, Dessalines, Geronimo) sont entrés en généraux rares le 30/11.
 
 ## Cartes d'attaque spéciale
 
