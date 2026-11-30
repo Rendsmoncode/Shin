@@ -32,7 +32,7 @@ On arrive sur la carte et on découvre **son quartier** ; sa vraie maison devien
 
 ## 3. Trop fort pour nous 🎬 (défaite obligatoire)
 
-Sans vraiment comprendre les règles, chacun tombe sur **son propre ennemi**, trop fort (environ 500 hommes) : **Kyou** (provisoire) pour Shin (2), **le colonel Morgan** pour Koby (2), **le Comte** pour Guts (2). Défaite, puis arrivée du **mentor** : **Ouki**, **Garp**, **le Chevalier squelette**.
+Sans vraiment comprendre les règles, chacun tombe sur **son propre ennemi**, trop fort (environ 500 hommes) : **Kyou** (provisoire) pour Shin (2), **Henry Morgan** pour Koby (2), **le Comte** pour Guts (2). Défaite, puis arrivée du **mentor** : **Ouki**, **Garp**, **le Chevalier squelette**.
 
 ## 4. Le tutoriel et la revanche 🎬
 
@@ -127,7 +127,7 @@ Contre **Nostradamus** (10+). En plein combat, il révèle ce qu'est la pierre :
 |---|---|---|---|
 | 0-1 | 🎬 La faille, la fusion, la voie | — | — |
 | 2 | Son quartier | voisins | quartiers neutres |
-| 3 | 🎬 Trop fort pour nous (perdu) | 500 | Kyou 2, Morgan 2, le Comte 2 |
+| 3 | 🎬 Trop fort pour nous (perdu) | 500 | Kyou 2, Henry Morgan 2, le Comte 2 |
 | 4 | 🎬 Tutoriel et revanche | 500 | les mêmes |
 | 5 | 🎬 Attila, à trois | 3 × 500 | Attila 4 |
 | 6 | 🎬 La triade (perdu), mort des mentors | 1 000 | Qin Shi Huang, Imu, Griffith 10 |
@@ -148,7 +148,7 @@ Contre **Nostradamus** (10+). En plein combat, il révèle ce qu'est la pierre :
 
 | Note | Sens | Exemples |
 |---|---|---|
-| 1-2 | Un ennemi de quartier | Kyou, Morgan, le Comte |
+| 1-2 | Un ennemi de quartier | Kyou, Henry Morgan, le Comte |
 | 3-4 | Un vrai chef, il faut une stratégie | Attila, Mangoku, Dong Zhuo |
 | 5-6 | Un grand nom, un adversaire de guerre | Crocodile, Zodd, Cortés, Sylla, Basile II, Doflamingo, Rinko, Rosine, Vlad III |
 | 7-8 | Un des plus forts de son univers | Richard Cœur de Lion, Bai Qi, Hulagu, Oda Nobunaga, Hou Ken, Kizaru, Grunbeld, Tamerlan, Nader Shah, Charlemagne, César |
@@ -187,8 +187,8 @@ Le **palier du gacha** (les taux des coffres communs achetés avec les pièces) 
 |---|---|---|---|---|
 | 1 | 🎬 La fusion | — | 1 000 pièces de départ (10 coffres communs + 1 coffre rare) | — |
 | 2 | Son quartier | quartiers neutres | 100 pièces par quartier neutre pris (les 5 premiers + 2 coffres par quartier pris) | — |
-| 3 | 🎬 Trop fort pour nous (perdu) | Kyou 2 · Morgan 2 · le Comte 2 | rien | — |
-| 4 | 🎬 Tutoriel et revanche | Kyou 2 · Morgan 2 · le Comte 2 | 200 pièces | Rare |
+| 3 | 🎬 Trop fort pour nous (perdu) | Kyou 2 · Henry Morgan 2 · le Comte 2 | rien | — |
+| 4 | 🎬 Tutoriel et revanche | Kyou 2 · Henry Morgan 2 · le Comte 2 | 200 pièces | Rare |
 | 5 | 🎬 Attila, à trois | Attila 4 | Attila (donné à chacun) + 300 pièces + 10 coffres communs | Rare |
 | 6 | 🎬 La triade (perdu), mort des mentors | Qin Shi Huang · Imu · Griffith 10 | objet du mentor ; palier 2 + 10 coffres rares + 1 coffre épique | — |
 | — | ⚔️ Tyran | Dong Zhuo 4 | 200 pièces ; chance d'avoir le tyran 20 % + 5 coffres rares + coffre épique | Rare |
