@@ -73,6 +73,12 @@ Les fiches remplies sont dans le jeu (onglet **Fiches**), fichier de référence
 
 - ✅ **Les rares** (Ayoub, 30/11) : ils tombent très souvent. Comme tous les personnages du gacha, ils peuvent être **homme clé** ou servir dans les **troupes**.
 - ✅ **La classe** : chaque personnage a une classe (un type d'unité de `REGLES.md`) qui correspond à ce qu'il était : un cavalier parthe est forcément cavalier, un archer forcément archer. Faite pour les rares ; reste à faire pour les autres raretés.
+- ✅ **Qui peut être une troupe** (Ayoub, 30/11) :
+  - **Un général non guerrier** (profil stratège) ne peut **jamais** être une troupe : il est seulement **dirigeant** (grand général, général ou chef d'unité).
+  - **Les 7 Sous les Cieux, Khalid et Žižka** sont un cas spécial : ils peuvent aussi servir de **troupe**, et ils ont alors la puissance d'un **guerrier mystique**.
+  - **Les généraux guerriers** (profil combattant) peuvent être une troupe ; pour les légendaires, leurs stats sont à peine inférieures à celles des guerriers mystiques.
+  - Les **guerriers mystiques**, les **soldats d'élite** et les **rares** peuvent être une troupe.
+- ✅ **Détacher une unité en pleine bataille** : on peut détacher un groupe pour en faire une unité ; **n'importe qui** peut être à sa tête. Les généraux non guerriers laissés au camp peuvent rejoindre ces unités pour les diriger.
 
 - ✅ **30 généraux légendaires au maximum** (décision d'Ayoub, 30/11) : pour en monter un nouveau, il faut en descendre un.
 

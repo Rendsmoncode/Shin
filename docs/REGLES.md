@@ -433,6 +433,12 @@ Améliorations : voir « Amélioration des troupes » (section 9 bis) : chars de
 - ✅ **Le général reste dans son quartier général.** Certains généraux ont une aptitude qui leur permet d'en sortir (par exemple Kanki pour la ruse, ou Souvorov pour rejoindre la bataille).
 - ✅ **Défense du quartier général** : le général a une barre de vie bien plus grande que les autres, et des soldats restent forcément au quartier général pour le protéger. Il peut résister un temps à une attaque trop nombreuse, mais pas longtemps.
 - ✅ **Hommes clés** : le général, les sous-généraux, les chefs d'unité et les guerriers mystiques (2 guerriers mystiques maximum par général). C'est tout.
+- ✅ **Qui peut être une troupe** (Ayoub, 30/11) :
+  - **Un général non guerrier** (profil stratège) ne peut **jamais** être une troupe : il est seulement **dirigeant** (grand général, général ou chef d'unité).
+  - **Les 7 Sous les Cieux, Khalid et Žižka** sont un cas spécial : ils peuvent aussi servir de **troupe**, et ils ont alors la puissance d'un **guerrier mystique**.
+  - **Les généraux guerriers** (profil combattant) peuvent être une troupe ; pour les légendaires, leurs stats sont à peine inférieures à celles des guerriers mystiques.
+  - Les **guerriers mystiques**, les **soldats d'élite** et les **rares** peuvent être une troupe.
+- ✅ **Détacher une unité en pleine bataille** : on peut détacher un groupe pour en faire une unité ; **n'importe qui** peut être à sa tête. Les généraux non guerriers laissés au camp peuvent rejoindre ces unités pour les diriger.
 - ✅ **Actions** : chaque homme clé peut réaliser 1 action par tour, dans la limite d'actions par tour.
 - ✅ **Mort d'un sous-général** : ses hommes perdent la raison et sont étourdis pendant un temps (durée en tours à fixer). Ensuite, le joueur choisit de les renvoyer au quartier général ou de les envoyer dans une autre armée, et répartit le nombre d'hommes comme il veut.
 - ✅ **Déroulement d'un tour** (12/11) : un tour, c'est le moment où un joueur joue (puis vient le tour de l'autre).
