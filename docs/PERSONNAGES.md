@@ -279,8 +279,10 @@ Deux généraux invaincus, absents de la légende des 7. ✅ **Pas uniques, mais
 - Livaï (L'Attaque des Titans), « Le soldat le plus fort de l'humanité »
 - Benkei, « La Mort debout »
 - Achille, « Achille aux pieds légers »
-- Hercule (Héraclès, mythologie grecque), « Les Douze Travaux »
+- Hercule (Héraclès, mythologie grecque), « Le Fils de la foudre »
   - Lore : le héros le plus fort de la mythologie grecque. Il étrangle des serpents au berceau, puis accomplit douze travaux impossibles : il tue le lion de Némée à mains nues (et porte sa peau en armure), l'hydre de Lerne aux têtes qui repoussent, nettoie les écuries d'Augias en détournant deux fleuves, ramène Cerbère des Enfers. Personnage de mythe (comme Achille), pas de dimension religieuse mise en avant. Détail signature : la peau de lion et la massue.
+- Gilgamesh (roi d'Uruk, Mésopotamie, vers 2700 av. J.-C.), « Celui qui a vu l'abîme » (premiers mots de son épopée, *Sha naqba imuru*)
+  - Lore : héros du plus vieux grand récit de l'humanité. Roi tyrannique et surpuissant, il se lie d'amitié avec l'homme sauvage Enkidu ; ensemble, ils tuent le géant Humbaba et le Taureau céleste. À la mort d'Enkidu, il part chercher l'immortalité au bout du monde, rencontre Utnapishtim, survivant du Déluge, obtient la plante de jeunesse… qu'un serpent lui vole. 💡 Piste de lore : sa tombe aurait été repérée à Uruk en 2003, et des rumeurs parlent d'une tentative de le ressusciter. Lien : Hercule, Achille (héros antiques).
 - Cristiano Ronaldo, « El Bicho »
 - Lionel Messi, « La Pulga »
 - Muhammad Ali, « The Greatest »
