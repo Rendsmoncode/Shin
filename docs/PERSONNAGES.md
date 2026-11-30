@@ -153,6 +153,20 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 ## Généraux épiques
 
+- Huo Qubing (Chine, IIᵉ siècle av. J.-C.), « Le Champion des armées » (son titre de « marquis Champion ») — Classe : Cavalier · Profil : Guerrier
+  - Lore : général à 17 ans, il poursuit les Xiongnu jusqu'au fond de la Mongolie et remporte victoire sur victoire ; mort à 23 ans.
+- Eulji Mundeok (Corée, VIIᵉ siècle), « Le Vainqueur de Salsu » — Classe : Cavalier · Profil : Stratège
+  - Lore : en 612, il attire une armée chinoise des Sui annoncée à plus de 300 000 hommes jusqu'à la rivière Salsu et l'anéantit : quelques milliers seulement rentrent.
+- Maharana Pratap (Inde, XVIᵉ siècle), « Le Cavalier de Chetak » — Classe : Cavalier · Profil : Guerrier
+  - Lore : il résiste toute sa vie à l'empire moghol d'Akbar ; à Haldighati (1576), son cheval Chetak, blessé, le sauve en franchissant un torrent avant de mourir. Lien : Akbar.
+- Koxinga (Chine, XVIIᵉ siècle), « Le Seigneur au nom impérial » (son vrai surnom) — Classe : Soldat à pied · Profil : Guerrier
+  - Lore : fils d'un pirate, il chasse les Hollandais de Taïwan (1662) et y fonde son propre royaume.
+- Mou Bu (*Kingdom*, royaume de Qin), « Le Plus Fort de Chine » (comme il se présente lui-même) — Classe : Cavalier lourd · Profil : Guerrier
+  - Lore : général de Qin à la force brute, père de Mou Ten. Liens : Ouki, Kanki, Ousen.
+- Rollon (Vikings, Xᵉ siècle), « Le Marcheur » (Göngu-Hrólfr : trop grand pour un cheval, selon la saga) — Classe : Soldat à pied · Profil : Guerrier
+  - Lore : chef viking qui assiège Paris et obtient du roi de France la terre qui deviendra la Normandie (911). Liens : Ragnar, Björn, Ivar.
+- Ivar le Désossé (Vikings, IXᵉ siècle), « Le Désossé » (son vrai surnom) — Classe : Soldat à pied · Profil : Stratège
+  - Lore : fils de Ragnar ; à la tête de la Grande Armée viking, il conquiert l'York et une grande partie de l'Angleterre pour venger son père. Liens : Ragnar, Björn, Rollon.
 - Tipu Sultan (Inde, XVIIIᵉ siècle), « Le Tigre de Mysore » — Classe : Soldat à pied · Profil : Guerrier
   - Lore : il bat plusieurs fois les Britanniques avec des roquettes à tube de fer, ancêtres des roquettes modernes. Il meurt l'épée à la main en défendant sa capitale (1799).
 - Zhou Yu (Chine, IIᵉ-IIIᵉ siècle), « Le Maître de la Falaise rouge » — Classe : Archer · Profil : Stratège
@@ -380,6 +394,8 @@ Raretés : rare et épique (environ 30 épiques). Les guerriers mystiques sont a
 - Hua Mulan (Chine, légende, IVᵉ-VIᵉ siècle), « Ni vue ni connue » — Classe : Soldat à pied
   - Lore : personnage de légende (la *Ballade de Mulan*). Elle se fait passer pour un homme pour partir à la guerre à la place de son vieux père, se bat douze ans sans qu'aucun camarade ne découvre qu'elle est une femme, refuse tous les honneurs de l'empereur et rentre chez elle sur un chameau. 💡 Capacité possible : déguisement / infiltration (invisible dans le brouillard de guerre).
 - Lagertha, « La Skjaldmö » — Classe : Soldat à pied
+- Roland (France, VIIIᵉ siècle, légende), « Le Porteur de Durandal » — Classe : Cavalier lourd
+  - Lore : neveu de Charlemagne ; à Roncevaux (778), il tient l'arrière-garde jusqu'à la mort et refuse de sonner du cor pour appeler à l'aide. Liens : Charlemagne, le roi Arthur.
 - Zhao Yun (Chine, IIᵉ-IIIᵉ siècle), « Le Dragon de Changban » — Classe : Cavalier
   - Lore : à Changban (208), il traverse seul l'armée de Cao Cao, le fils de son seigneur dans les bras (récit embelli par le roman). Liens : Guan Yu, Zhang Fei, Cao Cao.
 - Dian Wei (Chine, IIᵉ siècle), « Celui qui tint la porte » — Classe : Soldat à pied
@@ -627,6 +643,16 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 - Ma Chao, « Le Splendide » — Classe : Cavalier · Profil : Guerrier
 - Huang Zhong, « Le Vieux Général » — Classe : Archer · Profil : Guerrier
 - Lê Lợi, « Le Roi à l'épée du lac » — Classe : Soldat à pied · Profil : Guerrier
+- Tou (*Kingdom*), « Le Bras droit d'Ouki » — Classe : Cavalier lourd · Profil : Guerrier
+- Yeon Gaesomun, « Le Seigneur aux cinq épées » — Classe : Soldat à pied · Profil : Guerrier
+- Gang Gam-chan, « Le Vainqueur de Gwiju » — Classe : Cavalier · Profil : Stratège
+- Miltiade, « Le Vainqueur de Marathon » — Classe : Soldat à pied · Profil : Stratège
+- Massinissa, « Le Roi des Numides » — Classe : Cavalier · Profil : Guerrier
+- Yaa Asantewaa, « La Reine-mère de guerre » — Classe : Soldat à pied · Profil : Stratège
+- Cuauhtémoc, « L'Aigle qui tombe » — Classe : Soldat à pied · Profil : Guerrier
+- Tupac Amaru II, « Le Dernier Inca rebelle » — Classe : Soldat à pied · Profil : Stratège
+- Osman Iᵉʳ, « Le Fondateur » — Classe : Cavalier · Profil : Guerrier
+- Saad ibn Abi Waqqas, « Le Vainqueur de Qadisiyya » — Classe : Archer · Profil : Guerrier
 ## De côté (à ressortir si besoin)
 
 - ✅ Les anciens « de côté » (Godefroy de Bouillon, Du Guesclin, le Grand Condé, Turenne, La Fayette, Davout, Guillaume le Conquérant, Wellington, Dessalines, Geronimo) sont entrés en généraux rares le 30/11.
