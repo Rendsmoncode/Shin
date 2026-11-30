@@ -44,9 +44,9 @@ Les fiches remplies sont dans le jeu (onglet **Fiches**), fichier de référence
 | Rareté | Aptitudes passives | En plus pour un général | En plus |
 |---|---|---|---|
 | Commun | 1 | aptitude de leader (faible) | — |
-| Rare | 1 | aptitude de leader + attaque spéciale (un type) | — |
-| Épique | 2 | idem | 1 formation ou stratégie spéciale |
-| Légendaire | 2 | idem, en plus fort | 2 formations ou stratégies spéciales |
+| Rare | 1 | aptitude de leader (pas d'attaque spéciale, Ayoub 30/11) | — |
+| Épique | 2 | aptitude de leader (pas d'attaque spéciale, Ayoub 30/11) | 1 formation ou stratégie spéciale |
+| Légendaire | 2 | aptitude de leader + attaque spéciale (un type) | 2 formations ou stratégies spéciales |
 | Sous les Cieux | 3 | attaque spéciale des **deux** types (coup de grâce et effet) | 2 ou plus |
 | Guerrier mystique | 2 | — | attaque spéciale très puissante (capable de battre une armée seul) |
 
@@ -679,7 +679,7 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 
 | Personnage | Pouvoir | Couleurs |
 |---|---|---|
-| Vlad III | ✅ Le sang (pas Dracula : c'est Vlad III, l'homme). Des gens empalés autour de lui, obligatoire. On doit voir sa folie | rouge sang, noir |
+| Vlad III | ✅ Le sang (pas Dracula : c'est Vlad III, l'homme). Des gens empalés autour de lui, obligatoire. On doit voir sa folie (seulement comme tyran adversaire du mode histoire : les épiques n'ont pas d'attaque spéciale) | rouge sang, noir |
 | Jeanne d'Arc | ✅ Lumière, dans un style vitrail | blanc, or, couleurs de vitrail |
 | Jan Žižka | ✅ Feu noir | noir, braises rouges |
 | Bai Qi | ✅ La mort : immobile au bord de la fosse, on le voit décider d'enterrer 400 000 hommes vivants. Prestance, il se pense très au-dessus des autres, côté presque blasphématoire | noir, gris os, rouge sombre |
@@ -700,7 +700,7 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 | Tamerlan | 💡 Le fer (Timur veut dire « fer ») : métal en fusion | orange, acier |
 | Oda Nobunaga | 💡 Flammes du Roi démon | violet, rouge |
 | Yi Sun-sin | ✅ La mer, vagues | bleu profond |
-| Hulagu | 💡 L'encre noire (le Tigre noirci par les livres de Bagdad) | noir |
+| Hulagu | 💡 L'encre noire (le Tigre noirci par les livres de Bagdad) (seulement comme tyran adversaire du mode histoire : les épiques n'ont pas d'attaque spéciale) | noir |
 | Sun Tzu | 💡 Brouillard, illusions | gris, vert pâle |
 | Bruce Lee | ✅ Une vraie image de lui | — |
 | Muhammad Ali | ✅ Une vraie image de lui (jeu privé, entre amis : pas de souci de droits) | — |
