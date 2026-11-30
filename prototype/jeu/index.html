@@ -34,11 +34,12 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 <header class="barre">
   <a class="logo" href="../" title="Retour à l'accueil">SHIN</a>
   <nav role="tablist" aria-label="Écrans du jeu" id="onglets"></nav>
-  <div class="ressources" aria-label="Ressources (pas encore en jeu)">
-    <span>Argent <b>—</b></span><span>Nourriture <b>—</b></span><span>Matériaux <b>—</b></span><span>Population <b>—</b></span>
+  <div class="ressources" aria-label="Ressources">
+    <span id="r-joueur"></span><span>Soldats <b id="r-soldats">—</b></span><span>Argent <b>—</b></span><span>Nourriture <b>—</b></span><span>Matériaux <b>—</b></span><span>Population <b>—</b></span>
   </div>
 </header>
 <main id="ecran"></main>
+<script src="../partie.js"></script>
 <script>
 // Les écrans du jeu. Seul le Monde existe pour l'instant ; les autres sont dans la liste des tâches (../taches/).
 const ONGLETS=[
@@ -47,7 +48,7 @@ const ONGLETS=[
   {id:'armees',nom:'Armées',texte:'Former tes armées (général, sous-généraux, troupes) et les envoyer sur les routes d\'Aubagne.'},
   {id:'fiches',nom:'Fiches',page:'../fiches/'},
   {id:'personnages',nom:'Personnages',texte:'Ta collection de généraux, guerriers mystiques et soldats d\'élite, et les tirages du gacha.'},
-  {id:'diplomatie',nom:'Diplomatie',texte:'Contrats, alliances, guerres et chat entre joueurs.'},
+  {id:'diplomatie',nom:'Entre nous',texte:'Les messagers, le chat et les combats amicaux entre joueurs (avec une mise possible).'},
   {id:'journal',nom:'Journal',texte:'Le journal quotidien de chaque joueur et les hauts faits de la partie.'},
 ];
 const nav=document.getElementById('onglets'),ecran=document.getElementById('ecran');
@@ -62,6 +63,11 @@ function ouvrir(id){
 ONGLETS.forEach(o=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.dataset.id=o.id;
   b.innerHTML=o.nom+(o.page?'':'<span class="bientot">bientôt</span>');b.addEventListener('click',()=>ouvrir(o.id));nav.appendChild(b);});
 ouvrir(location.hash.slice(1));
+// soldats et joueur de la partie en cours (../partie.js), mis à jour quand la carte change la partie
+function majRessources(){const p=window.ShinPartie&&ShinPartie.lire();
+  document.getElementById('r-soldats').textContent=p&&p.joueur?ShinPartie.soldats(p).toLocaleString('fr-FR'):'—';
+  document.getElementById('r-joueur').innerHTML=p&&p.joueur?`<b>${p.joueur}</b>`:'';}
+majRessources();addEventListener('storage',e=>{if(window.ShinPartie&&e.key===ShinPartie.CLE)majRessources();});
 </script>
 </body>
 </html>

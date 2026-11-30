@@ -29,6 +29,18 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 #info{border-top:1px solid var(--line);padding-top:8px;display:grid;gap:3px}
 #info:empty{display:none}
 #info b{font-size:18px}
+#info .action{margin-top:6px;font-size:17px;border-color:var(--gold);background:#3a3320}
+#info .gagne{color:#8fd16a;font-weight:600}#info .perdu{color:#e0735f;font-weight:600}
+#hud{display:grid;gap:4px;border:1px solid var(--line);border-radius:4px;padding:8px;background:rgba(0,0,0,.25)}
+#hud[hidden]{display:none}
+#hud .qui{display:flex;align-items:center;gap:8px;font-size:19px}#hud .qui i{width:16px;height:16px;border-radius:50%;border:2px solid #fff}
+#hud .chiffres{display:flex;gap:14px;font-size:17px}#hud .chiffres b{color:var(--gold);font-size:20px}
+.plus summary{cursor:pointer;color:var(--muted)}.plus{display:grid;gap:6px}
+#choix{position:fixed;inset:0;display:grid;place-items:center;background:rgba(10,14,12,.82);z-index:10}
+#choix[hidden]{display:none}
+#choix .boite{background:var(--panel);border:1px solid var(--gold);border-radius:6px;padding:22px;display:grid;gap:12px;max-width:min(420px,calc(100vw - 32px));text-align:center}
+#choix h2{margin:0;font-size:26px;letter-spacing:.06em;text-transform:uppercase}
+#choix button{font-size:20px;padding:10px}
 .k{color:var(--muted)}
 #credit{position:fixed;right:8px;bottom:calc(6px + env(safe-area-inset-bottom,0px));font-size:12px;color:var(--muted);background:rgba(20,26,22,.7);padding:2px 6px;border-radius:3px}
 #credit a{color:var(--fg)}
@@ -37,20 +49,32 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 <body>
 <div id="scene" aria-label="La ville d'Aubagne en 3D avec ses bâtiments, ses routes, son relief et ses quartiers"></div>
 <div class="panel">
-  <h1>Carte d'Aubagne</h1>
-  <p>La vraie ville en 3D : photos aériennes IGN drapées sur le relief et sur les toits, relief précis, bâtiments à leur vraie hauteur, routes, ponts, murs de soutènement, rivière, forêts. De près : toits de tuiles, fenêtres, volets et portes, arbres teintés d'après la photo. Glisser pour se déplacer, molette pour zoomer de la ville jusqu'aux rues (le zoom s'arrête là où la photo deviendrait floue), clic droit pour pivoter et incliner. Clic sur un quartier pour le voir.</p>
+  <h1>Aubagne</h1>
+  <div id="hud" hidden>
+    <div class="qui"><i id="h-couleur"></i><b id="h-nom"></b></div>
+    <div class="chiffres"><span><b id="h-soldats">0</b> soldats</span><span><b id="h-quartiers">0</b> / 55 quartiers</span></div>
+    <div id="h-moment" class="k"></div>
+  </div>
   <div class="legend" id="legend"></div>
   <div class="row" id="goto"></div>
   <div class="row">
+    <button type="button" id="b-moi">Mon quartier</button>
     <button type="button" id="b-all">Vue d'ensemble</button>
-    <button type="button" id="b-maisons">Placer nos maisons</button>
   </div>
-  <div class="row" id="maisons" style="display:none"></div>
-  <p class="k">Version : détails (étape C) — toits en tuiles, fenêtres, volets.</p>
   <p id="status">Chargement…</p>
-  <p id="photoInfo" class="k"></p>
   <div id="info" aria-live="polite"></div>
+  <details class="plus"><summary>Plus</summary>
+    <p>La vraie ville en 3D : photos aériennes IGN, relief et bâtiments à leur vraie hauteur. Glisser pour se déplacer, molette pour zoomer, clic droit pour pivoter. Clic sur un quartier ou sur une icône pour le voir.</p>
+    <div class="row">
+      <button type="button" id="b-maisons">Placer nos maisons</button>
+      <button type="button" id="b-changer">Changer de joueur</button>
+      <button type="button" id="b-recommencer">Recommencer la partie</button>
+    </div>
+    <div class="row" id="maisons" style="display:none"></div>
+    <p id="photoInfo" class="k"></p>
+  </details>
 </div>
+<div id="choix" hidden><div class="boite"><h2>Qui es-tu ?</h2><p class="k">Chacun a son histoire et son secteur d'Aubagne.</p><div id="choix-boutons" style="display:grid;gap:8px"></div></div></div>
 <div id="credit">© les contributeurs d'<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · relief, bâtiments et photos aériennes <a href="https://geoservices.ign.fr/">IGN</a></div>
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
@@ -60,10 +84,11 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 <script src="batiments.js"></script>
 <script src="relief.js"></script>
 <script src="decoupage.js"></script>
+<script src="../partie.js"></script>
 <script>
 (async function(){
 const status=document.getElementById('status'),info=document.getElementById('info');
-if(!window.THREE||!window.turf||!window.d3||!window.ShinBat||!window.ShinRelief||!window.ShinDecoupage){status.textContent='Une bibliothèque n\'a pas pu se charger.';return;}
+if(!window.THREE||!window.turf||!window.d3||!window.ShinBat||!window.ShinRelief||!window.ShinDecoupage||!window.ShinPartie){status.textContent='Une bibliothèque n\'a pas pu se charger.';return;}
 const pause=()=>new Promise(r=>setTimeout(r,0));
 const say=async t=>{status.textContent=t;await pause();};
 
@@ -86,7 +111,12 @@ const VILLES_HORS_JEU=['La Penne-sur-Huveaune'];  // affichées, pas encore dans
 const RAYON_MAX=700;                           // un quartier ne s'étend pas à plus de 700 m de son centre (au-delà : collines sans habitants)
 
 const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[-’']/g,' ').replace(/\s+/g,' ').trim();
-document.getElementById('legend').innerHTML=JOUEURS.map(j=>`<span><i style="background:${j.couleur}"></i>${j.nom} · ${j.quartier}</span>`).join('')+'<span>Chaque joueur a son secteur : 55 quartiers numérotés depuis son départ, 100 soldats par quartier</span>';
+document.getElementById('legend').innerHTML=
+  '<span><i id="lg-moi"></i>★ Ma capitale et mes quartiers</span>'+
+  '<span><i style="background:#e3b54a"></i>⚔ À attaquer (touche un de mes quartiers)</span>'+
+  '<span><i style="background:#6d7d8c"></i>⛈ Bloqué : il faut d\'abord écrire l\'histoire</span>'+
+  '<span><i style="background:transparent;border-style:dashed"></i>Mon secteur plus loin (numéros) · secteurs des alliés (leur couleur)</span>'+
+  '<span class="k">Sans contour : hors du jeu (collines, autres villes).</span>';
 
 // ---------- données ----------
 await say('Chargement des données de la ville…');
@@ -200,7 +230,7 @@ if(zone){
         const k=vus[norm(base)];nom=base+(k<ROMAINS.length?ROMAINS[k]:' '+k);}
       else vus[norm(nom)]=1;
       const enVal=zoneVal&&turf.booleanPointInPolygon([cx,cz],zoneVal);
-      quartiers.push({nom,ville:enVal?'Marseille (11ᵉ)':'Aubagne',geo:g.geometry,secteur:jo,rang:r,owner:r===1?jo:null,adv:ShinDecoupage.adversaire(r,jo.nom)});
+      quartiers.push({nom,ville:enVal?'Marseille (11ᵉ)':'Aubagne',geo:g.geometry,secteur:jo,rang:r,owner:r===1?jo:null,adv:ShinDecoupage.adversaire(r,jo.nom),i,vois:[...res.del.neighbors(i)]});
     }
     let gc=null;try{gc=turf.intersect(zoneCentre,zone);}catch(e){}
     if(gc)quartiers.push({nom:'Centre-ville',ville:'Aubagne',geo:gc.geometry,commun:true,adv:ShinDecoupage.ATTILA});
@@ -224,12 +254,9 @@ for(const t of ORDRE){g.fillStyle=SOLC[t];for(const s of solsPar[t]||[]){path(s.
 {const n=document.createElement('canvas');n.width=n.height=128;const ng=n.getContext('2d');for(let i=0;i<2600;i++){const v=150+R()*105|0;ng.fillStyle=`rgb(${v},${v},${v})`;ng.fillRect(R()*128,R()*128,2,2);}
  g.globalCompositeOperation='multiply';g.globalAlpha=.35;g.fillStyle=g.createPattern(n,'repeat');g.fillRect(0,0,CW,CH);g.globalAlpha=1;g.globalCompositeOperation='source-over';}
 // quartiers des joueurs teintés
-for(const q of quartiers)if(q.secteur){g.fillStyle=q.secteur.couleur;g.globalAlpha=q.owner?.24:.07;for(const r of q.rings){path(r.flat(),true);g.fill();}g.globalAlpha=1;}
+for(const q of quartiers)if(q.secteur){g.fillStyle=q.secteur.couleur;g.globalAlpha=.07;for(const r of q.rings){path(r.flat(),true);g.fill();}g.globalAlpha=1;}
 // les mêmes teintes, seules, posées par-dessus les photos aériennes
 const tcv=document.createElement('canvas');tcv.width=2048;tcv.height=Math.round(2048*GD/GW);
-{const tg=tcv.getContext('2d'),kx=tcv.width/GW,kz=tcv.height/GD;
- for(const q of quartiers)if(q.secteur){tg.fillStyle=q.secteur.couleur;tg.globalAlpha=q.owner?.2:.06;
-   for(const r of q.rings){tg.beginPath();r.forEach(([x,z],i)=>i?tg.lineTo((x-X0)*kx,(z-Z0)*kz):tg.moveTo((x-X0)*kx,(z-Z0)*kz));tg.closePath();tg.fill();}}}
 const teinteTex=new THREE.CanvasTexture(tcv);
 // routes peintes (utiles de loin) ; de près elles existent aussi en volume, posées sur le relief fin
 g.lineCap=g.lineJoin='round';
@@ -923,11 +950,7 @@ function label(text,x,z,lift,size,color){
   const k=size/1400;s.scale.set(k*c.width/c.height,k,1);s.position.set(x,hAt(x,z)+lift,z);s.renderOrder=20;scene.add(s);return s;
 }
 const qLabels=[],vLabels=[];
-for(const q of quartiers){
-  q.border=q.commun?curtain(q.rings,'#e3b54a',30,.6):q.owner?curtain(q.rings,q.owner.couleur,40,.75):curtain(q.rings,q.secteur?q.secteur.couleur:'#fff4dc',14,.45);
-  const p=turf.pointOnFeature(q.feature).geometry.coordinates;q.c=p;
-  qLabels.push(label(q.commun?`${q.nom} · Attila`:q.owner?`${q.nom} · ${q.owner.nom}`:`${q.rang} · ${q.nom}`,p[0],p[1],30,q.owner?46:36,q.owner?'#fff':'#f3ead2'));
-}
+for(const q of quartiers)q.c=turf.pointOnFeature(q.feature).geometry.coordinates;
 for(const v of VILLES_JEU.concat(VILLES_HORS_JEU)){const f=communes[v];if(!f)continue;
   curtain(ringsOf(f.geometry),VILLES_JEU.includes(v)?'#f3e6c4':'#9a968c',VILLES_JEU.includes(v)?70:30,.55);
   const c=turf.centroid(f).geometry.coordinates;vLabels.push(label(VILLES_JEU.includes(v)?v:v+' (pas encore en jeu)',c[0],c[1],200,VILLES_JEU.includes(v)?72:48,'#f3e6c4'));}
@@ -961,22 +984,118 @@ JOUEURS.forEach(j=>{const q=quartiers.find(q=>norm(q.nom)===norm(j.quartier));if
 let sel=null,selCurtain=null;
 function montrer(q){
   if(selCurtain){scene.remove(selCurtain);selCurtain.geometry.dispose();}
-  sel=q;selCurtain=curtain(q.rings,'#e3b54a',70,.9);
-  const BH=V.champsBat.length;let nb=0;for(const b of V.batiments){let x=0,z=0;const n=(b.length-BH)/2;for(let i=0;i<n;i++){x+=b[BH+2*i];z+=b[BH+1+2*i];}if(turf.booleanPointInPolygon([x/n,z/n],q.feature))nb++;}
-  info.innerHTML='';const b=document.createElement('b');b.textContent=q.nom;info.appendChild(b);
+  sel=q;selCurtain=curtain(q.rings,'#ffffff',70,.9);
+  info.innerHTML='';const b=document.createElement('b');b.textContent=(q.rang?`n° ${q.rang} · `:'')+q.nom;info.appendChild(b);
   const add=h=>{const s=document.createElement('span');s.innerHTML=h;info.appendChild(s);};
-  add(`<span class="k">Ville :</span> ${q.ville}`);
-  add(`<span class="k">Superficie :</span> ${(q.area/1e6).toFixed(2).replace('.',',')} km² · ${nb} bâtiments`);
-  if(q.commun){add('<span class="k">Quartier commun</span> (hors des secteurs) : ravagé par Attila le jour de la faille');
-    add(`<span class="k">Adversaire :</span> ${q.adv.nom} (difficulté ${q.adv.diff}) · ${q.adv.soldats} hommes`);
-    add(`<span class="k">Quand :</span> les trois joueurs l'attaquent ensemble quand ils ont ${ShinDecoupage.PORTES[0].n} quartiers (${ShinDecoupage.PORTES[0].n*ShinDecoupage.SOLDATS} soldats chacun). Ensuite, c'est le point de rencontre des trois.`);}
-  if(q.secteur)add(`<span class="k">Secteur de</span> ${q.secteur.nom} · quartier n° ${q.rang} sur ${ShinDecoupage.PAR_JOUEUR}`);
-  if(q.owner)add(`<span class="k">Roi :</span> ${q.owner.nom} (capitale)`);
-  else if(q.adv)add(`<span class="k">Adversaire :</span> ${q.adv.nom} (${q.adv.texte}, difficulté ${q.adv.diff}) · environ ${q.adv.soldats} hommes`);
-  if(q.rang)add(`<span class="k">Donne :</span> ${ShinDecoupage.SOLDATS} soldats (${q.rang*ShinDecoupage.SOLDATS} en tout une fois pris)`);
-  {const p=q.rang&&ShinDecoupage.porteAvant(q.rang);if(p)add(`<span class="k">Avant de l'attaquer :</span> ${p.titre}, quand les trois joueurs ont ${p.n} quartiers (${p.n*ShinDecoupage.SOLDATS} soldats)`);}
-  add('<span class="k">Entrer dans le quartier : à venir.</span>');
+  const bouton=(t,f)=>{const x=document.createElement('button');x.type='button';x.className='action';x.textContent=t;x.addEventListener('click',f);info.appendChild(x);};
+  const e=etat(q);
+  if(q.commun){add('<span class="k">Quartier commun</span>, ravagé par Attila le jour de la faille.');
+    if(partie.moments.includes(5))add('Attila est vaincu : c\'est le point de rencontre des trois.');
+    else{add('<span class="k">Adversaire :</span> Attila (difficulté 4) · 2 000 hommes');
+      if(e==='attaquable')bouton('⚔ Attaquer Attila, à trois',()=>combattre(q));
+      else add(`<span class="k">Quand :</span> les trois l'attaquent ensemble à ${ShinDecoupage.PORTES[0].n} quartiers (500 soldats chacun).`);}
+    return;}
+  if(!q.secteur)return;
+  if(q.secteur.nom!==partie.joueur){add(`<span class="k">Secteur de</span> ${q.secteur.nom} (ton allié).`);return;}
+  if(e==='moi'){add(q.rang===1?'<span class="k">Ta capitale.</span> Elle te donne 100 soldats.':'<span class="k">À toi.</span> Il te donne 100 soldats.');return;}
+  if(q.adv)add(`<span class="k">Adversaire :</span> ${q.adv.nom} (difficulté ${q.adv.diff}) · environ ${q.adv.soldats} hommes`);
+  add('<span class="k">Donne :</span> 100 soldats');
+  if(e==='attaquable'){add(`<span class="k">Tes chances :</span> ${Math.round(chance(q)*100)} %`);bouton('⚔ Attaquer',()=>combattre(q));}
+  else if(e==='bloque')montrerMoment();
+  else add('<span class="k">Trop loin :</span> prends d\'abord un quartier qui le touche.');
 }
+// ---------- la partie (../partie.js) : qui je suis, ce que j'ai pris, où en est l'histoire ----------
+let partie=ShinPartie.lire();
+const qParI=new Map(quartiers.filter(q=>q.i!==undefined).map(q=>[q.i,q]));
+const moi=()=>JOUEURS.find(j=>j.nom===partie.joueur);
+const momentEnAttente=()=>ShinDecoupage.PORTES.find(p=>partie.pris.length>=p.n&&!partie.moments.includes(p.n))||null;
+function etat(q){
+  if(!partie.joueur)return 'neutre';
+  if(q.commun){const m=momentEnAttente();return !partie.moments.includes(5)&&m&&m.n===5&&partie.faits.attila?'attaquable':'commun';}
+  if(!q.secteur||q.secteur.nom!==partie.joueur)return 'autre';
+  if(partie.pris.includes(q.rang))return 'moi';
+  const touche=q.vois.some(i=>{const v=qParI.get(i);return v&&v.secteur===q.secteur&&partie.pris.includes(v.rang);});
+  if(!touche)return 'plus tard';
+  return momentEnAttente()?'bloque':'attaquable';
+}
+function chance(q){
+  if(q.commun)return 1;   // Attila : un grand moment, gagné à trois
+  if(q.rang===5)return partie.faits.ennemi5?1:0;   // son propre ennemi : perdu la première fois, gagné après le tutoriel
+  const S=ShinPartie.soldats(partie),A=q.adv?q.adv.soldats:50;
+  return Math.max(.08,Math.min(.97,.5+1.5*(S-A)/(S+A)));
+}
+function ecrireInfo(titre){info.innerHTML='';const b=document.createElement('b');b.textContent=titre;info.appendChild(b);
+  return (h,cl)=>{const s=document.createElement('span');s.innerHTML=h;if(cl)s.className=cl;info.appendChild(s);};}
+function combattre(q){
+  const gagne=Math.random()<chance(q),add=ecrireInfo(q.nom);
+  if(q.commun){partie.moments.push(5);ShinPartie.ecrire(partie);add('Victoire ! Attila est vaincu, à trois.','gagne');add('Attila rejoint ceux qu\'on peut recruter. Le centre-ville devient votre point de rencontre.');}
+  else if(gagne){partie.pris.push(q.rang);ShinPartie.ecrire(partie);add(`Victoire contre ${q.adv?q.adv.nom:'l\'ennemi'} !`,'gagne');add(`Quartier pris : +100 soldats (${ShinPartie.soldats(partie)} en tout).`);
+    if(q.rang===5)add('Ton mentor t\'a appris la bataille rangée : la revanche est prise.');}
+  else{add('Défaite…','perdu');
+    if(q.rang===5&&!partie.faits.ennemi5){partie.faits.ennemi5=true;ShinPartie.ecrire(partie);add('Il était bien trop fort pour toi. Mais ton <b>mentor</b> arrive et t\'apprend la bataille rangée (tutoriel à venir). Tu peux prendre ta revanche.');}
+    else add('Tes soldats se remettent. Tu peux réessayer.');}
+  rafraichir();
+  if(momentEnAttente())montrerMoment();
+}
+function montrerMoment(){
+  const m=momentEnAttente();if(!m)return;
+  const add=h=>{const s=document.createElement('span');s.innerHTML=h;info.appendChild(s);};
+  if(m.n===5&&partie.faits.attila){add('➜ Attaque le <b>centre-ville</b> (icône ⚔ Attila).');return;}
+  add('⛈ <b>Une tempête approche</b> : mieux vaut ne pas attaquer pour le moment.');
+  add(`✒ <b>Il est temps d'écrire l'histoire</b> : ${m.titre}.`);
+  add('<span class="k">En ligne, il faudra que les trois joueurs aient le même nombre de soldats et acceptent. Pour l\'instant (jeu seul), tu acceptes pour tout le monde.</span>');
+  const x=document.createElement('button');x.type='button';x.className='action';x.textContent='Écrire l\'histoire';
+  x.addEventListener('click',()=>{
+    const add2=ecrireInfo(m.titre);add2(m.texte);
+    if(m.n===5){partie.faits.attila=true;ShinPartie.ecrire(partie);add2('➜ Attaque le <b>centre-ville</b> (icône ⚔ Attila).');rafraichir();const c=quartiers.find(q=>q.commun);if(c)goTo(c.c[0],c.c[1],2600,.9);}
+    else{partie.moments.push(m.n);ShinPartie.ecrire(partie);add2('<span class="k">(La scène arrivera plus tard.)</span>');rafraichir();}
+  });info.appendChild(x);
+}
+// couleurs, contours et icônes selon la partie
+function rafraichir(){
+  const j=moi();
+  const tg=tcv.getContext('2d'),kx=tcv.width/GW,kz=tcv.height/GD;tg.clearRect(0,0,tcv.width,tcv.height);
+  const remplir=(q,c,a)=>{tg.fillStyle=c;tg.globalAlpha=a;for(const r of q.rings){tg.beginPath();r.forEach(([x,z],i)=>i?tg.lineTo((x-X0)*kx,(z-Z0)*kz):tg.moveTo((x-X0)*kx,(z-Z0)*kz));tg.closePath();tg.fill();}};
+  for(const q of quartiers){const e=etat(q);
+    if(e==='moi')remplir(q,j.couleur,.38);else if(e==='attaquable')remplir(q,'#e3b54a',.22);else if(e==='bloque')remplir(q,'#6d7d8c',.25);
+    else if(q.commun)remplir(q,partie.moments.includes(5)?'#e3b54a':'#b0352b',.25);else if(q.secteur)remplir(q,q.secteur.couleur,.06);}
+  tg.globalAlpha=1;teinteTex.needsUpdate=true;
+  qLabels.forEach(l=>scene.remove(l));qLabels.length=0;
+  for(const q of quartiers){
+    if(q.border){scene.remove(q.border);q.border.geometry.dispose();}
+    const e=etat(q);let txt=null,coul='#f3ead2',taille=34,toujours=false;
+    if(e==='moi'){q.border=curtain(q.rings,j.couleur,45,.85);if(q.rang===1){txt=`★ ${q.nom}`;coul='#fff';taille=48;toujours=true;}}
+    else if(e==='attaquable'){q.border=curtain(q.rings,'#e3b54a',40,.85);txt=`⚔ ${q.commun?'Attila':q.adv?q.adv.nom:q.nom}`;coul='#ffd77a';taille=40;toujours=true;}
+    else if(e==='bloque'){q.border=curtain(q.rings,'#8a9bab',30,.6);txt='⛈';coul='#c9d6e2';taille=40;toujours=true;}
+    else if(q.commun){const v=partie.moments.includes(5);q.border=curtain(q.rings,v?'#e3b54a':'#b0352b',30,.7);txt=v?'Centre-ville':'Centre-ville · Attila';coul='#ffd77a';taille=40;toujours=true;}
+    else if(e==='plus tard'){q.border=curtain(q.rings,j.couleur,10,.3);txt=`${q.rang}`;}
+    else if(e==='autre'){q.border=curtain(q.rings,q.secteur.couleur,10,.3);if(q.rang===1){txt=`★ ${q.nom} · ${q.secteur.nom}`;taille=40;toujours=true;}}
+    else{q.border=curtain(q.rings,q.secteur?q.secteur.couleur:'#fff4dc',14,.45);if(q.rang===1){txt=`★ ${q.nom} · ${q.secteur.nom}`;toujours=true;}}
+    if(txt){const l=label(txt,q.c[0],q.c[1],30,taille,coul);l.userData={q,toujours};qLabels.push(l);}
+  }
+  const hud=document.getElementById('hud');
+  if(!j){hud.hidden=true;return;}
+  hud.hidden=false;document.getElementById('h-nom').textContent=j.nom;document.getElementById('h-couleur').style.background=j.couleur;
+  document.getElementById('lg-moi').style.background=j.couleur;
+  document.getElementById('h-soldats').textContent=ShinPartie.soldats(partie).toLocaleString('fr-FR');
+  document.getElementById('h-quartiers').textContent=partie.pris.length;
+  const m=momentEnAttente(),p=ShinDecoupage.PORTES.find(p=>!partie.moments.includes(p.n));
+  document.getElementById('h-moment').innerHTML=m?`⛈ Il est temps d'écrire l'histoire : <b>${m.titre}</b>`:p?`Prochain grand moment : ${p.titre} (${partie.pris.length} / ${p.n} quartiers)`:'L\'histoire continue…';
+}
+function allerChezMoi(){const j=moi();if(!j)return viewAll();const q=quartiers.find(q=>q.secteur===j&&q.rang===1);if(q){goTo(q.c[0],q.c[1],2600,.9);montrer(q);}}
+function choisirJoueur(){
+  const c=document.getElementById('choix'),bx=document.getElementById('choix-boutons');bx.innerHTML='';
+  JOUEURS.forEach(j=>{const b=document.createElement('button');b.type='button';b.textContent=j.nom;b.style.borderColor=j.couleur;
+    b.addEventListener('click',()=>{partie=ShinPartie.nouvelle(j.nom);c.hidden=true;rafraichir();allerChezMoi();
+      status.textContent=`Bienvenue, ${j.nom}. Ta capitale est marquée ★. Les quartiers dorés ⚔ sont ceux que tu peux attaquer.`;});bx.appendChild(b);});
+  c.hidden=false;
+}
+document.getElementById('b-moi').addEventListener('click',allerChezMoi);
+document.getElementById('b-changer').addEventListener('click',choisirJoueur);
+document.getElementById('b-recommencer').addEventListener('click',()=>{if(confirm('Recommencer la partie depuis le début ?')){ShinPartie.effacer();partie=ShinPartie.lire();info.innerHTML='';rafraichir();choisirJoueur();}});
+addEventListener('storage',e=>{if(e.key===ShinPartie.CLE){partie=ShinPartie.lire();rafraichir();}});
+rafraichir();
+if(!partie.joueur)choisirJoueur();
 // ---------- placer nos maisons ----------
 let aPlacer=null;const repMaisons={};
 const nomMaison=j=>j.nom==='Nico'?'le père de Nico':j.nom;
@@ -1006,6 +1125,7 @@ renderer.domElement.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.cli
 renderer.domElement.addEventListener('pointerup',e=>{
   if(!down||e.button!==0||down.b!==0||Math.hypot(e.clientX-down.x,e.clientY-down.y)>6){down=null;return;}down=null;
   const r=renderer.domElement.getBoundingClientRect();ndc.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ndc,camera);
+  if(!aPlacer){const h=ray.intersectObjects(qLabels.filter(s=>s.visible&&s.userData.q));if(h.length){montrer(h[0].object.userData.q);return;}}
   const o=ray.ray.origin,d=ray.ray.direction;let pt=null,prev=0;
   for(let t=2;t<60000;t+=Math.max(2,t/400)){const x=o.x+d.x*t,y=o.y+d.y*t,z=o.z+d.z*t;
     if(y<hAt(x,z)){let a=prev,b=t;for(let i=0;i<12;i++){const m=(a+b)/2;if(o.y+d.y*m<hAt(o.x+d.x*m,o.z+d.z*m))b=m;else a=m;}pt=[o.x+d.x*b,o.z+d.z*b];break;}prev=t;}
@@ -1019,7 +1139,7 @@ function loop(now){
   if(fly){const k=Math.min(1,(now-fly.t0)/1400),e=k*k*(3-2*k);controls.target.lerpVectors(fly.from[0],fly.to[0],e);camera.position.lerpVectors(fly.from[1],fly.to[1],e);if(k>=1)fly=null;}
   controls.update();
   const dist=camera.position.distanceTo(controls.target);
-  qLabels.forEach(s=>s.visible=dist<7000);vLabels.forEach(s=>s.visible=dist>2500);
+  qLabels.forEach(s=>s.visible=s.userData.toujours?true:dist<2500);vLabels.forEach(s=>s.visible=dist>2500);
   if(arbresMesh)arbresMesh.visible=dist<9000;
   // limite de zoom : on ne descend pas là où la photo deviendrait floue (environ 140 m avec la photo nette, 230 m sans) ;
   // de près, la caméra ne peut plus se coucher (le sol au premier plan serait flou)
@@ -1042,7 +1162,7 @@ majTuiles(0,1e9);
 travailPhoto(X0,Z0,GW,GD,15,4096,Math.round(4096*GD/GW),900,finGlobal);
 requestAnimationFrame(loop);
 setTimeout(()=>planterArbres().catch(()=>{}),400);
-if(qDepart)montrer(qDepart);
+if(partie.joueur)allerChezMoi();
 status.textContent=`${V.batiments.length} bâtiments, ${V.routes.length} routes, ${quartiers.length} quartiers.`+(manquants.length?` Position approximative pour : ${manquants.join(', ')} (absent d'OpenStreetMap, à vérifier).`:'');
 })();
 </script>

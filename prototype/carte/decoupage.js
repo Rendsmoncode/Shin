@@ -9,13 +9,13 @@ const PAR_JOUEUR=55, SOLDATS=100, MAX_POINTS=9000;
 
 // Les grands moments : quand les trois joueurs ont ce nombre de quartiers, l'histoire peut avancer (CHRONOLOGIE.md).
 const PORTES=[
-  {n:5, titre:'Attila, à trois'},
-  {n:10,titre:'La triade'},
-  {n:15,titre:'La 1ʳᵉ guerre'},
-  {n:20,titre:'La 2ᵉ guerre et les sauveurs'},
-  {n:35,titre:'La 3ᵉ guerre'},
-  {n:50,titre:'La 4ᵉ guerre'},
-  {n:55,titre:'La vengeance contre la triade'},
+  {n:5, titre:'Attila, à trois',texte:'Attila tient le centre-ville. Les trois joueurs l\'attaquent ensemble : 500 soldats chacun contre 2 000.'},
+  {n:10,titre:'La triade',texte:'Chacun affronte un membre de la triade et se fait écraser. Son mentor meurt pour le sauver et lui laisse son objet unique.'},
+  {n:15,titre:'La 1ʳᵉ guerre',texte:'Sans prévenir, la guerre arrive aux portes de la ville. (La guerre se jouera plus tard en bataille rangée ; pour l\'instant, elle compte comme gagnée.)'},
+  {n:20,titre:'La 2ᵉ guerre et les sauveurs',texte:'Une bataille impossible, une défaite, puis le sauveur arrive et donne sa leçon. On rejoue et on gagne.'},
+  {n:35,titre:'La 3ᵉ guerre',texte:'Une guerre plus dure encore. (À jouer plus tard en bataille rangée ; pour l\'instant, elle compte comme gagnée.)'},
+  {n:50,titre:'La 4ᵉ guerre',texte:'La dernière guerre avant la triade. (À jouer plus tard en bataille rangée ; pour l\'instant, elle compte comme gagnée.)'},
+  {n:55,titre:'La vengeance contre la triade',texte:'Chacun affronte le membre de la triade qui a tué son mentor. Puis vient Nostradamus…'},
 ];
 // Les tyrans (les mêmes pour les trois joueurs), placés sur un numéro de quartier, avec leur difficulté.
 const TYRANS={12:['Dong Zhuo',4],14:['Hernán Cortés',5],15:['Francisco Pizarro',5],
