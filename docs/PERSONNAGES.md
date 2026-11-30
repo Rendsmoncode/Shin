@@ -72,11 +72,12 @@ Les fiches remplies sont dans le jeu (onglet **Fiches**), fichier de référence
 ## Raretés
 
 - ✅ **Les rares** (Ayoub, 30/11) : ils tombent très souvent. Comme tous les personnages du gacha, ils peuvent être **homme clé** ou servir dans les **troupes**.
-- ✅ **La classe** : chaque personnage a une classe (un type d'unité de `REGLES.md`) qui correspond à ce qu'il était : un cavalier parthe est forcément cavalier, un archer forcément archer. Faite pour tous les personnages du gacha (30/11). Pour un général non guerrier, la classe indique le type d'unité qu'il dirige le mieux (il ne peut pas être une troupe).
+- ✅ **La classe** (simplifiée le 30/11) : 4 classes seulement : **Cavalier**, **Cavalier lourd**, **Archer**, **Soldat à pied** (dont les vagabonds comme Musashi). Elle correspond à ce qu'était le personnage : un cavalier parthe est forcément cavalier, un archer forcément archer.
+- ✅ **Le profil des généraux** : **Guerrier** ou **Stratège**. Les grands conquérants (Gengis Khan, Subötaï, Attila, Tamerlan, Jebe…), tous les Japonais (samouraïs), Žižka, Erwin et Livaï sont guerriers ; Napoléon est stratège. Un stratège ne peut pas être une troupe.
 - ✅ **Qui peut être une troupe** (Ayoub, 30/11) :
-  - **Un général non guerrier** (profil stratège) ne peut **jamais** être une troupe : il est seulement **dirigeant** (grand général, général ou chef d'unité).
+  - **Un général non guerrier** (profil Stratège) ne peut **jamais** être une troupe : il est seulement **dirigeant** (grand général, général ou chef d'unité).
   - **Les 7 Sous les Cieux, Khalid et Žižka** sont un cas spécial : ils peuvent aussi servir de **troupe**, et ils ont alors la puissance d'un **guerrier mystique**.
-  - **Les généraux guerriers** (profil combattant) peuvent être une troupe ; pour les légendaires, leurs stats sont à peine inférieures à celles des guerriers mystiques.
+  - **Les généraux guerriers** (profil Guerrier) peuvent être une troupe ; pour les légendaires, leurs stats sont à peine inférieures à celles des guerriers mystiques.
   - Les **guerriers mystiques**, les **soldats d'élite** et les **rares** peuvent être une troupe.
 - ✅ **Détacher une unité en pleine bataille** : on peut détacher un groupe pour en faire une unité ; **n'importe qui** peut être à sa tête. Les généraux non guerriers laissés au camp peuvent rejoindre ces unités pour les diriger.
 
@@ -86,174 +87,174 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 ## Généraux légendaires
 
-- Garp (One Piece), « Le Héros » (aussi mentor de Koby) — Classe : Fantassin moderne
-- Kanki, « L'Obscurité de Qin » — Classe : Fantassin léger
-- Shaka Zulu, « La Corne du Buffle » — Classe : Fantassin léger
-- Subötaï, « Le Chien de guerre » — Classe : Archer à cheval
-- Nader Shah, « Le Berger de la nation » — Classe : Cavalier léger
+- Garp (One Piece), « Le Héros » (aussi mentor de Koby) — Classe : Soldat à pied · Profil : Guerrier
+- Kanki, « L'Obscurité de Qin » — Classe : Soldat à pied · Profil : Guerrier
+- Shaka Zulu, « La Corne du Buffle » — Classe : Soldat à pied · Profil : Guerrier
+- Subötaï, « Le Chien de guerre » — Classe : Cavalier · Profil : Guerrier
+- Nader Shah, « Le Berger de la nation » — Classe : Cavalier · Profil : Guerrier
   - 🔒 Tyran du mode histoire (quartier 42, difficulté 8, à la place de Xerxès) : jouable seulement une fois vaincu dans l'histoire.
-- Mehmed II, « Fatih, le Conquérant » — Classe : Artillerie
-- Toussaint Louverture, « Le Spartacus noir » — Classe : Fusilier
-- Ri Boku, « Le Dernier Rempart de Zhao » — Classe : Cavalier léger
-- Ousen, « L'Homme le plus dangereux de Qin » — Classe : Fantassin lourd
-- Richard Cœur de Lion, « Cœur de Lion » — Classe : Cavalier lourd
-- Võ Nguyên Giáp, « Le Traumatisme » — Classe : Artillerie
+- Mehmed II, « Fatih, le Conquérant » — Classe : Soldat à pied · Profil : Stratège
+- Toussaint Louverture, « Le Spartacus noir » — Classe : Soldat à pied · Profil : Guerrier
+- Ri Boku, « Le Dernier Rempart de Zhao » — Classe : Cavalier · Profil : Stratège
+- Ousen, « L'Homme le plus dangereux de Qin » — Classe : Soldat à pied · Profil : Stratège
+- Richard Cœur de Lion, « Cœur de Lion » — Classe : Cavalier lourd · Profil : Guerrier
+- Võ Nguyên Giáp, « Le Traumatisme » — Classe : Soldat à pied · Profil : Stratège
   - Lore : il a vaincu deux des cinq plus grandes puissances militaires de son temps (la France, puis les États-Unis). On parle encore du « syndrome du Vietnam » aux États-Unis et du « traumatisme de Diên Biên Phu » en France.
-- Sun Tzu, « Le Père de la guerre » — Classe : Arbalétrier
-- Alexandre Souvorov, « Le Soldat » — Classe : Fusilier
-- Attila, « Le Fléau de Dieu » — Classe : Archer à cheval
+- Sun Tzu, « Le Père de la guerre » — Classe : Archer · Profil : Stratège
+- Alexandre Souvorov, « Le Soldat » — Classe : Soldat à pied · Profil : Stratège
+- Attila, « Le Fléau de Dieu » — Classe : Cavalier · Profil : Guerrier
   - Lore : roi des Huns (Vᵉ siècle), il fait trembler les deux empires romains, ravage les Balkans, rançonne Constantinople, envahit la Gaule puis l'Italie ; en 452, le pape vient en personne le supplier d'épargner Rome. Arrêté aux Champs Catalauniques (451). Aussi tyran dans le lore (il ouvre le jeu) : recrutable une fois vaincu, comme Lü Bu.
-- Yi Sun-sin (Corée, XVIᵉ siècle), « L'Amiral invaincu » — Classe : Artillerie
+- Yi Sun-sin (Corée, XVIᵉ siècle), « L'Amiral invaincu » — Classe : Soldat à pied · Profil : Guerrier
   - Lore : face à l'invasion japonaise (1592-1598), il remporte toutes ses batailles navales, dont Myeongnyang (1597) avec 13 navires contre plus de 130. Il meurt à sa dernière bataille, en demandant qu'on cache sa mort pour ne pas briser le moral de ses hommes. Détail signature : les « bateaux-tortues » cuirassés.
 
-- Oda Nobunaga (Japon, XVIᵉ siècle), « Le Roi démon du sixième ciel » (titre qu'il se donnait lui-même) — Classe : Arquebusier, mousquetaire
+- Oda Nobunaga (Japon, XVIᵉ siècle), « Le Roi démon du sixième ciel » (titre qu'il se donnait lui-même) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : à Okehazama (1560), avec 2 000 à 3 000 hommes, il attaque 25 000 ennemis sous l'orage et tue leur chef. À Nagashino (1575), ses arquebusiers tirent par rangs successifs et écrasent la cavalerie Takeda. Il unifie la moitié du Japon ; trahi par un de ses généraux, il se donne la mort dans le temple en flammes de Honnō-ji (1582).
 
-- Le roi Arthur (légende bretonne, Vᵉ-VIᵉ siècle), « Le Roi d'hier et de demain » (*Rex quondam, rexque futurus*, l'épitaphe que lui donne Thomas Malory) — Classe : Cavalier lourd
+- Le roi Arthur (légende bretonne, Vᵉ-VIᵉ siècle), « Le Roi d'hier et de demain » (*Rex quondam, rexque futurus*, l'épitaphe que lui donne Thomas Malory) — Classe : Cavalier lourd · Profil : Guerrier
   - Lore : existence incertaine (peut-être un chef de guerre breton contre les Saxons). La plus ancienne source, l'*Historia Brittonum* (vers 830), lui attribue douze victoires et affirme qu'au mont Badon il tua à lui seul 960 ennemis en une seule charge. Puis la légende : l'épée tirée du rocher, Excalibur, la Table ronde, Merlin. Détail signature : Excalibur. Liens possibles : Roland (autre héros de chanson de geste), Charlemagne.
 
-- Bai Qi (Haku Ki, Chine, IIIᵉ siècle av. J.-C.), « Le Boucher d'hommes » (人屠, son vrai surnom) — Classe : Arbalétrier
+- Bai Qi (Haku Ki, Chine, IIIᵉ siècle av. J.-C.), « Le Boucher d'hommes » (人屠, son vrai surnom) — Classe : Archer · Profil : Guerrier
   - Lore : général de Qin, jamais vaincu en plus de 70 batailles ; il aurait anéanti plus d'un million de soldats ennemis. À Changping (260 av. J.-C.), il fait enterrer vivants les prisonniers de Zhao. Aussi personnage du manga *Kingdom* (l'un des Six Grands Généraux de Qin). Lien : Ouki, Ri Boku, Ousen, Kanki.
   - 🔒 Tyran du mode histoire : jouable seulement une fois vaincu dans l'histoire (comme Attila et Lü Bu).
-- Tamerlan (Asie centrale, XIVᵉ siècle), « Le Boiteux de fer » (Timur veut dire « fer », Lang « le boiteux ») — Classe : Archer à cheval
+- Tamerlan (Asie centrale, XIVᵉ siècle), « Le Boiteux de fer » (Timur veut dire « fer », Lang « le boiteux ») — Classe : Cavalier · Profil : Guerrier
   - Lore : boiteux d'une jambe et paralysé d'un bras, il ne perd jamais une bataille en 35 ans. Il écrase la Horde d'or, prend Delhi et Bagdad, et capture le sultan ottoman Bayezid à Ankara (1402). Célèbre aussi pour ses pyramides de crânes. Meurt en marchant sur la Chine.
   - 🔒 Tyran du mode histoire : jouable seulement une fois vaincu dans l'histoire (comme Attila et Lü Bu).
 
-- Cao Cao (Chine, IIᵉ-IIIᵉ siècle), « Celui qui trahit le monde » — Classe : Cavalier lourd
+- Cao Cao (Chine, IIᵉ-IIIᵉ siècle), « Celui qui trahit le monde » — Classe : Cavalier lourd · Profil : Stratège
   - Surnom : tiré de sa phrase célèbre « Je préfère trahir le monde plutôt que le monde me trahisse ».
   - ✅ Animation d'obtention : raconter l'expression chinoise « Quand on parle de Cao Cao, Cao Cao arrive » (l'équivalent de « quand on parle du loup »), tant il était redouté.
   - Lore : seigneur de guerre des Trois Royaumes. À Guandu (200), il bat Yuan Shao, à la tête d'une armée bien plus nombreuse, en brûlant ses réserves de vivres, puis il unifie tout le nord de la Chine. Battu à la Falaise rouge (208). Aussi grand poète. Phrase célèbre (rapportée par une source tardive) : « Je préfère trahir le monde plutôt que le monde me trahisse. » Liens : Guan Yu (qu'il laisse partir), Lü Bu (qu'il fait exécuter), Xu Chu et Dian Wei (ses gardes du corps), Liu Bei (son rival).
 
-- Cléopâtre (Égypte, Iᵉʳ siècle av. J.-C.), « La Reine des rois » (titre que lui donne Marc Antoine en 34 av. J.-C.) — Classe : Espion
+- Cléopâtre (Égypte, Iᵉʳ siècle av. J.-C.), « La Reine des rois » (titre que lui donne Marc Antoine en 34 av. J.-C.) — Classe : Soldat à pied · Profil : Stratège
   - Exception à la règle « pas de pharaons », décidée par Ayoub.
   - Lore : dernière reine de l'Égypte des pharaons. Elle parle une dizaine de langues ; pour rencontrer César en secret, elle se fait porter dans son palais cachée dans un sac. Elle séduit les deux hommes les plus puissants de Rome, César puis Marc Antoine, pour sauver son royaume. Vaincue à Actium (31 av. J.-C.), elle se donne la mort plutôt que d'être exhibée à Rome (selon la légende, mordue par un serpent). Liens : César.
 
-- Gwanggaeto le Grand (Damdeok, Corée, IVᵉ-Vᵉ siècle), « Celui qui a élargi le territoire » (sens de son nom de règne) — Classe : Cavalier lourd
+- Gwanggaeto le Grand (Damdeok, Corée, IVᵉ-Vᵉ siècle), « Celui qui a élargi le territoire » (sens de son nom de règne) — Classe : Cavalier lourd · Profil : Guerrier
   - Lore : roi de Goguryeo à 18 ans, mort à 39. En une vingtaine d'années, il fait de Goguryeo le plus grand empire de l'histoire coréenne (Mandchourie, victoires sur Baekje, les Yan et les Khitans) ; en 400, il envoie 50 000 hommes chasser les envahisseurs venus du Japon. Ses exploits sont gravés sur une stèle de plus de 6 m, toujours debout. Force signature : la cavalerie lourde cuirassée. Lien : Yi Sun-sin, Cheok Jun-gyeong (Corée).
 
-- Cyrus le Grand (Perse, VIᵉ siècle av. J.-C.), « Le Roi des quatre coins du monde » (son vrai titre) — Classe : Archer
+- Cyrus le Grand (Perse, VIᵉ siècle av. J.-C.), « Le Roi des quatre coins du monde » (son vrai titre) — Classe : Archer · Profil : Stratège
   - Lore : il fonde l'empire perse, le premier grand empire du monde, de l'Asie centrale à la Méditerranée. Il prend Babylone et libère les peuples déportés, dont les Juifs.
-- Soliman le Magnifique (Empire ottoman, XVIᵉ siècle), « Le Magnifique » (« Le Législateur » pour les Turcs) — Classe : Arquebusier, mousquetaire
+- Soliman le Magnifique (Empire ottoman, XVIᵉ siècle), « Le Magnifique » (« Le Législateur » pour les Turcs) — Classe : Soldat à pied · Profil : Stratège
   - Lore : l'empire ottoman à son sommet : il prend Belgrade, Rhodes, écrase la Hongrie à Mohács (1526) et assiège Vienne. Lien : Barberousse (son amiral).
-- Frédéric le Grand (Prusse, XVIIIᵉ siècle), « Le Vieux Fritz » — Classe : Fusilier
+- Frédéric le Grand (Prusse, XVIIIᵉ siècle), « Le Vieux Fritz » — Classe : Soldat à pied · Profil : Stratège
   - Lore : pendant la guerre de Sept Ans, il tient tête seul à l'Autriche, la France et la Russie réunies. À Leuthen (1757), il bat une armée deux fois plus nombreuse. Napoléon s'est recueilli sur sa tombe.
-- Arminius (Germanie, Iᵉʳ siècle), « Le Libérateur de la Germanie » (mots de l'historien romain Tacite) — Classe : Fantassin léger
+- Arminius (Germanie, Iᵉʳ siècle), « Le Libérateur de la Germanie » (mots de l'historien romain Tacite) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : officier formé par Rome, il trahit Rome : en l'an 9, il attire trois légions dans la forêt de Teutobourg et les anéantit (environ 15 000 soldats). Auguste aurait crié : « Varus, rends-moi mes légions ! »
-- Jean III Sobieski (Pologne, XVIIᵉ siècle), « Le Lion de Léchistan » (surnom donné par les Ottomans) — Classe : Cavalier lourd
+- Jean III Sobieski (Pologne, XVIIᵉ siècle), « Le Lion de Léchistan » (surnom donné par les Ottomans) — Classe : Cavalier lourd · Profil : Guerrier
   - Lore : en 1683, il sauve Vienne assiégée par les Ottomans en lançant la plus grande charge de cavalerie de l'histoire, celle des hussards ailés.
-- Alp Arslan (Turcs seldjoukides, XIᵉ siècle), « Le Lion héroïque » (sens de son nom) — Classe : Archer à cheval
+- Alp Arslan (Turcs seldjoukides, XIᵉ siècle), « Le Lion héroïque » (sens de son nom) — Classe : Cavalier · Profil : Guerrier
   - Lore : à Manzikert (1071), il écrase l'armée byzantine et capture l'empereur Romain IV en personne, puis le relâche. Cette victoire ouvre l'Anatolie aux Turcs.
-- Tokugawa Ieyasu (Japon, XVIᵉ-XVIIᵉ siècle), « Le Vieux Tanuki » (son vrai surnom, pour sa ruse) — Classe : Arquebusier, mousquetaire
+- Tokugawa Ieyasu (Japon, XVIᵉ-XVIIᵉ siècle), « Le Vieux Tanuki » (son vrai surnom, pour sa ruse) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : otage enfant, battu par Takeda Shingen (il se fait peindre terrorisé pour ne pas oublier la leçon), il attend son heure trente ans, gagne Sekigahara (1600), devient shogun et fonde 265 ans de paix. Liens : Oda Nobunaga, Takeda Shingen, Sanada Yukimura (rival).
-- Tipu Sultan (Inde, XVIIIᵉ siècle), « Le Tigre de Mysore » — Classe : Artillerie
+- Tipu Sultan (Inde, XVIIIᵉ siècle), « Le Tigre de Mysore » — Classe : Soldat à pied · Profil : Guerrier
   - Lore : il bat plusieurs fois les Britanniques avec des roquettes à tube de fer, ancêtres des roquettes modernes. Il meurt l'épée à la main en défendant sa capitale (1799).
 
 ## Généraux épiques
 
-- Zhou Yu (Chine, IIᵉ-IIIᵉ siècle), « Le Maître de la Falaise rouge » — Classe : Archer
+- Zhou Yu (Chine, IIᵉ-IIIᵉ siècle), « Le Maître de la Falaise rouge » — Classe : Archer · Profil : Stratège
   - Lore : il écrase la flotte de Cao Cao par le feu à la Falaise rouge (208). Frère d'armes de Sun Ce. Liens : Sun Ce, Cao Cao, Zhuge Liang.
-- Sima Yi (Chine, IIIᵉ siècle), « Le Loup aux aguets » (la légende dit qu'il pouvait tourner la tête comme un loup) — Classe : Fantassin lourd
+- Sima Yi (Chine, IIIᵉ siècle), « Le Loup aux aguets » (la légende dit qu'il pouvait tourner la tête comme un loup) — Classe : Soldat à pied · Profil : Stratège
   - Lore : le grand rival de Zhuge Liang, qu'il use par la patience ; ses descendants fondent la dynastie Jin. Lien : Zhuge Liang.
-- Sun Ce (Chine, IIᵉ siècle), « Le Petit Conquérant » (son vrai surnom) — Classe : Cavalier léger
+- Sun Ce (Chine, IIᵉ siècle), « Le Petit Conquérant » (son vrai surnom) — Classe : Cavalier · Profil : Guerrier
   - Lore : fils de Sun Jian, il conquiert tout le sud-est de la Chine en quelques années, se bat au corps à corps avec Taishi Ci et meurt à 25 ans d'une flèche au visage. Liens : Zhou Yu, le sceau impérial.
-- Date Masamune (Japon, XVIᵉ-XVIIᵉ siècle), « Le Dragon borgne » (son vrai surnom) — Classe : Arquebusier, mousquetaire
+- Date Masamune (Japon, XVIᵉ-XVIIᵉ siècle), « Le Dragon borgne » (son vrai surnom) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : borgne depuis l'enfance (la variole), il se taille un fief immense dans le nord du Japon. Détail signature : le casque au croissant de lune. Lien : Mogami Yoshiaki (son oncle).
-- Shimazu Yoshihiro (Japon, XVIᵉ siècle), « Le Démon Shimazu » (son vrai surnom) — Classe : Arquebusier, mousquetaire
+- Shimazu Yoshihiro (Japon, XVIᵉ siècle), « Le Démon Shimazu » (son vrai surnom) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : à Sekigahara (1600), encerclé avec 1 500 hommes par 80 000 ennemis, il charge à travers l'armée ennemie plutôt que de fuir ; environ 80 survivent.
-- William Wallace (Écosse, XIIIᵉ siècle), « Le Gardien de l'Écosse » (son vrai titre) — Classe : Piquier
+- William Wallace (Écosse, XIIIᵉ siècle), « Le Gardien de l'Écosse » (son vrai titre) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : il écrase les Anglais à Stirling Bridge (1297), est battu à Falkirk, trahi et exécuté à Londres (1305), sans avoir jamais juré fidélité au roi d'Angleterre. Inspire le film *Braveheart*.
-- Boudicca (Bretagne romaine, Iᵉʳ siècle), « La Reine qui brûla Londres » — Classe : Cavalier léger
+- Boudicca (Bretagne romaine, Iᵉʳ siècle), « La Reine qui brûla Londres » — Classe : Cavalier · Profil : Guerrier
   - Lore : reine des Icènes, elle soulève les Bretons contre Rome et rase Londinium (Londres), Camulodunum et Verulamium avant d'être vaincue.
-- Charles XII (Suède, XVIIIᵉ siècle), « Le Météore du Nord » — Classe : Fusilier
+- Charles XII (Suède, XVIIIᵉ siècle), « Le Météore du Nord » — Classe : Soldat à pied · Profil : Guerrier
   - Lore : roi à 15 ans, il bat le Danemark, la Pologne et la Russie (Narva, 1700, à un contre quatre) ; réfugié chez les Ottomans, il se barricade avec une quarantaine d'hommes contre des milliers de soldats.
-- Étienne le Grand (Moldavie, XVᵉ siècle), « Le Rempart de Moldavie » — Classe : Fantassin léger
+- Étienne le Grand (Moldavie, XVᵉ siècle), « Le Rempart de Moldavie » — Classe : Soldat à pied · Profil : Guerrier
   - Lore : à Vaslui (1475), avec environ 40 000 hommes, il écrase 120 000 Ottomans.
-- Matthias Corvin (Hongrie, XVᵉ siècle), « Le Roi Corbeau » (le corbeau de son blason) — Classe : Cuirassier, hussard
+- Matthias Corvin (Hongrie, XVᵉ siècle), « Le Roi Corbeau » (le corbeau de son blason) — Classe : Cavalier · Profil : Guerrier
   - Lore : fils de Jean Hunyadi, il crée l'« Armée noire », l'une des premières armées professionnelles d'Europe, et prend Vienne (1485). Lien : Jean Hunyadi (son père).
-- Youssef ibn Tachfine (Maroc, XIᵉ siècle), « Le Fondateur de Marrakech » — Classe : Fantassin léger
+- Youssef ibn Tachfine (Maroc, XIᵉ siècle), « Le Fondateur de Marrakech » — Classe : Soldat à pied · Profil : Guerrier
   - Lore : fondateur de l'empire almoravide ; il écrase le roi de Castille à Zallaqa (1086).
-- Cetshwayo (royaume zoulou, XIXᵉ siècle), « Le Vainqueur d'Isandlwana » — Classe : Fantassin léger
+- Cetshwayo (royaume zoulou, XIXᵉ siècle), « Le Vainqueur d'Isandlwana » — Classe : Soldat à pied · Profil : Guerrier
   - Lore : son armée anéantit une colonne britannique à Isandlwana (1879), la pire défaite de l'armée britannique face à un peuple colonisé. Lien : Shaka Zulu.
-- Qutuz (sultanat mamelouk, XIIIᵉ siècle), « Celui qui a arrêté les Mongols » — Classe : Archer à cheval
+- Qutuz (sultanat mamelouk, XIIIᵉ siècle), « Celui qui a arrêté les Mongols » — Classe : Cavalier · Profil : Guerrier
   - Lore : à Aïn Djalout (1260), avec Baybars, il bat pour la première fois une armée mongole en bataille rangée. Liens : Baybars, Hulagu.
-- Ranjit Singh (Pendjab, XIXᵉ siècle), « Le Lion du Pendjab » (son vrai surnom) — Classe : Fusilier
+- Ranjit Singh (Pendjab, XIXᵉ siècle), « Le Lion du Pendjab » (son vrai surnom) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : borgne, il unifie les Sikhs et fonde un empire que les Britanniques n'osent pas attaquer de son vivant.
-- Sitting Bull (Lakotas, XIXᵉ siècle), « Le Taureau assis » (sens de son nom) — Classe : Cavalier léger
+- Sitting Bull (Lakotas, XIXᵉ siècle), « Le Taureau assis » (sens de son nom) — Classe : Cavalier · Profil : Guerrier
   - Lore : chef spirituel et guerrier, il rassemble les tribus qui écrasent Custer à Little Bighorn (1876). Lien : Crazy Horse.
-- Hulagu (Mongols, XIIIᵉ siècle), « Le Destructeur de Bagdad » (✅ surnom provisoire) — Classe : Archer à cheval
+- Hulagu (Mongols, XIIIᵉ siècle), « Le Destructeur de Bagdad » (✅ surnom provisoire) — Classe : Cavalier · Profil : Guerrier
   - Tyran du lore (difficulté 7). D'abord Légendaire selon sa difficulté (26/11), descendu en Épique par Ayoub (30/11) pour garder 30 légendaires au maximum.
-- Ching Shih (Chine, XIXᵉ siècle), « La Reine des pirates » — Classe : Arquebusier, mousquetaire
+- Ching Shih (Chine, XIXᵉ siècle), « La Reine des pirates » — Classe : Soldat à pied · Profil : Stratège
   - Lore : ancienne prostituée de Canton, elle prend la tête de la flotte de son mari pirate à sa mort et commande jusqu'à 70 000 pirates. Elle bat la marine chinoise, les Portugais et les Britanniques ; l'empire finit par lui offrir l'amnistie. Elle meurt libre et riche, à 69 ans.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas de lien clair connu : à trouver).
-- Barberousse (Hayreddin, Empire ottoman, XVIᵉ siècle), « Le Roi d'Alger » — Classe : Artillerie
+- Barberousse (Hayreddin, Empire ottoman, XVIᵉ siècle), « Le Roi d'Alger » — Classe : Soldat à pied · Profil : Guerrier
   - Lore : corsaire devenu amiral de toute la flotte de Soliman le Magnifique. Il terrorise la Méditerranée et écrase la flotte de la Sainte Ligue à Préveza (1538), malgré l'infériorité numérique.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas d'équivalent direct ; clin d'œil possible à Ace et Sabo : comme Sabo reprend le fruit d'Ace, Hayreddin reprend le surnom et Alger de son grand frère Oruç, mort au combat).
-- Henry Morgan (Pays de Galles et Caraïbes, XVIIᵉ siècle), « Le Pirate gouverneur » — Classe : Arquebusier, mousquetaire
+- Henry Morgan (Pays de Galles et Caraïbes, XVIIᵉ siècle), « Le Pirate gouverneur » — Classe : Soldat à pied · Profil : Guerrier
   - Lore : il pille Portobelo, Maracaibo puis Panama (1671) à la tête d'une véritable armée de pirates, avant d'être anobli et nommé gouverneur adjoint de la Jamaïque.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : le capitaine Morgan « Main de hache » (arc de Koby, lien avec Mathieu).
-- Francis Drake (Angleterre, XVIᵉ siècle), « Le Dragon » (*El Draque*, son surnom chez les Espagnols) — Classe : Artillerie
+- Francis Drake (Angleterre, XVIᵉ siècle), « Le Dragon » (*El Draque*, son surnom chez les Espagnols) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : pirate pour les Espagnols, chevalier pour les Anglais. Il fait le tour du monde (1577-1580), pille les colonies espagnoles et participe à la défaite de l'Invincible Armada (1588).
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : X Drake.
-- Che Guevara (Argentine et Cuba, XXᵉ siècle), « Guerrillero Heroico » (titre de sa photo la plus célèbre) — Classe : Fantassin moderne
+- Che Guevara (Argentine et Cuba, XXᵉ siècle), « Guerrillero Heroico » (titre de sa photo la plus célèbre) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : médecin argentin devenu guérillero. Il débarque à Cuba avec Fidel Castro en 1956 (82 hommes, une vingtaine de survivants). À Santa Clara (1958), avec environ 300 guérilleros, il fait dérailler un train blindé au bulldozer et prend la ville face à des milliers de soldats : le dictateur Batista s'enfuit. Côté sombre : il fait exécuter des dizaines d'opposants à la prison de La Cabaña. Capturé et exécuté en Bolivie en 1967 ; son visage est devenu l'une des images les plus reproduites au monde.
-- Jebe (Mongolie, XIIIᵉ siècle), « La Flèche » — Classe : Archer à cheval
+- Jebe (Mongolie, XIIIᵉ siècle), « La Flèche » — Classe : Cavalier · Profil : Guerrier
   - Lore : archer ennemi qui blesse Gengis Khan d'une flèche (1201). Capturé, il avoue : « Si tu me tues, je ne serai qu'une tache de sang ; si tu m'épargnes, je te servirai. » Gengis l'épargne et le rebaptise Jebe, « la pointe de flèche ». L'un des « Quatre Chiens » : il conquiert les Kara-Khitaï et fait avec Subötaï le grand raid autour de la Caspienne (victoire de la Kalka, 1223). Liens : Gengis Khan, Subötaï, Jelme.
-- Jelme (Mongolie, XIIᵉ-XIIIᵉ siècle), « Celui qui a sauvé le Khan » — Classe : Archer à cheval
+- Jelme (Mongolie, XIIᵉ-XIIIᵉ siècle), « Celui qui a sauvé le Khan » — Classe : Cavalier · Profil : Guerrier
   - Lore : grand frère de Subötaï, l'un des « Quatre Chiens ». Quand Gengis est blessé au cou, il aspire le sang de la plaie toute la nuit, puis se glisse nu dans le camp ennemi pour lui voler du lait caillé. La flèche venait sans doute de Jebe. Liens : Gengis Khan, Subötaï, Jebe.
-- Kubilai Khan (Mongolie et Chine, XIIIᵉ siècle), « Le Khan des khans » — Classe : Archer à cheval
+- Kubilai Khan (Mongolie et Chine, XIIIᵉ siècle), « Le Khan des khans » — Classe : Cavalier · Profil : Stratège
   - Lore : petit-fils de Gengis Khan, il conquiert toute la Chine et fonde la dynastie Yuan ; c'est l'empereur que rencontre Marco Polo. Ses deux invasions du Japon (1274, 1281) sont détruites par des typhons, les « kamikaze » ; au Vietnam, il est battu par Trần Hưng Đạo. Liens : Gengis Khan, Trần Hưng Đạo.
-- Abd el-Kader, « L'Émir » — Classe : Cavalier léger
-- Simón Bolívar, « El Libertador » — Classe : Cavalier léger
-- Shivaji, « Le Seigneur de l'ombre » (son vrai titre, *Chhatrapati*, veut dire « Seigneur de l'ombrelle ») — Classe : Cavalier léger
-- Ménélik II, « Le Lion de Juda » — Classe : Fusilier
-- Minamoto no Yoshitsune (Japon, XIIᵉ siècle), « Le Cavalier de la falaise » — Classe : Cavalier léger
+- Abd el-Kader, « L'Émir » — Classe : Cavalier · Profil : Guerrier
+- Simón Bolívar, « El Libertador » — Classe : Cavalier · Profil : Guerrier
+- Shivaji, « Le Seigneur de l'ombre » (son vrai titre, *Chhatrapati*, veut dire « Seigneur de l'ombrelle ») — Classe : Cavalier · Profil : Guerrier
+- Ménélik II, « Le Lion de Juda » — Classe : Soldat à pied · Profil : Stratège
+- Minamoto no Yoshitsune (Japon, XIIᵉ siècle), « Le Cavalier de la falaise » — Classe : Cavalier · Profil : Guerrier
   - Lore : à Ichi-no-Tani (1184), il descend à cheval une falaise jugée infranchissable et prend l'ennemi à revers ; à Dan-no-ura (1185), il anéantit le clan Taira. Pourchassé par son propre frère, il se donne la mort pendant que Benkei meurt debout pour le protéger. Légende : il aurait survécu et serait devenu Gengis Khan. Lien : Benkei (son fidèle), Gengis Khan (la légende).
-- Abd el-Krim (Maroc, XXᵉ siècle), « L'Émir du Rif » — Classe : Fusilier
+- Abd el-Krim (Maroc, XXᵉ siècle), « L'Émir du Rif » — Classe : Soldat à pied · Profil : Guerrier
   - Lore : en 1921, à la tête des tribus du Rif, il écrase l'armée espagnole à Anoual (plus de 8 000 soldats espagnols tués), l'un des pires désastres coloniaux de l'histoire. Ses méthodes de guérilla inspireront Mao et Hô Chi Minh. Il faut la France (maréchal Pétain) et l'Espagne réunies pour le vaincre en 1926.
-- Tariq ibn Ziyad (VIIIᵉ siècle), « La Montagne de Tariq » (Gibraltar vient de *Djebel Tariq*) — Classe : Fantassin léger
+- Tariq ibn Ziyad (VIIIᵉ siècle), « La Montagne de Tariq » (Gibraltar vient de *Djebel Tariq*) — Classe : Soldat à pied · Profil : Guerrier
   - Lore : en 711, avec environ 7 000 hommes, il traverse la mer et conquiert l'Espagne wisigothique. Légende : il aurait brûlé ses bateaux en disant « La mer est derrière vous, l'ennemi devant vous ».
-- Vlad III, « L'Empaleur » (Țepeș, son vrai surnom) — Classe : Cavalier léger
+- Vlad III, « L'Empaleur » (Țepeș, son vrai surnom) — Classe : Cavalier · Profil : Guerrier
   - Lore : prince de Valachie (XVᵉ siècle). En 1462, il attaque de nuit le camp de Mehmed II pour tenter de le tuer dans sa tente ; quand l'armée ottomane avance, elle découvre une « forêt d'empalés » de milliers de prisonniers, et Mehmed fait demi-tour. Il a inspiré Dracula. Lien : Mehmed II (rival).
   - 🔒 Tyran du mode histoire : jouable seulement une fois vaincu dans l'histoire (comme Attila et Lü Bu).
 
-- Baudouin IV, « Le Roi lépreux » (vainqueur de Saladin à Montgisard) — Classe : Cavalier lourd
-- Harald Hardrada, « Hardrada, l'Impitoyable » — Classe : Fantassin lourd
-- Rani Lakshmibai, « La Jeanne d'Arc indienne » — Classe : Cavalier léger
-- Tecumseh, « L'Étoile filante » — Classe : Fantassin léger
-- Crazy Horse, « Son cheval est fou » — Classe : Cavalier léger
-- Takeda Shingen, « Le Tigre de Kai » — Classe : Cavalier lourd
-- Clovis, « Le Premier Roi des Francs » — Classe : Fantassin lourd
-- Charles Martel, « Le Marteau » — Classe : Fantassin lourd
-- Charlemagne, « L'Empereur à la barbe fleurie » — Classe : Cavalier lourd
-- Foch, « Le Généralissime » — Classe : Fantassin moderne
-- Leclerc, « Le Libérateur de Paris » — Classe : Fantassin moderne
-- Spartacus, « Le Gladiateur » — Classe : Fantassin lourd
-- Scipion l'Africain, « L'Africain » — Classe : Fantassin lourd
-- Uesugi Kenshin, « Le Dragon d'Echigo » — Classe : Cavalier lourd
-- La reine Nzinga, « Le Trône vivant » — Classe : Fantassin léger
-- Koutouzov, « Le Vieux Renard du Nord » — Classe : Fusilier
-- José Mourinho, « The Special One » — Classe : Fantassin moderne
-- Pep Guardiola, « Le Philosophe » — Classe : Fantassin moderne
-- Luis Enrique, « Lucho » — Classe : Fantassin moderne
-- Jean Hunyadi, « Le Chevalier blanc » — Classe : Cavalier lourd
-- Baybars, « Le Père des conquêtes » — Classe : Archer à cheval
-- Trần Hưng Đạo, « Le Saint Trần » — Classe : Fantassin léger
-- Soundiata Keïta, « Le Lion du Mali » — Classe : Cavalier léger
-- Erwin Smith (L'Attaque des Titans), « Le 13ᵉ Major du Bataillon d'exploration » — Classe : Éclaireur
-- Maximus (Gladiator), « L'Espagnol » — Classe : Fantassin lourd
-- Aragorn (Le Seigneur des Anneaux), « Grands-Pas » — Classe : Fantassin lourd
-- Mavis Vermillion (Fairy Tail), « La Stratège des Fées » — Classe : Fantassin léger
-- Lelouch (Code Geass), « Zero » — Classe : Espion
-- Knut le Grand, « Le Grand » — Classe : Fantassin lourd
-- Samori Touré, « L'Almamy » — Classe : Fusilier
-- Skanderbeg, « L'Athlète du Christ » — Classe : Cavalier léger
-- Zhuge Liang, « Le Dragon couché » — Classe : Arbalétrier
-- Shikamaru (Naruto), « Le 8ᵉ Hokage » — Classe : Espion
-- Dong Zhuo (Chine, IIᵉ siècle), « Le Tyran de Luoyang » (✅ surnom provisoire) — Classe : Cavalier léger
+- Baudouin IV, « Le Roi lépreux » (vainqueur de Saladin à Montgisard) — Classe : Cavalier lourd · Profil : Guerrier
+- Harald Hardrada, « Hardrada, l'Impitoyable » — Classe : Soldat à pied · Profil : Guerrier
+- Rani Lakshmibai, « La Jeanne d'Arc indienne » — Classe : Cavalier · Profil : Guerrier
+- Tecumseh, « L'Étoile filante » — Classe : Soldat à pied · Profil : Guerrier
+- Crazy Horse, « Son cheval est fou » — Classe : Cavalier · Profil : Guerrier
+- Takeda Shingen, « Le Tigre de Kai » — Classe : Cavalier lourd · Profil : Guerrier
+- Clovis, « Le Premier Roi des Francs » — Classe : Soldat à pied · Profil : Guerrier
+- Charles Martel, « Le Marteau » — Classe : Soldat à pied · Profil : Guerrier
+- Charlemagne, « L'Empereur à la barbe fleurie » — Classe : Cavalier lourd · Profil : Guerrier
+- Foch, « Le Généralissime » — Classe : Soldat à pied · Profil : Stratège
+- Leclerc, « Le Libérateur de Paris » — Classe : Soldat à pied · Profil : Guerrier
+- Spartacus, « Le Gladiateur » — Classe : Soldat à pied · Profil : Guerrier
+- Scipion l'Africain, « L'Africain » — Classe : Soldat à pied · Profil : Guerrier
+- Uesugi Kenshin, « Le Dragon d'Echigo » — Classe : Cavalier lourd · Profil : Guerrier
+- La reine Nzinga, « Le Trône vivant » — Classe : Soldat à pied · Profil : Guerrier
+- Koutouzov, « Le Vieux Renard du Nord » — Classe : Soldat à pied · Profil : Stratège
+- José Mourinho, « The Special One » — Classe : Soldat à pied · Profil : Stratège
+- Pep Guardiola, « Le Philosophe » — Classe : Soldat à pied · Profil : Stratège
+- Luis Enrique, « Lucho » — Classe : Soldat à pied · Profil : Stratège
+- Jean Hunyadi, « Le Chevalier blanc » — Classe : Cavalier lourd · Profil : Guerrier
+- Baybars, « Le Père des conquêtes » — Classe : Cavalier · Profil : Guerrier
+- Trần Hưng Đạo, « Le Saint Trần » — Classe : Soldat à pied · Profil : Guerrier
+- Soundiata Keïta, « Le Lion du Mali » — Classe : Cavalier · Profil : Guerrier
+- Erwin Smith (L'Attaque des Titans), « Le 13ᵉ Major du Bataillon d'exploration » — Classe : Soldat à pied · Profil : Guerrier
+- Maximus (Gladiator), « L'Espagnol » — Classe : Soldat à pied · Profil : Guerrier
+- Aragorn (Le Seigneur des Anneaux), « Grands-Pas » — Classe : Soldat à pied · Profil : Guerrier
+- Mavis Vermillion (Fairy Tail), « La Stratège des Fées » — Classe : Soldat à pied · Profil : Stratège
+- Lelouch (Code Geass), « Zero » — Classe : Soldat à pied · Profil : Stratège
+- Knut le Grand, « Le Grand » — Classe : Soldat à pied · Profil : Guerrier
+- Samori Touré, « L'Almamy » — Classe : Soldat à pied · Profil : Guerrier
+- Skanderbeg, « L'Athlète du Christ » — Classe : Cavalier · Profil : Guerrier
+- Zhuge Liang, « Le Dragon couché » — Classe : Archer · Profil : Stratège
+- Shikamaru (Naruto), « Le 8ᵉ Hokage » — Classe : Soldat à pied · Profil : Stratège
+- Dong Zhuo (Chine, IIᵉ siècle), « Le Tyran de Luoyang » (✅ surnom provisoire) — Classe : Cavalier · Profil : Guerrier
   - Tyran du lore (difficulté 4) : rareté Épique selon sa difficulté (26/11).
-- Sylla (Rome, Iᵉʳ siècle av. J.-C.), « Felix, l'Heureux » (son vrai surnom) — Classe : Fantassin lourd
+- Sylla (Rome, Iᵉʳ siècle av. J.-C.), « Felix, l'Heureux » (son vrai surnom) — Classe : Soldat à pied · Profil : Guerrier
   - Tyran du lore (difficulté 6) : rareté Épique selon sa difficulté (26/11).
-- Basile II (Byzance, Xᵉ-XIᵉ siècle), « Le Tueur de Bulgares » (Bulgaroctone, son vrai surnom) — Classe : Cavalier lourd
+- Basile II (Byzance, Xᵉ-XIᵉ siècle), « Le Tueur de Bulgares » (Bulgaroctone, son vrai surnom) — Classe : Cavalier lourd · Profil : Guerrier
   - Tyran du lore (difficulté 6) : rareté Épique selon sa difficulté (26/11).
 
 ## Généraux de départ (un par joueur)
@@ -296,23 +297,23 @@ Certains joueurs doivent obtenir les légendaires qui leur correspondent. Le Gam
 
 ## Grands Généraux Sous les Cieux : les 7 de la légende
 
-- Alexandre le Grand, « Le Grand » — Classe : Cavalier lourd
-- Gengis Khan, « Le Souverain universel » — Classe : Archer à cheval
-- Hannibal Barca, « L'Enfer aux portes de Rome » — Classe : Cavalier léger
+- Alexandre le Grand, « Le Grand » — Classe : Cavalier lourd · Profil : Guerrier
+- Gengis Khan, « Le Souverain universel » — Classe : Cavalier · Profil : Guerrier
+- Hannibal Barca, « L'Enfer aux portes de Rome » — Classe : Cavalier · Profil : Guerrier
   - Animation : la dernière phrase de sa présentation est « Les Romains hurlaient : Hannibal est aux portes !! », puis son surnom s'écrase sur l'écran.
-- Napoléon, « Le Petit Caporal » — Classe : Artillerie
+- Napoléon, « Le Petit Caporal » — Classe : Soldat à pied · Profil : Stratège
   - ✅ Scène de Laffrey (7 mars 1815) à reprendre dans son animation d'obtention et/ou son attaque spéciale : un bataillon royaliste (700 à 800 hommes) l'attend avec l'ordre de tirer ; il avance seul, ouvre sa redingote : « S'il est parmi vous un soldat qui veuille tuer son Empereur, me voici ! ». Personne ne tire, le bataillon se rallie à lui ; 19 jours plus tard, il entre à Paris sans un coup de feu. Sources : Mémoires du maréchal Randon (officier du camp royaliste, présent), Henry Houssaye, *1815*.
   - ✅ Attaque spéciale (le nom sera choisi par Ayoub, comme pour toutes les attaques spéciales) : des unités ennemies refusent de tirer, voire passent de son côté (surtout troupes au moral bas). Sur la carte : prise d'un quartier sans combat si son prestige est assez haut. À équilibrer.
-- Saladin, « Le Roi victorieux » — Classe : Cavalier léger
-- Ouki, « L'Oiseau millénaire de Qin » — Classe : Cavalier lourd
-- César, « Le Divin Jules » (provisoire, à remplacer si on trouve mieux) — Classe : Fantassin lourd
+- Saladin, « Le Roi victorieux » — Classe : Cavalier · Profil : Guerrier
+- Ouki, « L'Oiseau millénaire de Qin » — Classe : Cavalier lourd · Profil : Guerrier
+- César, « Le Divin Jules » (provisoire, à remplacer si on trouve mieux) — Classe : Soldat à pied · Profil : Guerrier
 
 ## Les généraux cachés (hors catégorie)
 
 Deux généraux invaincus, absents de la légende des 7. ✅ **Pas uniques, mais hyper rares** (Ayoub, 26/11) : on les obtient par leur chaîne de quêtes secrète ou, très rarement, dans un coffre (taux dans `REGLES.md`, section 8).
 
-- **Khalid ibn al-Walid**, « L'Épée de Dieu » : l'invincible face aux deux plus grands empires de son époque. — Classe : Cavalier léger
-- **Jan Žižka**, « Le Feu sans lumière » : l'aveugle à la tête de paysans, jamais vaincu. — Classe : Arquebusier, mousquetaire
+- **Khalid ibn al-Walid**, « L'Épée de Dieu » : l'invincible face aux deux plus grands empires de son époque. — Classe : Cavalier · Profil : Guerrier
+- **Jan Žižka**, « Le Feu sans lumière » : l'aveugle à la tête de paysans, jamais vaincu. — Classe : Soldat à pied · Profil : Guerrier
 - ✅ Mise en scène : **deux légendes parallèles**. On sait dès le début qu'il existe deux généraux cachés, chacun avec son surnom et sa propre chaîne de quêtes.
 - ✅ Une animation spéciale se déclenche quand un joueur obtient l'un des deux.
 - ✅ Phrase de l'animation de Žižka : « Celui qui vainc dans les ténèbres ».
@@ -320,11 +321,11 @@ Deux généraux invaincus, absents de la légende des 7. ✅ **Pas uniques, mais
 ## Guerriers mystiques
 
 - Le Chevalier squelette (Berserk), « Le Roi sans tête » (aussi mentor de Guts) — Classe : Cavalier lourd
-- Miyamoto Musashi, « Le Saint du sabre » — Classe : Fantassin léger
-- Sasaki Kojirō, « L'Hirondelle » — Classe : Fantassin léger
-- Vercingétorix, « Le Rempart de la Gaule » — Classe : Cavalier léger
-- Kyoukai, « L'Ombre dansante du champ de bataille » — Classe : Fantassin léger
-- Ragnar, « Lodbrok » — Classe : Fantassin lourd
+- Miyamoto Musashi, « Le Saint du sabre » — Classe : Soldat à pied
+- Sasaki Kojirō, « L'Hirondelle » — Classe : Soldat à pied
+- Vercingétorix, « Le Rempart de la Gaule » — Classe : Cavalier
+- Kyoukai, « L'Ombre dansante du champ de bataille » — Classe : Soldat à pied
+- Ragnar, « Lodbrok » — Classe : Soldat à pied
 - Lü Bu, « Le Général volant » — Classe : Cavalier lourd
 - Guan Yu, « Le Deuxième Démon » — Classe : Cavalier lourd
   - Surnom : clin d'œil à son surnom chinois « Second Seigneur Guan » (关二爷, deuxième des trois frères jurés avec Liu Bei et Zhang Fei), et à sa rivalité avec Lü Bu (dans le roman, les trois frères affrontent Lü Bu ensemble à la passe de Hulao ; il hérite ensuite de son cheval, Lièvre Rouge). Lien possible : bonus avec Liu Bei et Zhang Fei, rivalité avec Lü Bu.
@@ -332,23 +333,23 @@ Deux généraux invaincus, absents de la légende des 7. ✅ **Pas uniques, mais
 - Xiang Yu (Chine, IIIᵉ siècle av. J.-C.), « Le Roi-Hégémon » (西楚霸王, son vrai titre) — Classe : Cavalier lourd
   - Lore : il renverse la dynastie de Qin. À Julu (207 av. J.-C.), il fait couler ses bateaux et briser les marmites (« vaincre ou mourir », devenu une expression chinoise) et gagne neuf combats d'affilée à un contre dix. À Pengcheng (205 av. J.-C.), avec 30 000 cavaliers, il écrase une armée annoncée à 560 000 hommes. Encerclé à Gaixia (202 av. J.-C.), il entend « les chants du Chu des quatre côtés », fait ses adieux à sa compagne Yu (*Adieu ma concubine*), tue plusieurs centaines d'hommes à lui seul et se tranche la gorge au bord du fleuve, à 30 ans. Côté sombre : 200 000 prisonniers de Qin enterrés vivants. Liens : Lü Bu (rival pour le titre de plus fort guerrier de Chine), Qin Shi Huang (dont il détruit l'empire).
 - Jeanne d'Arc, « La Pucelle d'Orléans » — Classe : Cavalier lourd
-- Thorfinn, « Le Guerrier de la paix » — Classe : Fantassin léger
-- Hou Ken, « Le Bushin » — Classe : Fantassin lourd
-- Livaï (L'Attaque des Titans), « Le soldat le plus fort de l'humanité » — Classe : Éclaireur
-- Benkei, « La Mort debout » — Classe : Fantassin lourd
-- Achille, « Achille aux pieds légers » — Classe : Fantassin lourd
-- Hercule (Héraclès, mythologie grecque), « Fils de la foudre » — Classe : Fantassin lourd
+- Thorfinn, « Le Guerrier de la paix » — Classe : Soldat à pied
+- Hou Ken, « Le Bushin » — Classe : Soldat à pied
+- Livaï (L'Attaque des Titans), « Le soldat le plus fort de l'humanité » — Classe : Soldat à pied
+- Benkei, « La Mort debout » — Classe : Soldat à pied
+- Achille, « Achille aux pieds légers » — Classe : Soldat à pied
+- Hercule (Héraclès, mythologie grecque), « Fils de la foudre » — Classe : Soldat à pied
   - Lore : le héros le plus fort de la mythologie grecque. Il étrangle des serpents au berceau, puis accomplit douze travaux impossibles : il tue le lion de Némée à mains nues (et porte sa peau en armure), l'hydre de Lerne aux têtes qui repoussent, nettoie les écuries d'Augias en détournant deux fleuves, ramène Cerbère des Enfers. Personnage de mythe (comme Achille), pas de dimension religieuse mise en avant. Détail signature : la peau de lion et la massue.
-- Gilgamesh (roi d'Uruk, Mésopotamie, vers 2700 av. J.-C.), « Le Père de la fiction » (héros du plus vieux grand récit de l'humanité) — Classe : Fantassin lourd
+- Gilgamesh (roi d'Uruk, Mésopotamie, vers 2700 av. J.-C.), « Le Père de la fiction » (héros du plus vieux grand récit de l'humanité) — Classe : Soldat à pied
   - Lore : héros du plus vieux grand récit de l'humanité. Roi tyrannique et surpuissant, il se lie d'amitié avec l'homme sauvage Enkidu ; ensemble, ils tuent le géant Humbaba et le Taureau céleste. À la mort d'Enkidu, il part chercher l'immortalité au bout du monde, rencontre Utnapishtim, survivant du Déluge, obtient la plante de jeunesse… qu'un serpent lui vole. 💡 Piste de lore : sa tombe aurait été repérée à Uruk en 2003, et des rumeurs parlent d'une tentative de le ressusciter. Lien : Hercule, Achille (héros antiques).
 - Sanada Yukimura (Japon, XVIᵉ-XVIIᵉ siècle), « Le Meilleur Guerrier du Japon » (日本一の兵, surnom donné par ses ennemis) — Classe : Cavalier lourd
   - Lore : au siège d'Osaka (1615), il charge le quartier général de Tokugawa Ieyasu et le force à fuir, puis meurt épuisé le jour même. Détail signature : l'armure rouge. Lien : Tokugawa Ieyasu (rival).
-- Yamato Takeru (Japon, légende), « Le Brave du Yamato » (son vrai nom, donné par l'ennemi qu'il tue) — Classe : Fantassin léger
+- Yamato Takeru (Japon, légende), « Le Brave du Yamato » (son vrai nom, donné par l'ennemi qu'il tue) — Classe : Soldat à pied
   - Lore : prince légendaire ; déguisé en femme, il tue les frères Kumaso ; encerclé dans une plaine en feu, il fauche l'herbe avec l'épée Kusanagi, l'un des trois trésors sacrés du Japon. Son âme s'envole en oiseau blanc. Lien : Yamato (*One Piece*, clin d'œil).
-- Cristiano Ronaldo, « El Bicho » — Classe : Éclaireur
-- Lionel Messi, « La Pulga » — Classe : Éclaireur
-- Muhammad Ali, « The Greatest » — Classe : Fantassin léger
-- Bruce Lee, « Le Petit Dragon » — Classe : Fantassin léger
+- Cristiano Ronaldo, « El Bicho » — Classe : Soldat à pied
+- Lionel Messi, « La Pulga » — Classe : Soldat à pied
+- Muhammad Ali, « The Greatest » — Classe : Soldat à pied
+- Bruce Lee, « Le Petit Dragon » — Classe : Soldat à pied
 
 ## Soldats d'élite
 
@@ -356,157 +357,157 @@ Raretés : rare et épique (environ 30 épiques). Les guerriers mystiques sont a
 
 ### Épiques
 
-- Thorkell, « Le Grand » — Classe : Fantassin lourd
+- Thorkell, « Le Grand » — Classe : Soldat à pied
 - Ulysse, « Le Rusé » — Classe : Archer
 - Bayard, « Le Chevalier sans peur et sans reproche » — Classe : Cavalier lourd
-- D'Artagnan — Classe : Arquebusier, mousquetaire
-- Cyrano de Bergerac — Classe : Fantassin léger
-- Cambronne, « Le Mot de Cambronne » — Classe : Grenadier
-- Surcouf, « Le Roi des corsaires » — Classe : Arquebusier, mousquetaire
-- Georges Guynemer, « L'As des as » — Classe : Éclaireur
+- D'Artagnan — Classe : Soldat à pied
+- Cyrano de Bergerac — Classe : Soldat à pied
+- Cambronne, « Le Mot de Cambronne » — Classe : Soldat à pied
+- Surcouf, « Le Roi des corsaires » — Classe : Soldat à pied
+- Georges Guynemer, « L'As des as » — Classe : Soldat à pied
 - Guillaume le Maréchal, « Le Meilleur Chevalier du monde » — Classe : Cavalier lourd
-- Cheok Jun-gyeong (척준경, Corée, dynastie Goryeo, XIIᵉ siècle), « L'Armée d'un seul homme » — Classe : Fantassin lourd
+- Cheok Jun-gyeong (척준경, Corée, dynastie Goryeo, XIIᵉ siècle), « L'Armée d'un seul homme » — Classe : Soldat à pied
   - Lore : pendant les guerres contre les Jurchens (vers 1107-1108), il charge presque seul dans les lignes ennemies, tue leurs chefs et dégage avec une poignée d'hommes des généraux coréens encerclés (faits rapportés par la chronique officielle de Goryeo). En Corée, il est devenu une légende de l'homme invincible.
-- Léonidas — Classe : Fantassin lourd
-- Hector, « Le Dompteur de chevaux » — Classe : Fantassin lourd
+- Léonidas — Classe : Soldat à pied
+- Hector, « Le Dompteur de chevaux » — Classe : Soldat à pied
 - Le Cid, « El Campeador » — Classe : Cavalier lourd
 - Robin des Bois, « Le Prince des voleurs » — Classe : Archer
-- Guillaume Tell — Classe : Arbalétrier
-- Hua Mulan (Chine, légende, IVᵉ-VIᵉ siècle), « Ni vue ni connue » — Classe : Fantassin léger
+- Guillaume Tell — Classe : Archer
+- Hua Mulan (Chine, légende, IVᵉ-VIᵉ siècle), « Ni vue ni connue » — Classe : Soldat à pied
   - Lore : personnage de légende (la *Ballade de Mulan*). Elle se fait passer pour un homme pour partir à la guerre à la place de son vieux père, se bat douze ans sans qu'aucun camarade ne découvre qu'elle est une femme, refuse tous les honneurs de l'empereur et rentre chez elle sur un chameau. 💡 Capacité possible : déguisement / infiltration (invisible dans le brouillard de guerre).
-- Lagertha, « La Skjaldmö » — Classe : Fantassin léger
-- Zhao Yun (Chine, IIᵉ-IIIᵉ siècle), « Le Dragon de Changban » — Classe : Cavalier léger
+- Lagertha, « La Skjaldmö » — Classe : Soldat à pied
+- Zhao Yun (Chine, IIᵉ-IIIᵉ siècle), « Le Dragon de Changban » — Classe : Cavalier
   - Lore : à Changban (208), il traverse seul l'armée de Cao Cao, le fils de son seigneur dans les bras (récit embelli par le roman). Liens : Guan Yu, Zhang Fei, Cao Cao.
-- Dian Wei (Chine, IIᵉ siècle), « Celui qui tint la porte » — Classe : Fantassin lourd
+- Dian Wei (Chine, IIᵉ siècle), « Celui qui tint la porte » — Classe : Soldat à pied
   - Lore : garde du corps de Cao Cao ; à Wancheng (197), il tient seul une porte pour couvrir sa fuite et meurt debout. Liens : Cao Cao, Xu Chu, Benkei.
-- Xu Chu (Chine, IIᵉ-IIIᵉ siècle), « Le Tigre fou » (son vrai surnom) — Classe : Fantassin lourd
+- Xu Chu (Chine, IIᵉ-IIIᵉ siècle), « Le Tigre fou » (son vrai surnom) — Classe : Soldat à pied
   - Lore : garde du corps de Cao Cao ; il le sauve en le protégeant des flèches avec une selle d'une main tout en ramant de l'autre. Liens : Cao Cao, Dian Wei.
-- Saitō Hajime (Japon, XIXᵉ siècle), « Le Loup de Mibu » (surnom des Shinsengumi) — Classe : Fantassin léger
+- Saitō Hajime (Japon, XIXᵉ siècle), « Le Loup de Mibu » (surnom des Shinsengumi) — Classe : Soldat à pied
   - Lore : capitaine de la 3ᵉ unité des Shinsengumi, espion infiltré chez les traîtres, puis policier qui combat les derniers samouraïs. Lien : Okita Sōji.
-- Leo Major (Canada, XXᵉ siècle), « Le Borgne de Zwolle » — Classe : Fantassin moderne
+- Leo Major (Canada, XXᵉ siècle), « Le Borgne de Zwolle » — Classe : Soldat à pied
   - Lore : borgne, il libère presque seul la ville de Zwolle (1945) en une nuit, en faisant croire aux Allemands à une attaque massive.
 - Jack Churchill (Royaume-Uni, XXᵉ siècle), « Mad Jack » (son vrai surnom) — Classe : Archer
   - Lore : il part à la Seconde Guerre mondiale avec une épée écossaise, un arc et une cornemuse ; dernier tué connu à l'arc, il capture 42 Allemands à l'épée.
-- Adrian Carton de Wiart (Royaume-Uni, XXᵉ siècle), « Le Soldat immortel » — Classe : Fantassin moderne
+- Adrian Carton de Wiart (Royaume-Uni, XXᵉ siècle), « Le Soldat immortel » — Classe : Soldat à pied
   - Lore : il perd un œil et une main (il s'arrache lui-même les doigts), est blessé au moins huit fois, survit à deux accidents d'avion et tente de s'évader d'un camp à plus de 60 ans.
-- William Kidd (Écosse, XVIIᵉ siècle), « Le Capitaine Kidd » — Classe : Arquebusier, mousquetaire
+- William Kidd (Écosse, XVIIᵉ siècle), « Le Capitaine Kidd » — Classe : Soldat à pied
   - Lore : chasseur de pirates devenu pirate, pendu à Londres en 1701 ; son trésor caché n'a jamais été retrouvé.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : Eustass Kid.
-- Olivier Levasseur, « La Buse » (France, XVIIIᵉ siècle) — Classe : Arquebusier, mousquetaire
+- Olivier Levasseur, « La Buse » (France, XVIIIᵉ siècle) — Classe : Soldat à pied
   - Lore : pirate de l'océan Indien. Sur l'échafaud (1730), il aurait jeté un cryptogramme dans la foule en criant « Mon trésor à qui saura le comprendre ! ». On cherche encore ce trésor. 💡 Lien avec les trésors et l'archéologue.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas de lien clair connu : à trouver).
-- Anne Bonny (Irlande et Caraïbes, XVIIIᵉ siècle) — Classe : Arquebusier, mousquetaire
+- Anne Bonny (Irlande et Caraïbes, XVIIIᵉ siècle) — Classe : Soldat à pied
   - Lore : femme pirate de l'équipage de Calico Jack, réputée plus féroce que les hommes. Quand l'équipage, ivre, se rend sans combattre, elle et Mary Read se battent seules contre les soldats.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : Jewelry Bonney.
-- Mary Read (Angleterre et Caraïbes, XVIIIᵉ siècle) — Classe : Arquebusier, mousquetaire
+- Mary Read (Angleterre et Caraïbes, XVIIIᵉ siècle) — Classe : Soldat à pied
   - Lore : déguisée en homme dès l'enfance, soldat puis pirate ; compagne d'armes d'Anne Bonny. Lien : Anne Bonny, Hua Mulan (le déguisement).
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas de lien clair connu : à trouver).
-- Bartholomew Roberts, « Black Bart » (Pays de Galles, XVIIIᵉ siècle) — Classe : Arquebusier, mousquetaire
+- Bartholomew Roberts, « Black Bart » (Pays de Galles, XVIIIᵉ siècle) — Classe : Soldat à pied
   - Lore : le pirate qui a capturé le plus de navires de l'âge d'or, plus de 400 en trois ans. Il ne buvait que du thé.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : Bartholomew Kuma.
-- Jean Bart (France, XVIIᵉ siècle), « Le Corsaire de Louis XIV » — Classe : Artillerie
+- Jean Bart (France, XVIIᵉ siècle), « Le Corsaire de Louis XIV » — Classe : Soldat à pied
   - Lore : corsaire de Dunkerque, il prend des centaines de navires ennemis. Capturé par les Anglais, il s'évade à la rame jusqu'en France. Anobli par Louis XIV.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : Jean Bart (équipage de Trafalgar Law).
-- Björn Côtes-de-Fer, « Côtes-de-Fer » — Classe : Fantassin lourd
-- Manfred von Richthofen, « Le Baron rouge » — Classe : Éclaireur
-- Barbe Noire — Classe : Arquebusier, mousquetaire
+- Björn Côtes-de-Fer, « Côtes-de-Fer » — Classe : Soldat à pied
+- Manfred von Richthofen, « Le Baron rouge » — Classe : Soldat à pied
+- Barbe Noire — Classe : Soldat à pied
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : Marshall D. Teach (Barbe Noire).
-- Simo Häyhä, « La Mort blanche » — Classe : Fusilier
-- Vassili Zaïtsev — Classe : Fusilier
-- Audie Murphy — Classe : Fantassin moderne
-- Yasuke, « Le Samouraï noir » — Classe : Fantassin lourd
-- Lapu-Lapu — Classe : Fantassin léger
-- Antar ibn Shaddad, « Le Chevalier noir d'Arabie » — Classe : Cavalier léger
-- Tomoe Gozen — Classe : Archer à cheval
-- Hiroo Onoda — Classe : Fantassin moderne
-- Mikasa Ackerman (L'Attaque des Titans) — Classe : Éclaireur
-- Jin Sakai (Ghost of Tsushima), « Le Fantôme » — Classe : Fantassin léger
-- Sandor Clegane (Game of Thrones), « Le Limier » — Classe : Fantassin lourd
-- Zinédine Zidane, « Zizou » — Classe : Éclaireur
-- Mike Tyson, « Iron Mike » — Classe : Fantassin léger
-- Khabib Nurmagomedov, « L'Aigle » — Classe : Fantassin léger
-- Teddy Riner, « Big Ted » — Classe : Fantassin lourd
+- Simo Häyhä, « La Mort blanche » — Classe : Soldat à pied
+- Vassili Zaïtsev — Classe : Soldat à pied
+- Audie Murphy — Classe : Soldat à pied
+- Yasuke, « Le Samouraï noir » — Classe : Soldat à pied
+- Lapu-Lapu — Classe : Soldat à pied
+- Antar ibn Shaddad, « Le Chevalier noir d'Arabie » — Classe : Cavalier
+- Tomoe Gozen — Classe : Cavalier
+- Hiroo Onoda — Classe : Soldat à pied
+- Mikasa Ackerman (L'Attaque des Titans) — Classe : Soldat à pied
+- Jin Sakai (Ghost of Tsushima), « Le Fantôme » — Classe : Soldat à pied
+- Sandor Clegane (Game of Thrones), « Le Limier » — Classe : Soldat à pied
+- Zinédine Zidane, « Zizou » — Classe : Soldat à pied
+- Mike Tyson, « Iron Mike » — Classe : Soldat à pied
+- Khabib Nurmagomedov, « L'Aigle » — Classe : Soldat à pied
+- Teddy Riner, « Big Ted » — Classe : Soldat à pied
 
 ### Rares
 
-- Alvin York, « Le Sergent York » — Classe : Fantassin moderne
-- Roy Benavidez, « Le Béret vert aux 37 blessures » — Classe : Fantassin moderne
-- Lachhiman Gurung, « Le Gurkha à une main » — Classe : Fantassin moderne
-- Dipprasad Pun, « Le Gurkha du toit » — Classe : Fantassin moderne
-- Ishar Singh, « Les 21 de Saragarhi » — Classe : Fusilier
-- Witold Pilecki, « Le Volontaire d'Auschwitz » — Classe : Espion
-- Missak Manouchian, « L'Affiche rouge » — Classe : Fantassin moderne
+- Alvin York, « Le Sergent York » — Classe : Soldat à pied
+- Roy Benavidez, « Le Béret vert aux 37 blessures » — Classe : Soldat à pied
+- Lachhiman Gurung, « Le Gurkha à une main » — Classe : Soldat à pied
+- Dipprasad Pun, « Le Gurkha du toit » — Classe : Soldat à pied
+- Ishar Singh, « Les 21 de Saragarhi » — Classe : Soldat à pied
+- Witold Pilecki, « Le Volontaire d'Auschwitz » — Classe : Soldat à pied
+- Missak Manouchian, « L'Affiche rouge » — Classe : Soldat à pied
 - Honda Tadakatsu, « Le Guerrier jamais blessé » — Classe : Cavalier lourd
-- Tachibana Ginchiyo, « La Femme seigneur » — Classe : Fantassin lourd
-- Nakano Takeko, « La Naginata d'Aizu » — Classe : Fantassin léger
-- Fūma Kotarō, « Le Démon du clan Fūma » — Classe : Éclaireur
-- Ishikawa Goemon, « L'Homme du chaudron » — Classe : Espion
-- Taishi Ci, « Le Duelliste de Sun Ce » — Classe : Archer à cheval
-- Gan Ning, « Le Pirate aux grelots » — Classe : Fantassin léger
-- Pancho Villa, « Le Centaure du Nord » — Classe : Cavalier léger
-- Emiliano Zapata, « Terre et liberté » — Classe : Cavalier léger
-- François l'Olonnais, « Le Fléau des Espagnols » — Classe : Arquebusier, mousquetaire
-- Grace O'Malley, « La Reine pirate d'Irlande » — Classe : Fantassin léger
-- Calico Jack, « Le Drapeau aux sabres » — Classe : Arquebusier, mousquetaire
-- Louis Mandrin, « Le Robin des Bois du Dauphiné » — Classe : Arquebusier, mousquetaire
-- Cartouche, « Le Roi des voleurs de Paris » — Classe : Fantassin léger
-- Billy the Kid, « Le Kid » — Classe : Fusilier
-- Wyatt Earp, « Le Marshal d'OK Corral » — Classe : Fusilier
-- Davy Crockett, « Le Roi de la frontière » — Classe : Fusilier
-- Annie Oakley, « Petite Tireuse d'élite » — Classe : Fusilier
-- Cochise, « Le Chef jamais pris » — Classe : Cavalier léger
-- Milon de Crotone, « Le Lutteur au taureau » — Classe : Fantassin lourd
-- Le Chevalier de Saint-Georges, « Le Mozart noir » — Classe : Fantassin léger
-- Théagène de Thasos, « L'Invaincu d'Olympie » — Classe : Fantassin lourd
-- Flamma, « Le Gladiateur qui refusa la liberté » — Classe : Fantassin lourd
+- Tachibana Ginchiyo, « La Femme seigneur » — Classe : Soldat à pied
+- Nakano Takeko, « La Naginata d'Aizu » — Classe : Soldat à pied
+- Fūma Kotarō, « Le Démon du clan Fūma » — Classe : Soldat à pied
+- Ishikawa Goemon, « L'Homme du chaudron » — Classe : Soldat à pied
+- Taishi Ci, « Le Duelliste de Sun Ce » — Classe : Cavalier
+- Gan Ning, « Le Pirate aux grelots » — Classe : Soldat à pied
+- Pancho Villa, « Le Centaure du Nord » — Classe : Cavalier
+- Emiliano Zapata, « Terre et liberté » — Classe : Cavalier
+- François l'Olonnais, « Le Fléau des Espagnols » — Classe : Soldat à pied
+- Grace O'Malley, « La Reine pirate d'Irlande » — Classe : Soldat à pied
+- Calico Jack, « Le Drapeau aux sabres » — Classe : Soldat à pied
+- Louis Mandrin, « Le Robin des Bois du Dauphiné » — Classe : Soldat à pied
+- Cartouche, « Le Roi des voleurs de Paris » — Classe : Soldat à pied
+- Billy the Kid, « Le Kid » — Classe : Soldat à pied
+- Wyatt Earp, « Le Marshal d'OK Corral » — Classe : Soldat à pied
+- Davy Crockett, « Le Roi de la frontière » — Classe : Soldat à pied
+- Annie Oakley, « Petite Tireuse d'élite » — Classe : Soldat à pied
+- Cochise, « Le Chef jamais pris » — Classe : Cavalier
+- Milon de Crotone, « Le Lutteur au taureau » — Classe : Soldat à pied
+- Le Chevalier de Saint-Georges, « Le Mozart noir » — Classe : Soldat à pied
+- Théagène de Thasos, « L'Invaincu d'Olympie » — Classe : Soldat à pied
+- Flamma, « Le Gladiateur qui refusa la liberté » — Classe : Soldat à pied
 - Hussard ailé — Classe : Cavalier lourd
-- Samouraï — Classe : Fantassin lourd
-- Mamelouk — Classe : Archer à cheval
-- Cosaque — Classe : Cavalier léger
-- Highlander écossais — Classe : Fantassin léger
-- Zouave — Classe : Fusilier
-- Tirailleur sénégalais — Classe : Fusilier
-- Chasseur alpin — Classe : Fantassin moderne
-- Garde suisse — Classe : Piquier
-- Lansquenet — Classe : Piquier
-- Arbalétrier génois — Classe : Arbalétrier
-- Archer mongol — Classe : Archer à cheval
+- Samouraï — Classe : Soldat à pied
+- Mamelouk — Classe : Cavalier
+- Cosaque — Classe : Cavalier
+- Highlander écossais — Classe : Soldat à pied
+- Zouave — Classe : Soldat à pied
+- Tirailleur sénégalais — Classe : Soldat à pied
+- Chasseur alpin — Classe : Soldat à pied
+- Garde suisse — Classe : Soldat à pied
+- Lansquenet — Classe : Soldat à pied
+- Arbalétrier génois — Classe : Archer
+- Archer mongol — Classe : Cavalier
 - Chevalier teutonique — Classe : Cavalier lourd
-- Immortel perse — Classe : Fantassin lourd
-- Moine-guerrier (sōhei) — Classe : Fantassin léger
-- Phalangiste macédonien — Classe : Piquier
-- Cavalier parthe — Classe : Archer à cheval
+- Immortel perse — Classe : Soldat à pied
+- Moine-guerrier (sōhei) — Classe : Soldat à pied
+- Phalangiste macédonien — Classe : Soldat à pied
+- Cavalier parthe — Classe : Cavalier
 - Archer anglais — Classe : Archer
-- Conquistador — Classe : Arquebusier, mousquetaire
-- Hoplite athénien — Classe : Fantassin lourd
-- Guerrier aztèque jaguar — Classe : Fantassin léger
-- Varègue — Classe : Fantassin lourd
+- Conquistador — Classe : Soldat à pied
+- Hoplite athénien — Classe : Soldat à pied
+- Guerrier aztèque jaguar — Classe : Soldat à pied
+- Varègue — Classe : Soldat à pied
 - Chevalier hospitalier — Classe : Cavalier lourd
-- Dragon (cavalier) — Classe : Dragon
-- Sapeur du génie — Classe : Grenadier
-- Jean Lafitte (Louisiane, XIXᵉ siècle), « Le Gentilhomme pirate » ; 🎨 référence *One Piece* : Laffitte. — Classe : Arquebusier, mousquetaire
-- Hoplite spartiate — Classe : Fantassin lourd
-- Légionnaire romain — Classe : Fantassin lourd
-- Berserker viking — Classe : Fantassin lourd
+- Dragon (cavalier) — Classe : Cavalier
+- Sapeur du génie — Classe : Soldat à pied
+- Jean Lafitte (Louisiane, XIXᵉ siècle), « Le Gentilhomme pirate » ; 🎨 référence *One Piece* : Laffitte. — Classe : Soldat à pied
+- Hoplite spartiate — Classe : Soldat à pied
+- Légionnaire romain — Classe : Soldat à pied
+- Berserker viking — Classe : Soldat à pied
 - Chevalier templier — Classe : Cavalier lourd
 - Archer gallois — Classe : Archer
-- Ninja — Classe : Éclaireur
-- Janissaire — Classe : Arquebusier, mousquetaire
-- Mousquetaire — Classe : Arquebusier, mousquetaire
-- Grognard de la Garde — Classe : Grenadier
-- Poilu — Classe : Fusilier
-- Légionnaire d'Aubagne — Classe : Fantassin moderne
-- Marin-pompier de Marseille — Classe : Fantassin moderne
-- Videur de boîte de nuit — Classe : Fantassin moderne
-- Manager de McDo — Classe : Fantassin moderne
-- Livreur Uber Eats, « Ce vélo est motorisé diesel » — Classe : Cavalier à vélo (humour)
-- Contrôleur de la RTM, « Titre de transport, s'il vous plaît » — Classe : Fantassin moderne
-- Supporter de l'OM, « On est encore guez cette année » — Classe : Fantassin moderne
+- Ninja — Classe : Soldat à pied
+- Janissaire — Classe : Soldat à pied
+- Mousquetaire — Classe : Soldat à pied
+- Grognard de la Garde — Classe : Soldat à pied
+- Poilu — Classe : Soldat à pied
+- Légionnaire d'Aubagne — Classe : Soldat à pied
+- Marin-pompier de Marseille — Classe : Soldat à pied
+- Videur de boîte de nuit — Classe : Soldat à pied
+- Manager de McDo — Classe : Soldat à pied
+- Livreur Uber Eats, « Ce vélo est motorisé diesel » — Classe : Cavalier
+- Contrôleur de la RTM, « Titre de transport, s'il vous plaît » — Classe : Soldat à pied
+- Supporter de l'OM, « On est encore guez cette année » — Classe : Soldat à pied
 - Joueur de pétanque, « Moi je pointe » — Classe : Archer
-- Mamie du marché, « Mets-moi 3 tomates, le sang » — Classe : Fantassin moderne
-- Prof de sport, « Bonjour, je m'appelle Yoan » — Classe : Éclaireur
-- Boulanger, « C'est toi le pain » — Classe : Fantassin moderne
-- Vigile de Carrefour, « Ne suit que les noirs » (critique du contrôle au faciès : c'est le vigile qui est ridicule) — Classe : Fantassin moderne
+- Mamie du marché, « Mets-moi 3 tomates, le sang » — Classe : Soldat à pied
+- Prof de sport, « Bonjour, je m'appelle Yoan » — Classe : Soldat à pied
+- Boulanger, « C'est toi le pain » — Classe : Soldat à pied
+- Vigile de Carrefour, « Ne suit que les noirs » (critique du contrôle au faciès : c'est le vigile qui est ridicule) — Classe : Soldat à pied
 
 ## Les deux voies (✅ validé par Ayoub le 26/11)
 
@@ -577,51 +578,51 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 
 ✅ Ajoutés le 30/11 (surnoms à revoir, lore à écrire) :
 
-- Michel Ney, « Le Brave des braves » — Classe : Cuirassier, hussard
-- Joachim Murat, « Le Premier Cavalier d'Europe » — Classe : Cuirassier, hussard
-- Louis-Nicolas Davout, « Le Maréchal de fer » — Classe : Fusilier
-- Jean Lannes, « Le Roland de l'armée » — Classe : Grenadier
-- André Masséna, « L'Enfant chéri de la victoire » — Classe : Fusilier
-- Jean-Baptiste Kléber, « Le Géant d'Égypte » — Classe : Fusilier
-- Bertrand du Guesclin, « Le Dogue noir de Brocéliande » — Classe : Cavalier lourd
-- Le Grand Condé, « Le Vainqueur de Rocroi » — Classe : Cuirassier, hussard
-- Turenne, « Le Maître de Napoléon » — Classe : Cuirassier, hussard
-- La Fayette, « Le Héros des deux mondes » — Classe : Fusilier
-- Godefroy de Bouillon, « L'Avoué du Saint-Sépulcre » — Classe : Cavalier lourd
-- Guillaume le Conquérant, « Le Bâtard » — Classe : Cavalier lourd
-- Wellington, « Le Duc de fer » — Classe : Fusilier
-- Jean-Jacques Dessalines, « L'Empereur d'Haïti » — Classe : Fusilier
-- Geronimo, « Celui qui bâille » — Classe : Cavalier léger
-- Gustave II Adolphe, « Le Lion du Nord » — Classe : Cuirassier, hussard
-- Pierre le Grand, « Le Tsar charpentier » — Classe : Fusilier
-- George Washington, « Le Père de la nation » — Classe : Fusilier
-- Horatio Nelson, « Le Héros de Trafalgar » — Classe : Artillerie
-- Giuseppe Garibaldi, « La Chemise rouge » — Classe : Fusilier
-- Gueorgui Joukov, « Le Maréchal de la victoire » — Classe : Fantassin moderne
-- Mustafa Kemal Atatürk, « Le Père des Turcs » — Classe : Fantassin moderne
-- José de San Martín, « Le Passeur des Andes » — Classe : Cuirassier, hussard
-- Pachacutec, « Celui qui renverse le monde » — Classe : Fantassin léger
-- Bélisaire, « Le Dernier des Romains » — Classe : Cavalier lourd
-- Han Xin, « Dos à la rivière » — Classe : Fantassin lourd
-- Yue Fei, « Le Dos tatoué » — Classe : Fantassin lourd
-- Toyotomi Hideyoshi, « Le Singe » — Classe : Fantassin léger
-- Akbar, « Le Grand » — Classe : Cavalier lourd
-- Babur, « Le Tigre » — Classe : Artillerie
-- George S. Patton, « Vieux Sang et Tripes » — Classe : Fantassin moderne
-- Ulysses S. Grant, « Reddition sans conditions » — Classe : Fusilier
-- Pyrrhus, « La Victoire à la Pyrrhus » — Classe : Piquier
-- Épaminondas, « Le Tombeur de Sparte » — Classe : Fantassin lourd
-- Brennus, « Malheur aux vaincus » — Classe : Fantassin lourd
-- Ambiorix, « Le Roi des Éburons » — Classe : Fantassin léger
-- Tomyris, « La Reine qui a tué Cyrus » — Classe : Archer à cheval
-- Zénobie, « La Reine de Palmyre » — Classe : Cavalier lourd
-- Quang Trung, « L'Éclair du Têt » — Classe : Fantassin léger
-- Tōgō Heihachirō, « Le Nelson de l'Orient » — Classe : Artillerie
-- Kusunoki Masashige, « Le Samouraï loyal » — Classe : Fantassin léger
-- Zhang Liao, « Celui qui fait taire les enfants » — Classe : Cavalier léger
-- Ma Chao, « Le Splendide » — Classe : Cavalier léger
-- Huang Zhong, « Le Vieux Général » — Classe : Archer
-- Lê Lợi, « Le Roi à l'épée du lac » — Classe : Fantassin léger
+- Michel Ney, « Le Brave des braves » — Classe : Cavalier · Profil : Guerrier
+- Joachim Murat, « Le Premier Cavalier d'Europe » — Classe : Cavalier · Profil : Guerrier
+- Louis-Nicolas Davout, « Le Maréchal de fer » — Classe : Soldat à pied · Profil : Guerrier
+- Jean Lannes, « Le Roland de l'armée » — Classe : Soldat à pied · Profil : Guerrier
+- André Masséna, « L'Enfant chéri de la victoire » — Classe : Soldat à pied · Profil : Guerrier
+- Jean-Baptiste Kléber, « Le Géant d'Égypte » — Classe : Soldat à pied · Profil : Guerrier
+- Bertrand du Guesclin, « Le Dogue noir de Brocéliande » — Classe : Cavalier lourd · Profil : Guerrier
+- Le Grand Condé, « Le Vainqueur de Rocroi » — Classe : Cavalier · Profil : Guerrier
+- Turenne, « Le Maître de Napoléon » — Classe : Cavalier · Profil : Guerrier
+- La Fayette, « Le Héros des deux mondes » — Classe : Soldat à pied · Profil : Guerrier
+- Godefroy de Bouillon, « L'Avoué du Saint-Sépulcre » — Classe : Cavalier lourd · Profil : Guerrier
+- Guillaume le Conquérant, « Le Bâtard » — Classe : Cavalier lourd · Profil : Guerrier
+- Wellington, « Le Duc de fer » — Classe : Soldat à pied · Profil : Guerrier
+- Jean-Jacques Dessalines, « L'Empereur d'Haïti » — Classe : Soldat à pied · Profil : Guerrier
+- Geronimo, « Celui qui bâille » — Classe : Cavalier · Profil : Guerrier
+- Gustave II Adolphe, « Le Lion du Nord » — Classe : Cavalier · Profil : Guerrier
+- Pierre le Grand, « Le Tsar charpentier » — Classe : Soldat à pied · Profil : Guerrier
+- George Washington, « Le Père de la nation » — Classe : Soldat à pied · Profil : Stratège
+- Horatio Nelson, « Le Héros de Trafalgar » — Classe : Soldat à pied · Profil : Guerrier
+- Giuseppe Garibaldi, « La Chemise rouge » — Classe : Soldat à pied · Profil : Guerrier
+- Gueorgui Joukov, « Le Maréchal de la victoire » — Classe : Soldat à pied · Profil : Stratège
+- Mustafa Kemal Atatürk, « Le Père des Turcs » — Classe : Soldat à pied · Profil : Guerrier
+- José de San Martín, « Le Passeur des Andes » — Classe : Cavalier · Profil : Guerrier
+- Pachacutec, « Celui qui renverse le monde » — Classe : Soldat à pied · Profil : Guerrier
+- Bélisaire, « Le Dernier des Romains » — Classe : Cavalier lourd · Profil : Guerrier
+- Han Xin, « Dos à la rivière » — Classe : Soldat à pied · Profil : Stratège
+- Yue Fei, « Le Dos tatoué » — Classe : Soldat à pied · Profil : Guerrier
+- Toyotomi Hideyoshi, « Le Singe » — Classe : Soldat à pied · Profil : Guerrier
+- Akbar, « Le Grand » — Classe : Cavalier lourd · Profil : Guerrier
+- Babur, « Le Tigre » — Classe : Soldat à pied · Profil : Guerrier
+- George S. Patton, « Vieux Sang et Tripes » — Classe : Soldat à pied · Profil : Guerrier
+- Ulysses S. Grant, « Reddition sans conditions » — Classe : Soldat à pied · Profil : Stratège
+- Pyrrhus, « La Victoire à la Pyrrhus » — Classe : Soldat à pied · Profil : Guerrier
+- Épaminondas, « Le Tombeur de Sparte » — Classe : Soldat à pied · Profil : Guerrier
+- Brennus, « Malheur aux vaincus » — Classe : Soldat à pied · Profil : Guerrier
+- Ambiorix, « Le Roi des Éburons » — Classe : Soldat à pied · Profil : Guerrier
+- Tomyris, « La Reine qui a tué Cyrus » — Classe : Cavalier · Profil : Guerrier
+- Zénobie, « La Reine de Palmyre » — Classe : Cavalier lourd · Profil : Guerrier
+- Quang Trung, « L'Éclair du Têt » — Classe : Soldat à pied · Profil : Guerrier
+- Tōgō Heihachirō, « Le Nelson de l'Orient » — Classe : Soldat à pied · Profil : Guerrier
+- Kusunoki Masashige, « Le Samouraï loyal » — Classe : Soldat à pied · Profil : Guerrier
+- Zhang Liao, « Celui qui fait taire les enfants » — Classe : Cavalier · Profil : Guerrier
+- Ma Chao, « Le Splendide » — Classe : Cavalier · Profil : Guerrier
+- Huang Zhong, « Le Vieux Général » — Classe : Archer · Profil : Guerrier
+- Lê Lợi, « Le Roi à l'épée du lac » — Classe : Soldat à pied · Profil : Guerrier
 ## De côté (à ressortir si besoin)
 
 - ✅ Les anciens « de côté » (Godefroy de Bouillon, Du Guesclin, le Grand Condé, Turenne, La Fayette, Davout, Guillaume le Conquérant, Wellington, Dessalines, Geronimo) sont entrés en généraux rares le 30/11.

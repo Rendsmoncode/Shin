@@ -434,9 +434,9 @@ Améliorations : voir « Amélioration des troupes » (section 9 bis) : chars de
 - ✅ **Défense du quartier général** : le général a une barre de vie bien plus grande que les autres, et des soldats restent forcément au quartier général pour le protéger. Il peut résister un temps à une attaque trop nombreuse, mais pas longtemps.
 - ✅ **Hommes clés** : le général, les sous-généraux, les chefs d'unité et les guerriers mystiques (2 guerriers mystiques maximum par général). C'est tout.
 - ✅ **Qui peut être une troupe** (Ayoub, 30/11) :
-  - **Un général non guerrier** (profil stratège) ne peut **jamais** être une troupe : il est seulement **dirigeant** (grand général, général ou chef d'unité).
+  - **Un général non guerrier** (profil Stratège) ne peut **jamais** être une troupe : il est seulement **dirigeant** (grand général, général ou chef d'unité).
   - **Les 7 Sous les Cieux, Khalid et Žižka** sont un cas spécial : ils peuvent aussi servir de **troupe**, et ils ont alors la puissance d'un **guerrier mystique**.
-  - **Les généraux guerriers** (profil combattant) peuvent être une troupe ; pour les légendaires, leurs stats sont à peine inférieures à celles des guerriers mystiques.
+  - **Les généraux guerriers** (profil Guerrier) peuvent être une troupe ; pour les légendaires, leurs stats sont à peine inférieures à celles des guerriers mystiques.
   - Les **guerriers mystiques**, les **soldats d'élite** et les **rares** peuvent être une troupe.
 - ✅ **Détacher une unité en pleine bataille** : on peut détacher un groupe pour en faire une unité ; **n'importe qui** peut être à sa tête. Les généraux non guerriers laissés au camp peuvent rejoindre ces unités pour les diriger.
 - ✅ **Actions** : chaque homme clé peut réaliser 1 action par tour, dans la limite d'actions par tour.
