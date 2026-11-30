@@ -505,10 +505,10 @@ def chainer_ponts(ponts, ancres):
 
 
 LIEUX = ("suburb", "quarter", "neighbourhood", "hamlet", "locality", "village")
-# Repères de l'histoire : rues ou résidences dont on garde la position (point de départ des joueurs).
+# Repères de l'histoire : lieux dont on garde la position (missions des joueurs, tâche 247).
 # Clé -> listes de mots (sans accents) qui doivent tous être dans le nom ; plusieurs listes = plusieurs écritures possibles.
-REPERES = {"impasse des oliviers": [["impasse", "oliviers"]],
-           "quatre saisons": [["4 saisons"], ["quatre saisons"]]}
+REPERES = {"legion etrangere": [["legion", "etrangere"], ["vienot"]],
+           "centre commercial": [["centre commercial"], ["auchan"]]}
 
 
 def centre_geo(c):

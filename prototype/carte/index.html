@@ -67,7 +67,7 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
     <p>La vraie ville en 3D : photos aériennes IGN, relief et bâtiments à leur vraie hauteur. Glisser pour se déplacer, molette pour zoomer, clic droit pour pivoter. Clic sur un quartier ou sur une icône pour le voir.</p>
     <div class="row">
       <button type="button" id="b-editer">✏ Éditer les zones</button>
-      <button type="button" id="b-maisons">Placer nos maisons</button>
+      <button type="button" id="b-maisons">Placer nos bases</button>
       <button type="button" id="b-changer">Changer de joueur</button>
       <button type="button" id="b-recommencer">Recommencer la partie</button>
     </div>
@@ -97,13 +97,15 @@ const say=async t=>{status.textContent=t;await pause();};
 // ---------- réglages ----------
 // Les joueurs et leur quartier de départ (docs/REGLES.md, section 2)
 const JOUEURS=[
-  {nom:'Mathieu',quartier:'Les Passons',repere:'impasse des oliviers',couleur:'#3f7fd6'},
+  {nom:'Mathieu',quartier:'Base de Mathieu',couleur:'#3f7fd6'},
   // Nico habite à La Valentine, mais c'est une zone de haut niveau : il se replie tout de suite chez son père, voisin de Mathieu
-  {nom:'Nico',quartier:'Chez le père de Nico',repere:'quatre saisons',maison:'La Valentine',couleur:'#c94b3f'},
+  {nom:'Nico',quartier:'Base de Nico',maison:'La Valentine',couleur:'#c94b3f'},
   {nom:'Ayoub',quartier:'Pin Vert',couleur:'#e3b54a'},
 ];
 // Positions de secours (longitude, latitude) si un quartier n'est pas nommé dans OpenStreetMap : approximatives, à vérifier
-const SECOURS={'les passons':[5.5935,43.2905],'pin vert':[5.5855,43.3045],'chez le pere de nico':[5.5917,43.2905]};
+const SECOURS={};
+// Les bases de départ (longitude, latitude), arrondies à environ 100 m : volontairement pas l'adresse exacte des joueurs (le site est public)
+const BASES={Ayoub:[5.574,43.299],Mathieu:[5.581,43.290],Nico:[5.583,43.295]};
 // Direction de chaque secteur (même ordre que JOUEURS) : Mathieu vers le sud-est, Nico vers l'ouest (la route de chez lui), Ayoub vers le nord-est
 const ANCRES=[[5.615,43.278],[5.535,43.290],[5.598,43.318]];
 // Lieux de l'histoire (approximatifs, à vérifier) : le centre-ville ravagé par Attila (autour de l'hôtel de ville), le sommet du Garlaban
@@ -128,7 +130,7 @@ catch(e){status.textContent='Les données de la ville ne sont pas encore prêtes
 if(V.source)document.getElementById('credit').textContent=V.source;
 const ll2xz=(lon,lat)=>[(lon-V.origine[0])*V.kx,-(lat-V.origine[1])*V.kz];
 const xz2ll=(x,z)=>[x/V.kx+V.origine[0],-z/V.kz+V.origine[1]];
-// maisons placées à la main sur cette carte (bouton « Placer nos maisons ») : gardées dans ce navigateur
+// maisons placées à la main sur cette carte (bouton « Placer nos bases ») : gardées dans ce navigateur
 const CLE_MAISONS='shin-maisons';
 function lireMaisons(){try{return JSON.parse(localStorage.getItem(CLE_MAISONS)||'{}')||{};}catch(e){return {};}}
 function ecrireMaisons(m){try{localStorage.setItem(CLE_MAISONS,JSON.stringify(m));return true;}catch(e){return false;}}
@@ -210,15 +212,8 @@ const zoneCentre=cercle(ccx,ccz,RAYON_CENTRE);
 if(zone&&!plan){
   const BH=V.champsBat.length,pts=[];
   for(const b of V.batiments){let x=0,z=0;const n=(b.length-BH)/2;if(!n)continue;for(let i=0;i<n;i++){x+=b[BH+2*i];z+=b[BH+1+2*i];}x/=n;z/=n;if(Math.hypot(x-ccx,z-ccz)>RAYON_CENTRE&&turf.booleanPointInPolygon([x,z],zone))pts.push([x,z]);}
-  // maison exacte si la rue ou la résidence est dans OpenStreetMap (V.reperes, outils/carte_ville.py) : la plus proche des Passons
-  const passons=(()=>{const p=lieux.find(p=>norm(p.nom)==='les passons');return p?[p.x,p.z]:ll2xz(...SECOURS['les passons']);})();
-  const repere=(cle,pres)=>{const l=(V.reperes||{})[cle];if(!l||!l.length)return null;let b=l[0];for(const p of l)if(Math.hypot(p[0]-pres[0],p[1]-pres[1])<Math.hypot(b[0]-pres[0],b[1]-pres[1]))b=p;return Math.hypot(b[0]-pres[0],b[1]-pres[1])<2500?b:null;};
-  const repM=repere('impasse des oliviers',passons),repN=repere('quatre saisons',repM||passons);
-  if(repN){const k=manquants.indexOf('Chez le père de Nico');if(k>=0)manquants.splice(k,1);}
   const placees=lireMaisons();
-  const departs=JOUEURS.map(j=>{if(placees[j.nom])return ll2xz(...placees[j.nom]);if(j.repere==='impasse des oliviers'&&repM)return repM;if(j.repere==='quatre saisons'&&(repN||repM))return repN||[repM[0]-120,repM[1]];
-    const p=lieux.find(p=>norm(p.nom)===norm(j.quartier));
-    if(p)return [p.x,p.z];const f=norm(j.quartier)==='la valentine'&&zoneVal;return f?turf.centroid(f).geometry.coordinates:turf.centroid(zone).geometry.coordinates;});
+  const departs=JOUEURS.map(j=>ll2xz(...(placees[j.nom]||BASES[j.nom])));
   const ancres=ANCRES.map(a=>ll2xz(...a));
   const res=ShinDecoupage.decouper(pts,departs,d3.Delaunay,ShinDecoupage.PAR_JOUEUR,ancres,
     (x,z)=>zoneVal&&turf.booleanPointInPolygon([x,z],zoneVal)?JOUEURS.findIndex(j=>j.maison==='La Valentine'):-1);
@@ -232,7 +227,7 @@ if(zone&&!plan){
       if(!g)continue;
       const jo=JOUEURS[res.secteur[i]],r=res.rang[i];
       let nom=jo.quartier;
-      if(r>1){let p=null,pv=Infinity;for(const l of lieux){if(norm(l.nom)==='chez le pere de nico')continue;const v=Math.hypot(l.x-cx,l.z-cz);if(v<pv){pv=v;p=l;}}
+      if(r>1){let p=null,pv=Infinity;for(const l of lieux){const v=Math.hypot(l.x-cx,l.z-cz);if(v<pv){pv=v;p=l;}}
         const base=p?p.nom:'Quartier';vus[norm(base)]=(vus[norm(base)]||(JOUEURS.some(j=>norm(j.quartier)===norm(base))?1:0))+1;
         const k=vus[norm(base)];nom=base+(k<ROMAINS.length?ROMAINS[k]:' '+k);}
       else vus[norm(nom)]=1;
@@ -1135,27 +1130,27 @@ rafraichir();
 if(!partie.joueur)choisirJoueur();
 // ---------- placer nos maisons ----------
 let aPlacer=null;const repMaisons={};
-const nomMaison=j=>j.nom==='Nico'?'le père de Nico':j.nom;
-function marqueMaison(j,x,z){if(repMaisons[j.nom])scene.remove(repMaisons[j.nom]);repMaisons[j.nom]=label('⌂ '+nomMaison(j),x,z,60,44,j.couleur);}
+const nomMaison=j=>j.nom;
+function marqueMaison(j,x,z){if(repMaisons[j.nom])scene.remove(repMaisons[j.nom]);repMaisons[j.nom]=label('⌂ Base de '+nomMaison(j),x,z,60,44,j.couleur);}
 {const m=lireMaisons();JOUEURS.forEach(j=>{if(m[j.nom]){const [x,z]=ll2xz(...m[j.nom]);marqueMaison(j,x,z);}});}
 const maisonsEl=document.getElementById('maisons');
 function texteMaisons(){const m=lireMaisons();return JOUEURS.filter(j=>m[j.nom]).map(j=>`${nomMaison(j)} : ${m[j.nom][1].toFixed(5)}, ${m[j.nom][0].toFixed(5)}`).join(' · ');}
 function poserMaison(j,pt){
   const m=lireMaisons();m[j.nom]=xz2ll(pt[0],pt[1]);const ok=ecrireMaisons(m);marqueMaison(j,pt[0],pt[1]);aPlacer=null;
-  status.textContent=ok?`Maison de ${nomMaison(j)} placée. Clique sur « Refaire le découpage » quand les trois sont placées.`:'Ce navigateur ne permet pas de garder la position (navigation privée ?).';
-  info.innerHTML='';const b=document.createElement('b');b.textContent='Nos maisons';info.appendChild(b);
+  status.textContent=ok?`Base de ${nomMaison(j)} placée. Clique sur « Refaire le découpage » quand les trois sont placées.`:'Ce navigateur ne permet pas de garder la position (navigation privée ?).';
+  info.innerHTML='';const b=document.createElement('b');b.textContent='Nos bases';info.appendChild(b);
   const t=document.createElement('span');t.textContent=texteMaisons();info.appendChild(t);
   const k=document.createElement('span');k.className='k';k.textContent='Envoie ces positions à Claude pour qu\'elles soient les mêmes pour tout le monde.';info.appendChild(k);
 }
 document.getElementById('b-maisons').addEventListener('click',()=>{
   maisonsEl.style.display=maisonsEl.style.display==='none'?'':'none';if(maisonsEl.childElementCount)return;
-  JOUEURS.forEach(j=>{const b=document.createElement('button');b.type='button';b.textContent='Maison de '+nomMaison(j);b.style.borderColor=j.couleur;
-    b.addEventListener('click',()=>{aPlacer=j;status.textContent=`Clique sur la carte à l'endroit de la maison de ${nomMaison(j)}.`;});maisonsEl.appendChild(b);});
+  JOUEURS.forEach(j=>{const b=document.createElement('button');b.type='button';b.textContent='Base de '+nomMaison(j);b.style.borderColor=j.couleur;
+    b.addEventListener('click',()=>{aPlacer=j;status.textContent=`Clique sur la carte à l'endroit de la base de ${nomMaison(j)}.`;});maisonsEl.appendChild(b);});
   const r=document.createElement('button');r.type='button';r.textContent='Refaire le découpage';r.addEventListener('click',()=>location.reload());maisonsEl.appendChild(r);
   const c=document.createElement('button');c.type='button';c.textContent='Copier les positions';
-  c.addEventListener('click',()=>{const t=texteMaisons();if(!t){status.textContent='Aucune maison placée.';return;}
+  c.addEventListener('click',()=>{const t=texteMaisons();if(!t){status.textContent='Aucune base placée.';return;}
     (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{status.textContent='Positions copiées : colle-les à Claude.';},()=>{status.textContent=t;});});maisonsEl.appendChild(c);
-  const e=document.createElement('button');e.type='button';e.textContent='Effacer';e.addEventListener('click',()=>{ecrireMaisons({});Object.values(repMaisons).forEach(o=>scene.remove(o));status.textContent='Maisons effacées. « Refaire le découpage » pour revenir aux positions de départ.';});maisonsEl.appendChild(e);
+  const e=document.createElement('button');e.type='button';e.textContent='Effacer';e.addEventListener('click',()=>{ecrireMaisons({});Object.values(repMaisons).forEach(o=>scene.remove(o));status.textContent='Bases effacées. « Refaire le découpage » pour revenir aux positions de départ.';});maisonsEl.appendChild(e);
 });
 const ray=new THREE.Raycaster(),ndc=new THREE.Vector2();let down=null;
 // on clique directement sur la zone colorée du quartier : toutes les zones réunies en une seule surface invisible, posée sur le relief
