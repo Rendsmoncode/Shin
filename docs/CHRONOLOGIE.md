@@ -28,7 +28,7 @@ Les trois garçons rentrent de Paris sans rien savoir : ce sont **les trois seul
 
 ## 2. Son quartier
 
-On arrive sur la carte et on découvre **son quartier** ; sa vraie maison devient l'**hôtel de ville**. Les premiers soldats sont **ses voisins**. On prend vite quelques quartiers neutres. ✅ **Nico** arrive chez lui à La Valentine, mais le quartier est tenu par des ennemis bien trop forts : il bat en retraite tout de suite **chez son père, voisin de Mathieu**, et ne reprendra sa maison que vers la fin (Ayoub, 30/11). ✅ Le premier adversaire est **Ray Dark**, le même pour tout le monde (Ayoub, 26/11 ; découpage et seuils de soldats : `REGLES.md`, « Le nouveau cadre »).
+On arrive sur la carte et on découvre **son quartier** ; sa vraie maison devient l'**hôtel de ville**. Les premiers soldats sont **ses voisins**. On prend vite quelques quartiers neutres. ✅ **Nico choisit où il habite** : chez son père (voisin de Mathieu) ou chez lui à La Valentine. S'il reste chez lui, une petite quête très rapide lui donne l'autoroute, pour envoyer ses armées directement à Aubagne ; le reste de La Valentine est de haut niveau et ne se prend que vers la fin (Ayoub, 30/11). ✅ Le premier adversaire est **Ray Dark**, le même pour tout le monde (Ayoub, 26/11 ; découpage et seuils de soldats : `REGLES.md`, « Le nouveau cadre »).
 
 ## 3. Trop fort pour nous 🎬 (défaite obligatoire)
 
