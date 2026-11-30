@@ -933,14 +933,19 @@ if(treeImgs.some(Boolean)){
 }
 
 // ---------- frontières (rideaux lumineux façon CK3) et noms ----------
-function curtain(rings,color,height,alpha){
-  const pos=[],colr=[],idx=[],c=new THREE.Color(color);
-  for(const r of rings){const P=[];for(let i=0;i<r.length-1;i++){const [ax,az]=r[i],[bx,bz]=r[i+1],L=Math.hypot(bx-ax,bz-az),n=Math.max(1,Math.ceil(L/12));for(let k=0;k<n;k++)P.push([ax+(bx-ax)*k/n,az+(bz-az)*k/n]);}P.push(r[r.length-1]);
+// rideaux de couleur le long des frontières ; plusieurs rideaux réunis en un seul objet (beaucoup plus rapide à afficher)
+function curtains(items,pas=12){
+  const pos=[],colr=[],idx=[];
+  for(const [rings,color,height,alpha] of items){const c=new THREE.Color(color);
+  for(const r of rings){const P=[];for(let i=0;i<r.length-1;i++){const [ax,az]=r[i],[bx,bz]=r[i+1],L=Math.hypot(bx-ax,bz-az),n=Math.max(1,Math.ceil(L/pas));for(let k=0;k<n;k++)P.push([ax+(bx-ax)*k/n,az+(bz-az)*k/n]);}P.push(r[r.length-1]);
     const b=pos.length/3;P.forEach(([x,z])=>{const y=hAt(x,z);pos.push(x,y-1.5,z,x,y+height,z);colr.push(c.r,c.g,c.b,alpha,c.r,c.g,c.b,0);});
-    for(let i=0;i<P.length-1;i++){const a=b+2*i;idx.push(a,a+2,a+1,a+1,a+2,a+3);}}
+    for(let i=0;i<P.length-1;i++){const a=b+2*i;idx.push(a,a+2,a+1,a+1,a+2,a+3);}}}
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(colr,4));geo.setIndex(idx);
   const m=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({vertexColors:true,transparent:true,depthWrite:false,side:THREE.DoubleSide}));m.renderOrder=5;scene.add(m);return m;
 }
+function curtain(rings,color,height,alpha){return curtains([[rings,color,height,alpha]]);}
+function jeter(o){if(!o)return;scene.remove(o);if(o.geometry)o.geometry.dispose();if(o.material){if(o.material.map)o.material.map.dispose();o.material.dispose();}}
+let bordures=null;
 function label(text,x,z,lift,size,color){
   const font=`700 ${size}px "Barlow Condensed", Arial Narrow, sans-serif`,c=document.createElement('canvas'),c0=c.getContext('2d');c0.font=font;
   c.width=Math.ceil(c0.measureText(text).width+24);c.height=Math.ceil(size*1.4);const cg=c.getContext('2d');
@@ -983,7 +988,7 @@ JOUEURS.forEach(j=>{const q=quartiers.find(q=>norm(q.nom)===norm(j.quartier));if
 // ---------- clic sur un quartier ----------
 let sel=null,selCurtain=null;
 function montrer(q){
-  if(selCurtain){scene.remove(selCurtain);selCurtain.geometry.dispose();}
+  jeter(selCurtain);
   sel=q;selCurtain=curtain(q.rings,'#ffffff',70,.9);
   info.innerHTML='';const b=document.createElement('b');b.textContent=(q.rang?`n° ${q.rang} · `:'')+q.nom;info.appendChild(b);
   const add=h=>{const s=document.createElement('span');s.innerHTML=h;info.appendChild(s);};
@@ -1060,19 +1065,20 @@ function rafraichir(){
     if(e==='moi')remplir(q,j.couleur,.38);else if(e==='attaquable')remplir(q,'#e3b54a',.22);else if(e==='bloque')remplir(q,'#6d7d8c',.25);
     else if(q.commun)remplir(q,partie.moments.includes(5)?'#e3b54a':'#b0352b',.25);else if(q.secteur)remplir(q,q.secteur.couleur,.06);}
   tg.globalAlpha=1;teinteTex.needsUpdate=true;
-  qLabels.forEach(l=>scene.remove(l));qLabels.length=0;
+  qLabels.forEach(jeter);qLabels.length=0;jeter(bordures);
+  const items=[];
   for(const q of quartiers){
-    if(q.border){scene.remove(q.border);q.border.geometry.dispose();}
     const e=etat(q);let txt=null,coul='#f3ead2',taille=34,toujours=false;
-    if(e==='moi'){q.border=curtain(q.rings,j.couleur,45,.85);if(q.rang===1){txt=`★ ${q.nom}`;coul='#fff';taille=48;toujours=true;}}
-    else if(e==='attaquable'){q.border=curtain(q.rings,'#e3b54a',40,.85);txt=`⚔ ${q.commun?'Attila':q.adv?q.adv.nom:q.nom}`;coul='#ffd77a';taille=40;toujours=true;}
-    else if(e==='bloque'){q.border=curtain(q.rings,'#8a9bab',30,.6);txt='⛈';coul='#c9d6e2';taille=40;toujours=true;}
-    else if(q.commun){const v=partie.moments.includes(5);q.border=curtain(q.rings,v?'#e3b54a':'#b0352b',30,.7);txt=v?'Centre-ville':'Centre-ville · Attila';coul='#ffd77a';taille=40;toujours=true;}
-    else if(e==='plus tard'){q.border=curtain(q.rings,j.couleur,10,.3);txt=`${q.rang}`;}
-    else if(e==='autre'){q.border=curtain(q.rings,q.secteur.couleur,10,.3);if(q.rang===1){txt=`★ ${q.nom} · ${q.secteur.nom}`;taille=40;toujours=true;}}
-    else{q.border=curtain(q.rings,q.secteur?q.secteur.couleur:'#fff4dc',14,.45);if(q.rang===1){txt=`★ ${q.nom} · ${q.secteur.nom}`;toujours=true;}}
+    if(e==='moi'){items.push([q.rings,j.couleur,45,.85]);if(q.rang===1){txt=`★ ${q.nom}`;coul='#fff';taille=48;toujours=true;}}
+    else if(e==='attaquable'){items.push([q.rings,'#e3b54a',40,.85]);txt=`⚔ ${q.commun?'Attila':q.adv?q.adv.nom:q.nom}`;coul='#ffd77a';taille=40;toujours=true;}
+    else if(e==='bloque'){items.push([q.rings,'#8a9bab',30,.6]);txt='⛈';coul='#c9d6e2';taille=40;toujours=true;}
+    else if(q.commun){const v=partie.moments.includes(5);items.push([q.rings,v?'#e3b54a':'#b0352b',30,.7]);txt=v?'Centre-ville':'Centre-ville · Attila';coul='#ffd77a';taille=40;toujours=true;}
+    else if(e==='plus tard'){items.push([q.rings,j.couleur,10,.3]);}
+    else if(e==='autre'){items.push([q.rings,q.secteur.couleur,10,.3]);if(q.rang===1){txt=`★ ${q.nom} · ${q.secteur.nom}`;taille=40;toujours=true;}}
+    else{items.push([q.rings,q.secteur?q.secteur.couleur:'#fff4dc',14,.45]);if(q.rang===1){txt=`★ ${q.nom} · ${q.secteur.nom}`;toujours=true;}}
     if(txt){const l=label(txt,q.c[0],q.c[1],30,taille,coul);l.userData={q,toujours};qLabels.push(l);}
   }
+  bordures=curtains(items,25);
   const hud=document.getElementById('hud');
   if(!j){hud.hidden=true;return;}
   hud.hidden=false;document.getElementById('h-nom').textContent=j.nom;document.getElementById('h-couleur').style.background=j.couleur;
