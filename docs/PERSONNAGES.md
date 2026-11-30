@@ -465,16 +465,16 @@ Raretés : rare et épique (environ 30 épiques). Les guerriers mystiques sont a
 - Chevalier teutonique
 - Immortel perse
 - Moine-guerrier (sōhei)
-- Chauffeur de taxi marseillais, « Je connais un raccourci »
-- Vendeur de panisses, « Chaud, chaud ! »
-- Pêcheur du Vieux-Port, « Il était gros comme ça »
-- Agent de la CAF, « Il manque un justificatif »
-- Conseiller France Travail, « Vous avez bien actualisé ? »
-- Facteur, « Vous étiez absent »
-- Agent SNCF, « Train supprimé »
-- Kebabier, « Salade, tomate, oignon ? »
-- Coiffeur de quartier, « Je te fais un dégradé ? »
-- Gamer, « Attends, je finis ma game »
+- Phalangiste macédonien
+- Cavalier parthe
+- Archer anglais
+- Conquistador
+- Hoplite athénien
+- Guerrier aztèque jaguar
+- Varègue
+- Chevalier hospitalier
+- Dragon (cavalier)
+- Sapeur du génie
 - Jean Lafitte (Louisiane, XIXᵉ siècle), « Le Gentilhomme pirate » ; 🎨 référence *One Piece* : Laffitte.
 - Hoplite spartiate
 - Légionnaire romain
