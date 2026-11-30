@@ -124,6 +124,8 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 ## Généraux épiques
 
+- Che Guevara (Argentine et Cuba, XXᵉ siècle), « Guerrillero Heroico » (titre de sa photo la plus célèbre)
+  - Lore : médecin argentin devenu guérillero. Il débarque à Cuba avec Fidel Castro en 1956 (82 hommes, une vingtaine de survivants). À Santa Clara (1958), avec environ 300 guérilleros, il fait dérailler un train blindé au bulldozer et prend la ville face à des milliers de soldats : le dictateur Batista s'enfuit. Côté sombre : il fait exécuter des dizaines d'opposants à la prison de La Cabaña. Capturé et exécuté en Bolivie en 1967 ; son visage est devenu l'une des images les plus reproduites au monde.
 - Jebe (Mongolie, XIIIᵉ siècle), « La Flèche »
   - Lore : archer ennemi qui blesse Gengis Khan d'une flèche (1201). Capturé, il avoue : « Si tu me tues, je ne serai qu'une tache de sang ; si tu m'épargnes, je te servirai. » Gengis l'épargne et le rebaptise Jebe, « la pointe de flèche ». L'un des « Quatre Chiens » : il conquiert les Kara-Khitaï et fait avec Subötaï le grand raid autour de la Caspienne (victoire de la Kalka, 1223). Liens : Gengis Khan, Subötaï, Jelme.
 - Jelme (Mongolie, XIIᵉ-XIIIᵉ siècle), « Celui qui a sauvé le Khan »
