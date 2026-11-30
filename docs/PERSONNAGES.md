@@ -71,6 +71,8 @@ Les fiches remplies sont dans le jeu (onglet **Fiches**), fichier de référence
 
 ## Raretés
 
+- ✅ **30 généraux légendaires au maximum** (décision d'Ayoub, 30/11) : pour en monter un nouveau, il faut en descendre un.
+
 Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 
 ## Généraux légendaires
@@ -112,8 +114,6 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
   - Surnom : tiré de sa phrase célèbre « Je préfère trahir le monde plutôt que le monde me trahisse ».
   - ✅ Animation d'obtention : raconter l'expression chinoise « Quand on parle de Cao Cao, Cao Cao arrive » (l'équivalent de « quand on parle du loup »), tant il était redouté.
   - Lore : seigneur de guerre des Trois Royaumes. À Guandu (200), il bat Yuan Shao, à la tête d'une armée bien plus nombreuse, en brûlant ses réserves de vivres, puis il unifie tout le nord de la Chine. Battu à la Falaise rouge (208). Aussi grand poète. Phrase célèbre (rapportée par une source tardive) : « Je préfère trahir le monde plutôt que le monde me trahisse. » Liens : Guan Yu (qu'il laisse partir), Lü Bu (qu'il fait exécuter), Xu Chu et Dian Wei (ses gardes du corps), Liu Bei (son rival).
-- Hulagu (Mongols, XIIIᵉ siècle), « Le Destructeur de Bagdad » (✅ surnom provisoire)
-  - Tyran du lore (difficulté 7) : rareté Légendaire selon sa difficulté (26/11).
 
 - Cléopâtre (Égypte, Iᵉʳ siècle av. J.-C.), « La Reine des rois » (titre que lui donne Marc Antoine en 34 av. J.-C.)
   - Exception à la règle « pas de pharaons », décidée par Ayoub.
@@ -122,8 +122,57 @@ Commun · Rare · Épique · Légendaire · **Sous les Cieux** (la plus haute).
 - Gwanggaeto le Grand (Damdeok, Corée, IVᵉ-Vᵉ siècle), « Celui qui a élargi le territoire » (sens de son nom de règne)
   - Lore : roi de Goguryeo à 18 ans, mort à 39. En une vingtaine d'années, il fait de Goguryeo le plus grand empire de l'histoire coréenne (Mandchourie, victoires sur Baekje, les Yan et les Khitans) ; en 400, il envoie 50 000 hommes chasser les envahisseurs venus du Japon. Ses exploits sont gravés sur une stèle de plus de 6 m, toujours debout. Force signature : la cavalerie lourde cuirassée. Lien : Yi Sun-sin, Cheok Jun-gyeong (Corée).
 
+- Cyrus le Grand (Perse, VIᵉ siècle av. J.-C.), « Le Roi des quatre coins du monde » (son vrai titre)
+  - Lore : il fonde l'empire perse, le premier grand empire du monde, de l'Asie centrale à la Méditerranée. Il prend Babylone et libère les peuples déportés, dont les Juifs.
+- Soliman le Magnifique (Empire ottoman, XVIᵉ siècle), « Le Magnifique » (« Le Législateur » pour les Turcs)
+  - Lore : l'empire ottoman à son sommet : il prend Belgrade, Rhodes, écrase la Hongrie à Mohács (1526) et assiège Vienne. Lien : Barberousse (son amiral).
+- Frédéric le Grand (Prusse, XVIIIᵉ siècle), « Le Vieux Fritz »
+  - Lore : pendant la guerre de Sept Ans, il tient tête seul à l'Autriche, la France et la Russie réunies. À Leuthen (1757), il bat une armée deux fois plus nombreuse. Napoléon s'est recueilli sur sa tombe.
+- Arminius (Germanie, Iᵉʳ siècle), « Le Libérateur de la Germanie » (mots de l'historien romain Tacite)
+  - Lore : officier formé par Rome, il trahit Rome : en l'an 9, il attire trois légions dans la forêt de Teutobourg et les anéantit (environ 15 000 soldats). Auguste aurait crié : « Varus, rends-moi mes légions ! »
+- Jean III Sobieski (Pologne, XVIIᵉ siècle), « Le Lion de Léchistan » (surnom donné par les Ottomans)
+  - Lore : en 1683, il sauve Vienne assiégée par les Ottomans en lançant la plus grande charge de cavalerie de l'histoire, celle des hussards ailés.
+- Alp Arslan (Turcs seldjoukides, XIᵉ siècle), « Le Lion héroïque » (sens de son nom)
+  - Lore : à Manzikert (1071), il écrase l'armée byzantine et capture l'empereur Romain IV en personne, puis le relâche. Cette victoire ouvre l'Anatolie aux Turcs.
+- Tokugawa Ieyasu (Japon, XVIᵉ-XVIIᵉ siècle), « Le Vieux Tanuki » (son vrai surnom, pour sa ruse)
+  - Lore : otage enfant, battu par Takeda Shingen (il se fait peindre terrorisé pour ne pas oublier la leçon), il attend son heure trente ans, gagne Sekigahara (1600), devient shogun et fonde 265 ans de paix. Liens : Oda Nobunaga, Takeda Shingen, Sanada Yukimura (rival).
+- Tipu Sultan (Inde, XVIIIᵉ siècle), « Le Tigre de Mysore »
+  - Lore : il bat plusieurs fois les Britanniques avec des roquettes à tube de fer, ancêtres des roquettes modernes. Il meurt l'épée à la main en défendant sa capitale (1799).
+
 ## Généraux épiques
 
+- Zhou Yu (Chine, IIᵉ-IIIᵉ siècle), « Le Maître de la Falaise rouge »
+  - Lore : il écrase la flotte de Cao Cao par le feu à la Falaise rouge (208). Frère d'armes de Sun Ce. Liens : Sun Ce, Cao Cao, Zhuge Liang.
+- Sima Yi (Chine, IIIᵉ siècle), « Le Loup aux aguets » (la légende dit qu'il pouvait tourner la tête comme un loup)
+  - Lore : le grand rival de Zhuge Liang, qu'il use par la patience ; ses descendants fondent la dynastie Jin. Lien : Zhuge Liang.
+- Sun Ce (Chine, IIᵉ siècle), « Le Petit Conquérant » (son vrai surnom)
+  - Lore : fils de Sun Jian, il conquiert tout le sud-est de la Chine en quelques années, se bat au corps à corps avec Taishi Ci et meurt à 25 ans d'une flèche au visage. Liens : Zhou Yu, le sceau impérial.
+- Date Masamune (Japon, XVIᵉ-XVIIᵉ siècle), « Le Dragon borgne » (son vrai surnom)
+  - Lore : borgne depuis l'enfance (la variole), il se taille un fief immense dans le nord du Japon. Détail signature : le casque au croissant de lune. Lien : Mogami Yoshiaki (son oncle).
+- Shimazu Yoshihiro (Japon, XVIᵉ siècle), « Le Démon Shimazu » (son vrai surnom)
+  - Lore : à Sekigahara (1600), encerclé avec 1 500 hommes par 80 000 ennemis, il charge à travers l'armée ennemie plutôt que de fuir ; environ 80 survivent.
+- William Wallace (Écosse, XIIIᵉ siècle), « Le Gardien de l'Écosse » (son vrai titre)
+  - Lore : il écrase les Anglais à Stirling Bridge (1297), est battu à Falkirk, trahi et exécuté à Londres (1305), sans avoir jamais juré fidélité au roi d'Angleterre. Inspire le film *Braveheart*.
+- Boudicca (Bretagne romaine, Iᵉʳ siècle), « La Reine qui brûla Londres »
+  - Lore : reine des Icènes, elle soulève les Bretons contre Rome et rase Londinium (Londres), Camulodunum et Verulamium avant d'être vaincue.
+- Charles XII (Suède, XVIIIᵉ siècle), « Le Météore du Nord »
+  - Lore : roi à 15 ans, il bat le Danemark, la Pologne et la Russie (Narva, 1700, à un contre quatre) ; réfugié chez les Ottomans, il se barricade avec une quarantaine d'hommes contre des milliers de soldats.
+- Étienne le Grand (Moldavie, XVᵉ siècle), « Le Rempart de Moldavie »
+  - Lore : à Vaslui (1475), avec environ 40 000 hommes, il écrase 120 000 Ottomans.
+- Matthias Corvin (Hongrie, XVᵉ siècle), « Le Roi Corbeau » (le corbeau de son blason)
+  - Lore : fils de Jean Hunyadi, il crée l'« Armée noire », l'une des premières armées professionnelles d'Europe, et prend Vienne (1485). Lien : Jean Hunyadi (son père).
+- Youssef ibn Tachfine (Maroc, XIᵉ siècle), « Le Fondateur de Marrakech »
+  - Lore : fondateur de l'empire almoravide ; il écrase le roi de Castille à Zallaqa (1086).
+- Cetshwayo (royaume zoulou, XIXᵉ siècle), « Le Vainqueur d'Isandlwana »
+  - Lore : son armée anéantit une colonne britannique à Isandlwana (1879), la pire défaite de l'armée britannique face à un peuple colonisé. Lien : Shaka Zulu.
+- Qutuz (sultanat mamelouk, XIIIᵉ siècle), « Celui qui a arrêté les Mongols »
+  - Lore : à Aïn Djalout (1260), avec Baybars, il bat pour la première fois une armée mongole en bataille rangée. Liens : Baybars, Hulagu.
+- Ranjit Singh (Pendjab, XIXᵉ siècle), « Le Lion du Pendjab » (son vrai surnom)
+  - Lore : borgne, il unifie les Sikhs et fonde un empire que les Britanniques n'osent pas attaquer de son vivant.
+- Sitting Bull (Lakotas, XIXᵉ siècle), « Le Taureau assis » (sens de son nom)
+  - Lore : chef spirituel et guerrier, il rassemble les tribus qui écrasent Custer à Little Bighorn (1876). Lien : Crazy Horse.
+- Hulagu (Mongols, XIIIᵉ siècle), « Le Destructeur de Bagdad » (✅ surnom provisoire)
+  - Tyran du lore (difficulté 7). D'abord Légendaire selon sa difficulté (26/11), descendu en Épique par Ayoub (30/11) pour garder 30 légendaires au maximum.
 - Ching Shih (Chine, XIXᵉ siècle), « La Reine des pirates »
   - Lore : ancienne prostituée de Canton, elle prend la tête de la flotte de son mari pirate à sa mort et commande jusqu'à 70 000 pirates. Elle bat la marine chinoise, les Portugais et les Britanniques ; l'empire finit par lui offrir l'amnistie. Elle meurt libre et riche, à 69 ans.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas de lien clair connu : à trouver).
@@ -283,6 +332,10 @@ Deux généraux invaincus, absents de la légende des 7. ✅ **Pas uniques, mais
   - Lore : le héros le plus fort de la mythologie grecque. Il étrangle des serpents au berceau, puis accomplit douze travaux impossibles : il tue le lion de Némée à mains nues (et porte sa peau en armure), l'hydre de Lerne aux têtes qui repoussent, nettoie les écuries d'Augias en détournant deux fleuves, ramène Cerbère des Enfers. Personnage de mythe (comme Achille), pas de dimension religieuse mise en avant. Détail signature : la peau de lion et la massue.
 - Gilgamesh (roi d'Uruk, Mésopotamie, vers 2700 av. J.-C.), « Le Père de la fiction » (héros du plus vieux grand récit de l'humanité)
   - Lore : héros du plus vieux grand récit de l'humanité. Roi tyrannique et surpuissant, il se lie d'amitié avec l'homme sauvage Enkidu ; ensemble, ils tuent le géant Humbaba et le Taureau céleste. À la mort d'Enkidu, il part chercher l'immortalité au bout du monde, rencontre Utnapishtim, survivant du Déluge, obtient la plante de jeunesse… qu'un serpent lui vole. 💡 Piste de lore : sa tombe aurait été repérée à Uruk en 2003, et des rumeurs parlent d'une tentative de le ressusciter. Lien : Hercule, Achille (héros antiques).
+- Sanada Yukimura (Japon, XVIᵉ-XVIIᵉ siècle), « Le Meilleur Guerrier du Japon » (日本一の兵, surnom donné par ses ennemis)
+  - Lore : au siège d'Osaka (1615), il charge le quartier général de Tokugawa Ieyasu et le force à fuir, puis meurt épuisé le jour même. Détail signature : l'armure rouge. Lien : Tokugawa Ieyasu (rival).
+- Yamato Takeru (Japon, légende), « Le Brave du Yamato » (son vrai nom, donné par l'ennemi qu'il tue)
+  - Lore : prince légendaire ; déguisé en femme, il tue les frères Kumaso ; encerclé dans une plaine en feu, il fauche l'herbe avec l'épée Kusanagi, l'un des trois trésors sacrés du Japon. Son âme s'envole en oiseau blanc. Lien : Yamato (*One Piece*, clin d'œil).
 - Cristiano Ronaldo, « El Bicho »
 - Lionel Messi, « La Pulga »
 - Muhammad Ali, « The Greatest »
@@ -313,6 +366,23 @@ Raretés : rare et épique (environ 30 épiques). Les guerriers mystiques sont a
 - Hua Mulan (Chine, légende, IVᵉ-VIᵉ siècle), « Ni vue ni connue »
   - Lore : personnage de légende (la *Ballade de Mulan*). Elle se fait passer pour un homme pour partir à la guerre à la place de son vieux père, se bat douze ans sans qu'aucun camarade ne découvre qu'elle est une femme, refuse tous les honneurs de l'empereur et rentre chez elle sur un chameau. 💡 Capacité possible : déguisement / infiltration (invisible dans le brouillard de guerre).
 - Lagertha, « La Skjaldmö »
+- Zhao Yun (Chine, IIᵉ-IIIᵉ siècle), « Le Dragon de Changban »
+  - Lore : à Changban (208), il traverse seul l'armée de Cao Cao, le fils de son seigneur dans les bras (récit embelli par le roman). Liens : Guan Yu, Zhang Fei, Cao Cao.
+- Dian Wei (Chine, IIᵉ siècle), « Celui qui tint la porte »
+  - Lore : garde du corps de Cao Cao ; à Wancheng (197), il tient seul une porte pour couvrir sa fuite et meurt debout. Liens : Cao Cao, Xu Chu, Benkei.
+- Xu Chu (Chine, IIᵉ-IIIᵉ siècle), « Le Tigre fou » (son vrai surnom)
+  - Lore : garde du corps de Cao Cao ; il le sauve en le protégeant des flèches avec une selle d'une main tout en ramant de l'autre. Liens : Cao Cao, Dian Wei.
+- Saitō Hajime (Japon, XIXᵉ siècle), « Le Loup de Mibu » (surnom des Shinsengumi)
+  - Lore : capitaine de la 3ᵉ unité des Shinsengumi, espion infiltré chez les traîtres, puis policier qui combat les derniers samouraïs. Lien : Okita Sōji.
+- Leo Major (Canada, XXᵉ siècle), « Le Borgne de Zwolle »
+  - Lore : borgne, il libère presque seul la ville de Zwolle (1945) en une nuit, en faisant croire aux Allemands à une attaque massive.
+- Jack Churchill (Royaume-Uni, XXᵉ siècle), « Mad Jack » (son vrai surnom)
+  - Lore : il part à la Seconde Guerre mondiale avec une épée écossaise, un arc et une cornemuse ; dernier tué connu à l'arc, il capture 42 Allemands à l'épée.
+- Adrian Carton de Wiart (Royaume-Uni, XXᵉ siècle), « Le Soldat immortel »
+  - Lore : il perd un œil et une main (il s'arrache lui-même les doigts), est blessé au moins huit fois, survit à deux accidents d'avion et tente de s'évader d'un camp à plus de 60 ans.
+- William Kidd (Écosse, XVIIᵉ siècle), « Le Capitaine Kidd »
+  - Lore : chasseur de pirates devenu pirate, pendu à Londres en 1701 ; son trésor caché n'a jamais été retrouvé.
+  - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré : Eustass Kid.
 - Olivier Levasseur, « La Buse » (France, XVIIIᵉ siècle)
   - Lore : pirate de l'océan Indien. Sur l'échafaud (1730), il aurait jeté un cryptogramme dans la foule en criant « Mon trésor à qui saura le comprendre ! ». On cherche encore ce trésor. 💡 Lien avec les trésors et l'archéologue.
   - 🎨 Illustration : glisser une référence au personnage de *One Piece* qu'il a inspiré (pas de lien clair connu : à trouver).
@@ -350,6 +420,7 @@ Raretés : rare et épique (environ 30 épiques). Les guerriers mystiques sont a
 
 ### Rares
 
+- Jean Lafitte (Louisiane, XIXᵉ siècle), « Le Gentilhomme pirate » ; 🎨 référence *One Piece* : Laffitte.
 - Hoplite spartiate
 - Légionnaire romain
 - Berserker viking
