@@ -74,7 +74,13 @@ C'est l'outil qui manquait pour reproduire la pose d'Escanor ou celle du croquis
 - Le texte doit **décrire la même pose** que l'image (`raising one arm, from below`…), sinon les deux se contredisent.
 - Variante plus précise pour les corps : OpenPose (demande d'installer un préprocesseur, à voir plus tard).
 
-## 6. Plus tard
+## 6. Où on en est (carte d'Hannibal, 1er décembre)
+
+- Workflow : modèle SDXL simple + ControlNet anytest (pose de Gojo bras ouverts, image élargie en paysage), strength 0,8, end_percent 0,5, batch 1.
+- Obtenu : un humain dans la bonne pose, une rue romaine. Manque : la menace, le dessin fini, l'épée carthaginoise.
+- **Prochaine séance** : (1) steps 30, dpmpp_2m / karras, cfg 5,5 ; (2) deuxième passe (agrandir puis repasser, hires fix) ; (3) LoRA de style seinen ou de détails (Ayoub envoie la liste de ses LoRA) ; (4) l'épée par inpainting.
+
+## 7. Plus tard
 
 - **IPAdapter** : donner une image de référence pour garder le même visage ou le même style sur toutes les cartes d'un personnage.
 - **Prompt régional** : décrire séparément la gauche et la droite de l'image (ex. Hannibal à gauche, l'ennemi minuscule à droite). Demande une extension.

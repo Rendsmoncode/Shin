@@ -22,6 +22,9 @@ Objectif : que l'image sorte **exactement** comme voulu, du premier coup ou en t
 - Modèle : un checkpoint **Illustrious** (6,46 Go) + des LoRA Illustrious.
 - ControlNet : **ControlNetXL « 2vXpSwA7 anytest_v4 »** (Civitai). Il prend directement une image ou un croquis, **sans préprocesseur**.
 - Vidéo (Wan) : pas sur ce PC, sur une carte louée.
+- **Toujours sur secteur** : sur batterie, le PC a planté (écran « Votre PC a rencontré un problème ») au premier essai ControlNet. Avec ControlNet : `taille_du_lot` (batch) **1**, Chrome fermé.
+- Faire **Ctrl + S** dès qu'un bloc est ajouté : après le plantage, ComfyUI n'a rien rouvert et le workflow était perdu.
+- Au démarrage, l'appli s'ouvre sur un accueil (« Welcome ») : attendre la fin de « Starting… » puis cliquer sur la carte **ComfyUI**. Ne pas lancer de mise à jour en pleine séance.
 
 ## 2. Compatibilité d'un fichier avant téléchargement
 
@@ -88,9 +91,9 @@ Ajouts selon le besoin :
 | Bloc | Réglage | Valeur |
 |---|---|---|
 | Image latente vide (*Empty Latent Image*) | taille | 1344 × 768 (paysage) ; 768 × 1344 (vertical) ; `batch_size` 4 pour comparer |
-| KSampler | steps | 28 à 30 |
+| KSampler | steps | 30 (à 20, le dessin est bâclé) |
 | KSampler | cfg | 5 (4,5 à 6) |
-| KSampler | sampler / scheduler | euler_ancestral / normal |
+| KSampler | sampler / scheduler | dpmpp_2m / karras (plus net) ; euler_ancestral / normal (plus doux) |
 | KSampler | control_after_generate | **fixed** dès qu'une image est bonne |
 | Charger LoRA (*Load LoRA*) | strength_model / strength_clip | 0,6 à 0,8 |
 | Appliquer ControlNet (*Apply ControlNet*) | strength | 0,7 à 0,9 (anytest) ; jusqu'à 1,2 si la pose n'est pas suivie ; > 1,5 = défauts |
@@ -104,7 +107,17 @@ Branchement à décrire **un bloc à la fois** :
 3. Double-clic → **Appliquer ControlNet** (*Apply ControlNet*).
 4. Relier : texte positif → `positive` ; texte négatif → `negative` ; modèle ControlNet → `control_net` ; image → `image` ; sortie VAE du checkpoint → `vae` (si l'entrée existe).
 5. Relier les sorties `positive` / `negative` d'Appliquer ControlNet aux entrées `positive` / `negative` du KSampler (à la place des anciens fils).
-6. Image de référence : même orientation que l'image voulue (paysage si on génère en 1344 × 768), sinon recadrer avant.
+6. Image de référence : même orientation que l'image voulue. Sinon ComfyUI coupe le haut et le bas. Pour une image en hauteur, ajouter entre « Charger image » et « Appliquer ControlNet » le bloc **« Rembourrage d'image pour la peinture extérieure »** (*Pad Image for Outpainting*, chercher « pad »). En français, l'ordre des cases est **gauche, haut, droite, bas**. Ajout de chaque côté = (hauteur × 1,75 − largeur) / 2 (ex. 736 × 1224 → 704 à gauche et 704 à droite).
+7. L'entrée `vae` d'Appliquer ControlNet reste **vide** avec anytest (SDXL).
+
+**Leçons de la carte d'Hannibal (pose de Gojo, 1er décembre)** :
+- ControlNet recopie aussi la **silhouette des cheveux** de la référence (pointes de Gojo, puis tête en flammes). Avec end_percent **0,5**, la pose reste et la tête est redessinée librement.
+- Des tags de feu près du personnage le transforment en **démon** ou en torche. Mettre le feu « in background », pondérer `(fire:0.8)`, et en négatif `fire on head, flaming hair, burning body` et `demon, horns, wings, red skin, glowing eyes`.
+- Un objet que le modèle ne connaît pas (falcata) : le **décrire** (`short curved sword planted in ground beside him`) et interdire les autres (`longsword, katana, multiple swords`).
+- « Ruines, temple, colonnes » donne des cathédrales : décrire une **rue de ville romaine** (`roman houses, red tile roofs, stone arches`) et interdire `cathedral, church, gothic`.
+- `face in shadow` efface tout le visage ; `shadow over eyes` garde un visage menaçant.
+- **Ne pas tout corriger d'un coup** : en retirant le feu et l'ombre, la nuit et la menace sont parties aussi. Garder les tags d'ambiance (`night, red sky, dark, high contrast`) et `(daylight, blue sky:1.4)` en négatif.
+- Le visage d'anime générique et le dessin « pas fini » viennent du checkpoint : la solution est la deuxième passe (hires fix) et un LoRA de style ou de détails, pas le texte.
 
 Si la pose n'est pas respectée : monter strength (0,9 → 1,1), ou end_percent (0,8 → 1). Si l'image est raide, copie trop la référence ou perd le style : baisser end_percent (0,5), ou strength (0,6).
 
