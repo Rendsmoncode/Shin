@@ -1,0 +1,138 @@
+---
+name: comfyui-prompts
+description: Rédige les prompts et les réglages ComfyUI (modèle Illustrious + LoRA + ControlNet, en local sur le PC d'Ayoub) pour les visuels du jeu Shin, surtout les cartes et animations d'attaque spéciale et les portraits. À utiliser dès que l'utilisateur veut générer ou corriger une image dans ComfyUI, parle de checkpoint, LoRA, ControlNet, KSampler, seed, pose à copier, ou se plaint qu'une image « fait IA », n'a pas la bonne pose, le bon cadrage ou la bonne ambiance. Ne couvre pas les sprites du champ de bataille (skill style-visuel, Gemini).
+---
+
+# Prompts ComfyUI pour Shin
+
+Objectif : que l'image sorte **exactement** comme voulu, du premier coup ou en très peu d'essais. Guide de fond et sources : `docs/COMFYUI.md`. Règles des cartes d'attaque : `docs/PERSONNAGES.md`, section « Cartes d'attaque spéciale ».
+
+## 0. Comment parler à l'utilisateur (obligatoire)
+
+- Ayoub n'est pas développeur et découvre ComfyUI. **Une seule étape par message** quand il manipule le logiciel, puis attendre sa photo. Jamais cinq blocs à régler d'un coup.
+- Le logiciel est **en français** : donner le nom français du bloc, avec l'anglais entre parenthèses (« Image latente vide (*Empty Latent Image*) »).
+- Les textes de prompt restent **en anglais**, dans un bloc de code prêt à copier.
+- Ne jamais proposer de télécharger un modèle sans vérifier sa compatibilité (section 2) ni sans dire sa taille.
+- Ne pas inventer un nom de menu : si on ne sait pas où est un bouton, demander une photo.
+
+## 1. Le matériel (fixe)
+
+- HP Victus 15, **RTX 4050 Laptop 6 Go**, 16 Go de RAM (souvent pleine : faire fermer les autres applications).
+- ComfyUI Desktop. Dossiers : `%LOCALAPPDATA%\Comfy-Desktop\ComfyUI-Shared\models\` → `checkpoints`, `loras`, `controlnet`. Images produites : `...\ComfyUI-Shared\output`.
+- Modèle : un checkpoint **Illustrious** (6,46 Go) + des LoRA Illustrious.
+- ControlNet : **ControlNetXL « 2vXpSwA7 anytest_v4 »** (Civitai). Il prend directement une image ou un croquis, **sans préprocesseur**.
+- Vidéo (Wan) : pas sur ce PC, sur une carte louée.
+
+## 2. Compatibilité d'un fichier avant téléchargement
+
+Sur la page Civitai, vérifier :
+1. **Base Model = Illustrious** (ou NoobAI). Refuser SDXL 1.0 d'origine, Pony, Flux, Krea, Z-Image, Qwen, Anima.
+2. **VRAM « rec » ≤ 8 Go** pour un checkpoint.
+3. Type : **Checkpoint** (2 à 7 Go) → `checkpoints` ; **LoRA** (10 à 300 Mo) → `loras` ; ControlNet → `controlnet`.
+4. Pour un LoRA : noter ses **mots déclencheurs** (*trigger words*) et sa **force conseillée**.
+
+## 3. Les règles artistiques du jeu (à respecter dans chaque prompt)
+
+- Style **anime / manga** ; manga seinen (Vagabond, Berserk) pour les personnages sombres. Jamais photo, 3D ou peinture.
+- Format **paysage 16:9** pour les cartes d'attaque (1344 × 768). Garder le **bas de l'image assez simple** : la bande avec le nom de l'attaque se pose dessus.
+- Le personnage est **statique ou saisi sur un coup net**, jamais en mouvement flou, jamais simplement planté de face : une vraie posture avec de la **prestance**.
+- On doit **lire son caractère** (domination, folie, supériorité). Pour les personnages sombres : image sombre, ombres, visage en partie caché ; le personnage peut être petit pour montrer l'ampleur de ce qu'il a fait.
+- Chaque personnage a **un pouvoir** (tableau dans `docs/PERSONNAGES.md`) : c'est l'effet autour de lui.
+- Animation prévue : le personnage est **en couleur**, puis tout passe **en noir et blanc** (encre) pendant l'attaque. Penser à produire les deux versions avec la même graine.
+- Corps et gore : silhouettes ou ombres, pas de blessures détaillées.
+
+## 4. Construire le prompt positif
+
+Tags Danbooru séparés par des virgules, **dans cet ordre** (le début pèse plus) :
+
+```
+[qualité], [nombre], [identité et physique], [tenue], [pose], [expression et regard], [cadrage], [pouvoir / effet], [décor], [éclairage et ambiance], [style], [mots déclencheurs du LoRA]
+```
+
+- Qualité : `masterpiece, best quality, amazing quality`
+- Nombre : `1boy, solo` (ou `1boy, 1other` avec un adversaire)
+- **Un tag = une idée concrète et visible.** Pas de phrases abstraites (« he decided to bury 400 000 men ») : traduire en éléments visibles (`mass grave, skeletons, standing at the edge, looking down, calm expression`).
+- Pondérer seulement l'essentiel : `(face in shadow:1.3)`, `(fire:0.8)`. Rester entre 0,6 et 1,5 ; au plus 3 ou 4 mots pondérés.
+- Pas plus d'environ 40 tags : au-delà, les derniers sont ignorés ou mélangés.
+- Quand ControlNet impose une pose, **décrire la même pose** dans le texte.
+
+**Banque de tags utiles**
+
+| Intention | Tags |
+|---|---|
+| Domination, supériorité | `from below, low angle, looking down, looking at viewer, arrogant, contemptuous, smug, menacing, intimidating, overwhelming presence` |
+| Échelle | `giant, tiny figure in foreground, from behind, scale contrast, wide shot` |
+| Visage caché | `face in shadow, shaded face, hair over eyes, glowing eyes` |
+| Postures | `arms spread, palms up, open hands, raising one arm, pointing up, arms crossed, sitting on throne, legs apart, leaning back, hand on chin, sword planted in ground, kneeling on one knee` |
+| Coup net | `mid-swing, sword raised overhead, after slash, slash effect` |
+| Encre manga (version N&B) | `monochrome, greyscale, ink, lineart, hatching, crosshatching, screentone, high contrast` |
+| Ambiance sombre | `dark, night, fog, dramatic lighting, rim light, backlighting, deep shadows` |
+| Effets | feu `fire, flames, embers` · glace `ice, frost, ice crystals` · vent `wind, swirling wind, dust` · foudre `lightning, electricity, sparks` · ronces `thorns, thorny vines` · sang `blood, blood pool` · ombre `darkness, black smoke, shadow tendrils` · aura `aura, dark aura` · lumière `light rays, holy light` · débris `debris, floating rocks, cracked ground` |
+
+## 5. Le prompt négatif
+
+Base (toujours) :
+```
+worst quality, low quality, blurry, bad anatomy, bad hands, extra fingers, text, watermark, signature
+```
+Ajouts selon le besoin :
+- moins « IA » : `3d, realistic, photo, glossy, smooth shading`
+- pas de lettres : `sound effects, katakana, speech bubble`
+- pas de nudité : `nsfw, nude`
+- pas de personnage féminin parasite : `1girl`
+- version noir et blanc : `color` ; version couleur : `monochrome, greyscale`
+- personnage trop souriant : `smile`
+
+## 6. Réglages
+
+| Bloc | Réglage | Valeur |
+|---|---|---|
+| Image latente vide (*Empty Latent Image*) | taille | 1344 × 768 (paysage) ; 768 × 1344 (vertical) ; `batch_size` 4 pour comparer |
+| KSampler | steps | 28 à 30 |
+| KSampler | cfg | 5 (4,5 à 6) |
+| KSampler | sampler / scheduler | euler_ancestral / normal |
+| KSampler | control_after_generate | **fixed** dès qu'une image est bonne |
+| Charger LoRA (*Load LoRA*) | strength_model / strength_clip | 0,6 à 0,8 |
+| Appliquer ControlNet (*Apply ControlNet*) | strength | 0,7 à 0,9 (anytest) ; jusqu'à 1,2 si la pose n'est pas suivie ; > 1,5 = défauts |
+| Appliquer ControlNet | start_percent / end_percent | 0 / 0,6 à 0,8 (la pose est fixée au début, le modèle finit les détails) |
+
+## 7. ControlNet : brancher et utiliser (à guider étape par étape)
+
+Branchement à décrire **un bloc à la fois** :
+1. Double-clic dans le vide → chercher **Charger le modèle ControlNet** (*Load ControlNet Model*) → choisir anytest_v4.
+2. Double-clic → **Charger une image** (*Load Image*) → choisir l'image de référence ou le croquis.
+3. Double-clic → **Appliquer ControlNet** (*Apply ControlNet*).
+4. Relier : texte positif → `positive` ; texte négatif → `negative` ; modèle ControlNet → `control_net` ; image → `image` ; sortie VAE du checkpoint → `vae` (si l'entrée existe).
+5. Relier les sorties `positive` / `negative` d'Appliquer ControlNet aux entrées `positive` / `negative` du KSampler (à la place des anciens fils).
+6. Image de référence : même orientation que l'image voulue (paysage si on génère en 1344 × 768), sinon recadrer avant.
+
+Si la pose n'est pas respectée : monter strength (0,9 → 1,1), ou end_percent (0,8 → 1). Si l'image est raide, copie trop la référence ou perd le style : baisser end_percent (0,5), ou strength (0,6).
+
+## 8. La méthode (toujours la proposer)
+
+1. Générer 4 images (`batch_size` 4) → garder la meilleure.
+2. Figer sa graine (`control_after_generate` = fixed).
+3. **Changer une seule chose** par essai, et dire laquelle.
+4. Version noir et blanc : même graine, remplacer les tags de couleur par ceux de l'encre.
+5. Enregistrer le workflow qui marche (Fichier → Enregistrer) et le réutiliser pour toutes les cartes.
+
+## 9. Diagnostic rapide
+
+| Problème | Correction |
+|---|---|
+| « Ça fait IA », trop lisse | négatif `3d, realistic, glossy, smooth shading` ; positif `ink, lineart, hatching` ; cfg plus bas (4,5) ; LoRA de style |
+| Mauvaise pose | ControlNet (le texte seul ne suffit pas) ; décrire la même pose dans le texte |
+| Lettres ou onomatopées | négatif `text, sound effects, katakana, speech bubble` |
+| Pas assez effrayant | `dark, deep shadows, face in shadow, menacing` ; personnage plus petit, décor plus présent |
+| Image déformée ou brûlée | cfg trop haut, LoRA trop fort (> 1), ControlNet > 1,5 |
+| Image fade ou floue | cfg trop bas, trop peu de steps |
+| Pas en paysage | Image latente vide 1344 × 768 |
+| Image noire ou erreur de mémoire | fermer les autres applications, `batch_size` 1, éviter plus de 2 LoRA |
+| Le LoRA n'a pas d'effet | vérifier sa famille (Illustrious) et ses mots déclencheurs |
+
+## 10. Format de réponse quand on donne un prompt
+
+1. Les changements de réglage, s'il y en a (un bloc à la fois si l'utilisateur débute).
+2. Le prompt positif dans un bloc de code.
+3. Le prompt négatif dans un bloc de code.
+4. Une phrase : ce qu'on teste avec cet essai et ce qu'on changera ensuite selon le résultat.

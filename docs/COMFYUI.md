@@ -1,6 +1,6 @@
 # ComfyUI : obtenir exactement l'image voulue
 
-Guide pratique pour générer les visuels du jeu (cartes d'attaque spéciale, portraits) avec ComfyUI sur le PC d'Ayoub (HP Victus, RTX 4050 6 Go, modèle Illustrious + LoRA).
+Guide pratique (le skill `comfyui-prompts` applique ces règles quand Claude rédige un prompt) pour générer les visuels du jeu (cartes d'attaque spéciale, portraits) avec ComfyUI sur le PC d'Ayoub (HP Victus, RTX 4050 6 Go, modèle Illustrious + LoRA).
 
 Dossiers (ComfyUI Desktop) : `%LOCALAPPDATA%\Comfy-Desktop\ComfyUI-Shared\models\` → `checkpoints`, `loras`, `controlnet`. Les images sortent dans `...\ComfyUI-Shared\output`.
 
@@ -69,8 +69,8 @@ C'est l'outil qui manquait pour reproduire la pose d'Escanor ou celle du croquis
 
 - Modèle choisi : **ControlNetXL « 2vXpSwA7 anytest_v4 »** (Civitai), dans `models\controlnet`. Il accepte directement une image ou un croquis, sans préparation.
 - Branchement : `Charger une image` → `Appliquer ControlNet` (entre le texte et le KSampler) avec `Charger le modèle ControlNet`.
-- **strength** : 0,6 à 0,9 (plus haut = pose plus fidèle, mais moins de liberté pour le style).
-- **end_percent** : 0,6 à 0,8 (ControlNet guide le début du dessin, puis laisse le modèle finir les détails : rendu plus naturel).
+- **strength** : 0,7 à 0,9 au départ, jusqu'à 1,2 si la pose n'est pas suivie ; au-delà de 1,5, défauts dans l'image.
+- **start_percent** 0 et **end_percent** : 0,6 à 0,8 (ControlNet guide le début du dessin, puis laisse le modèle finir les détails : rendu plus naturel).
 - Le texte doit **décrire la même pose** que l'image (`raising one arm, from below`…), sinon les deux se contredisent.
 - Variante plus précise pour les corps : OpenPose (demande d'installer un préprocesseur, à voir plus tard).
 
@@ -81,6 +81,10 @@ C'est l'outil qui manquait pour reproduire la pose d'Escanor ou celle du croquis
 - **Wan (vidéo)** : animer l'image finale (passage couleur → noir et blanc). Sur une carte louée, 6 Go ne suffisent pas.
 
 ## Sources
+
+- [ComfyUI — exemple ControlNet (doc officielle)](https://docs.comfy.org/tutorials/controlnet/controlnet)
+- [ComfyUI — bloc Apply ControlNet](https://docs.comfy.org/built-in-nodes/ControlNetApply)
+- [Guide ControlNet ComfyUI (Mintlify)](https://www.mintlify.com/Comfy-Org/ComfyUI/guides/controlnet)
 
 - [Bex — Prompting 101 / Illustrious guide](https://bextoper.github.io/bex-s-Stable-Diffusion-and-Illustrious-Guide/illustrious_guide)
 - [Comprehensive Guide of Illustrious XL (Tensor.art)](https://tensor.art/articles/831123524065191393)
