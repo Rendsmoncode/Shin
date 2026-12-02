@@ -86,7 +86,8 @@ C'est l'outil qui manquait pour reproduire la pose d'Escanor ou celle du croquis
 
 - Workflow : modèle SDXL simple + ControlNet anytest (pose de Gojo bras ouverts, image élargie en paysage), strength 0,8, end_percent 0,5, batch 1.
 - Obtenu : un humain dans la bonne pose, une rue romaine. Manque : la menace, le dessin fini, l'épée carthaginoise.
-- **Prochaine séance** : (1) steps 30, dpmpp_2m / karras, cfg 5,5 ; (2) deuxième passe (agrandir puis repasser, hires fix) ; (3) LoRA de style seinen ou de détails (Ayoub envoie la liste de ses LoRA) ; (4) l'épée par inpainting.
+- Déjà en place : steps 30, dpmpp_2m (le dessin reste bâclé malgré ça). Checkpoint Amanatsu gardé tant que la deuxième passe n'a pas été testée.
+- **Prochaine séance** : (1) vérifier scheduler karras et cfg 5,5 ; (2) deuxième passe (agrandir puis repasser, hires fix) ; (3) LoRA de style seinen ou de détails (Ayoub envoie la liste de ses LoRA) ; (4) l'épée par inpainting.
 
 ## 7. Plus tard
 
