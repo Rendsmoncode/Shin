@@ -36,6 +36,7 @@ Sur la page Civitai, vérifier :
 2. **VRAM « rec » ≤ 8 Go** pour un checkpoint.
 3. Type : **Checkpoint** (2 à 7 Go) → `checkpoints` ; **LoRA** (10 à 300 Mo) → `loras` ; ControlNet → `controlnet`.
 4. Pour un LoRA : noter ses **mots déclencheurs** (*trigger words*) et sa **force conseillée**.
+5. **Pas de copie d'un auteur précis** (décision d'Ayoub, 2 décembre) : refuser les LoRA et checkpoints « style de [artiste] » ou qui imitent un manga reconnaissable (Berserk, Vagabond…), et ne jamais mettre un nom d'artiste dans un prompt. Les styles généraux (encre sale, trait net, ombres profondes) sont acceptés. Pistes de checkpoints : GRIT-EYE v4, Kuro-Rok (à vérifier : base Illustrious, VRAM, réglages propres au modèle). Plus tard : un LoRA entraîné sur les dessins d'Ayoub.
 
 ## 3. Les règles artistiques du jeu (à respecter dans chaque prompt)
 
