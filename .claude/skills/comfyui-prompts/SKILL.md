@@ -36,7 +36,7 @@ Sur la page Civitai, vérifier :
 2. **VRAM « rec » ≤ 8 Go** pour un checkpoint.
 3. Type : **Checkpoint** (2 à 7 Go) → `checkpoints` ; **LoRA** (10 à 300 Mo) → `loras` ; ControlNet → `controlnet`.
 4. Pour un LoRA : noter ses **mots déclencheurs** (*trigger words*) et sa **force conseillée**.
-5. **Pas de copie d'un seul auteur à l'excès** (décision d'Ayoub, 2 décembre) : on peut s'inspirer de beaucoup de gens, mais aucun ne doit dominer. Refuser les LoRA et checkpoints « style de [artiste] ». Autorisé : un **mélange d'au moins 3 tags d'artistes Danbooru**, chacun à faible poids (0,3 à 0,6) et aucun nettement plus fort que les autres, plus des mots de style généraux. Vérifier que chaque tag existe sur Danbooru avant de le proposer. But : **une seule patte pour tous les personnages** (même checkpoint, mêmes réglages, mêmes mots de style), trouvée par une grille de test, puis verrouillée par un LoRA entraîné sur les images validées par Ayoub (et ses dessins).
+5. **Pas de vol ciblé** (décision d'Ayoub, 2 décembre) : refuser tout checkpoint, LoRA ou prompt qui vise **un artiste précis** (« style de Miura / Inoue », nom d'artiste dans le prompt, même mélangé). Accepté : un checkpoint général, appris sur beaucoup d'artistes sans en cibler un. But : **une seule patte pour tous les personnages** (même checkpoint, mêmes réglages, mêmes mots de style), plus tard verrouillée par un LoRA entraîné sur les images validées par Ayoub (et ses dessins).
 
 ## 3. Les règles artistiques du jeu (à respecter dans chaque prompt)
 
