@@ -76,6 +76,14 @@ C'est l'outil qui manquait pour reproduire la pose d'Escanor ou celle du croquis
 
 ## 6. Où on en est (carte d'Hannibal, 1er décembre)
 
+**Cahier des charges (demandes d'Ayoub, à vérifier avant chaque prompt) :**
+- Hannibal humain, musclé, méditerranéen (peau mate, barbe noire), pas un démon ; il **marche** ; pose bras ouverts paumes vers le haut (référence Gojo).
+- Visage sombre (dans l'ombre), aura menaçante, terrifiante, supériorité totale.
+- **Une seule** épée, carthaginoise (falcata), **plantée au sol** à côté de lui : il l'a lâchée pour massacrer à mains nues.
+- Rome en extérieur : rue et bâtiments romains ordinaires (pas de monuments connus obligatoires, **pas de cathédrales**), ville ravagée par les flammes et par son passage.
+- Ambiance sombre, de nuit. **Pas tout rouge** (le « ciel rouge » venait de Claude, pas d'Ayoub).
+- Style anime / manga seinen, dessin fini et détaillé, format paysage.
+
 - Workflow : modèle SDXL simple + ControlNet anytest (pose de Gojo bras ouverts, image élargie en paysage), strength 0,8, end_percent 0,5, batch 1.
 - Obtenu : un humain dans la bonne pose, une rue romaine. Manque : la menace, le dessin fini, l'épée carthaginoise.
 - **Prochaine séance** : (1) steps 30, dpmpp_2m / karras, cfg 5,5 ; (2) deuxième passe (agrandir puis repasser, hires fix) ; (3) LoRA de style seinen ou de détails (Ayoub envoie la liste de ses LoRA) ; (4) l'épée par inpainting.

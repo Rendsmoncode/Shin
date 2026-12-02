@@ -15,6 +15,9 @@ Objectif : que l'image sorte **exactement** comme voulu, du premier coup ou en t
 - Ne jamais proposer de télécharger un modèle sans vérifier sa compatibilité (section 2) ni sans dire sa taille.
 - Ne pas inventer un nom de menu : si on ne sait pas où est un bouton, demander une photo.
 
+- **Cahier des charges écrit** : chaque demande d'Ayoub pour une image est notée dans `docs/COMFYUI.md` (section de la carte) dès qu'il la donne. **Avant chaque prompt, relire la liste et vérifier que chaque point a son tag.** Ne jamais ajouter une ambiance ou un élément qu'il n'a pas demandé (ex. « ciel rouge ») sans le dire et demander.
+- **Être franc** : si une demande ne marchera pas avec l'outil (le texte ne sait pas faire, la carte graphique ne suffit pas, le checkpoint est la vraie limite), le dire tout de suite avec la meilleure alternative, au lieu d'essayer pour lui faire plaisir.
+
 ## 1. Le matériel (fixe)
 
 - HP Victus 15, **RTX 4050 Laptop 6 Go**, 16 Go de RAM (souvent pleine : faire fermer les autres applications).
