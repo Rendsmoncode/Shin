@@ -67,7 +67,7 @@ Illustrious a appris avec les **tags du site Danbooru** : il comprend mieux une 
 
 C'est l'outil qui manquait pour reproduire la pose d'Escanor ou celle du croquis d'Hannibal.
 
-- Modèle choisi : **ControlNetXL « 2vXpSwA7 anytest_v4 »** (Civitai), dans `models\controlnet`. Il accepte directement une image ou un croquis, sans préparation.
+- Modèle choisi : **ControlNetXL « 2vXpSwA7 anytest_v4 »** (Civitai), dans `models\controlnet`. Il accepte directement une image ou un croquis, sans préparation. **Il ne copie pas que la pose** : aussi les contours, la coiffure et un peu le trait de la référence. Pour la pose seule : OpenPose.
 - Branchement : `Charger une image` → `Appliquer ControlNet` (entre le texte et le KSampler) avec `Charger le modèle ControlNet`.
 - **strength** : 0,7 à 0,9 au départ, jusqu'à 1,2 si la pose n'est pas suivie ; au-delà de 1,5, défauts dans l'image.
 - **start_percent** 0 et **end_percent** : 0,6 à 0,8 (ControlNet guide le début du dessin, puis laisse le modèle finir les détails : rendu plus naturel).

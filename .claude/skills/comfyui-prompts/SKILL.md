@@ -23,7 +23,7 @@ Objectif : que l'image sorte **exactement** comme voulu, du premier coup ou en t
 - HP Victus 15, **RTX 4050 Laptop 6 Go**, 16 Go de RAM (souvent pleine : faire fermer les autres applications).
 - ComfyUI Desktop. Dossiers : `%LOCALAPPDATA%\Comfy-Desktop\ComfyUI-Shared\models\` → `checkpoints`, `loras`, `controlnet`. Images produites : `...\ComfyUI-Shared\output`.
 - Modèle : un checkpoint **Illustrious** (6,46 Go) + des LoRA Illustrious.
-- ControlNet : **ControlNetXL « 2vXpSwA7 anytest_v4 »** (Civitai). Il prend directement une image ou un croquis, **sans préprocesseur**.
+- ControlNet : **ControlNetXL « 2vXpSwA7 anytest_v4 »** (Civitai). Il prend directement une image ou un croquis, **sans préprocesseur**. **Attention : il ne copie pas que la pose** mais aussi les contours, la coiffure et un peu le type de trait de la référence (la coiffure de Gojo est devenue une tête en flammes). Pour copier **uniquement la pose** : OpenPose (squelette, extension à installer). Toujours le dire à Ayoub.
 - Vidéo (Wan) : pas sur ce PC, sur une carte louée.
 - **Toujours sur secteur** : sur batterie, le PC a planté (écran « Votre PC a rencontré un problème ») au premier essai ControlNet. Avec ControlNet : `taille_du_lot` (batch) **1**, Chrome fermé.
 - Faire **Ctrl + S** dès qu'un bloc est ajouté : après le plantage, ComfyUI n'a rien rouvert et le workflow était perdu.
@@ -40,7 +40,9 @@ Sur la page Civitai, vérifier :
 
 ## 3. Les règles artistiques du jeu (à respecter dans chaque prompt)
 
-- Style **anime / manga** ; manga seinen (Vagabond, Berserk) pour les personnages sombres. Jamais photo, 3D ou peinture.
+- Style **anime / manga**. « Seinen » = **le trait seulement** (proportions adultes, visages durs et détaillés, trait net et précis) ; le reste reste **fini, propre et en couleur**. Ne jamais traduire « seinen » par `hatching`, `sketch` ou `thick lineart` (rendu de brouillon). Jamais photo, 3D ou peinture.
+- **Recette du checkpoint d'abord** : avant le premier prompt avec un checkpoint, **demander à Ayoub** sa page Civitai (mots de qualité, négatif et réglages conseillés) et partir de là. Ne pas deviner.
+- Si un mot de la demande est ambigu (« seinen », « sombre »…), **demander** ce qu'il veut dire avant de le traduire en tags.
 - Format **paysage 16:9** pour les cartes d'attaque (1344 × 768). Garder le **bas de l'image assez simple** : la bande avec le nom de l'attaque se pose dessus.
 - Le personnage est **statique ou saisi sur un coup net**, jamais en mouvement flou, jamais simplement planté de face : une vraie posture avec de la **prestance**.
 - On doit **lire son caractère** (domination, folie, supériorité). Pour les personnages sombres : image sombre, ombres, visage en partie caché ; le personnage peut être petit pour montrer l'ampleur de ce qu'il a fait.
@@ -60,7 +62,7 @@ Tags Danbooru séparés par des virgules, **dans cet ordre** (le début pèse pl
 - Nombre : `1boy, solo` (ou `1boy, 1other` avec un adversaire)
 - **Un tag = une idée concrète et visible.** Pas de phrases abstraites (« he decided to bury 400 000 men ») : traduire en éléments visibles (`mass grave, skeletons, standing at the edge, looking down, calm expression`).
 - Pondérer seulement l'essentiel : `(face in shadow:1.3)`, `(fire:0.8)`. Rester entre 0,6 et 1,5 ; au plus 3 ou 4 mots pondérés.
-- Pas plus d'environ 40 tags : au-delà, les derniers sont ignorés ou mélangés.
+- Le texte est lu par paquets de **75 jetons** (*tokens*), pas 75 mots : un tag fait 1 à 10 jetons et chaque virgule compte. Viser **un seul paquet** : environ 25 à 30 tags courts. Au-delà, un 2e paquet est créé et pèse moins.
 - Quand ControlNet impose une pose, **décrire la même pose** dans le texte.
 
 **Banque de tags utiles**
