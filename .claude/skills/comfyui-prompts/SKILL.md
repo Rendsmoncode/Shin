@@ -63,6 +63,7 @@ Tags Danbooru séparés par des virgules, **dans cet ordre** (le début pèse pl
 - **Un tag = une idée concrète et visible.** Pas de phrases abstraites (« he decided to bury 400 000 men ») : traduire en éléments visibles (`mass grave, skeletons, standing at the edge, looking down, calm expression`).
 - Pondérer seulement l'essentiel : `(face in shadow:1.3)`, `(fire:0.8)`. Rester entre 0,6 et 1,5 ; au plus 3 ou 4 mots pondérés.
 - Le texte est lu par paquets de **75 jetons** (*tokens*), pas 75 mots : un tag fait 1 à 10 jetons et chaque virgule compte. Viser **un seul paquet** : environ 25 à 30 tags courts. Au-delà, un 2e paquet est créé et pèse moins.
+  - Chaque paquet est lu **séparément** : les mots d'un paquet ne se relient pas à ceux de l'autre (barbe sur le mauvais visage, feu sur l'épée), et le 2e pèse moins. Pour gagner de la place : (1) écrire court, **un seul mot fort par idée** (pas `dark, night, deep shadows, high contrast` à la fois) ; (2) laisser la pose à ControlNet et le style au LoRA ; (3) si un personnage demande beaucoup de détails, **2 paquets voulus** avec le bloc **Conditionnement (Concat)** (*Conditioning Concat*) : paquet 1 = personnage entier, paquet 2 = décor, lumière, style.
 - Quand ControlNet impose une pose, **décrire la même pose** dans le texte.
 
 **Banque de tags utiles**
