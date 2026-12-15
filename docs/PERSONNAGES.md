@@ -683,7 +683,7 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 | Jeanne d'Arc | ✅ Lumière, dans un style vitrail | blanc, or, couleurs de vitrail |
 | Jan Žižka | ✅ Feu noir | noir, braises rouges |
 | Bai Qi | ✅ La mort : immobile au bord de la fosse, on le voit décider d'enterrer 400 000 hommes vivants. Prestance, il se pense très au-dessus des autres, côté presque blasphématoire | noir, gris os, rouge sombre |
-| Saladin | à réfléchir (💡 soleil brûlant, ou sable du désert) | — |
+| Saladin | ✅ Le désert (Ayoub, 15/12) : un visuel impressionnant **en fond** (tempête de sable, dunes qui se soulèvent, soleil doré), ce n'est pas l'attaque elle-même : il se bat à l'épée | sable, or, ocre (proposition de Claude) |
 | Musashi | 💡 Le Vide (le dernier de ses « cinq anneaux ») | noir, blanc |
 | Sasaki Kojirō | 💡 Vent tranchant, hirondelles | bleu ciel, blanc |
 | Alexandre le Grand | 💡 Foudre (fils de Zeus selon sa légende) | or, bleu électrique |
