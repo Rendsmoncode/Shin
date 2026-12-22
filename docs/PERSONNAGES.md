@@ -19,7 +19,7 @@ Liste de travail des personnages du gacha. Stats et aptitudes à définir ensemb
 
 - ✅ Une animation d'obtention pour chacun des 7 Grands Généraux Sous les Cieux et des 2 généraux cachés.
 - ✅ Une animation d'obtention aussi pour les guerriers mystiques.
-- Pas d'animation propre à chaque personnage pour les attaques spéciales.
+- ✅ Chaque attaque spéciale aura sa propre animation (Ayoub, 22/12) : voir « Vidéos d'attaque spéciale » plus bas.
 - ✅ **Carte d'attaque spéciale** (Ayoub, 28/11) : à chaque attaque spéciale, une image façon carte apparaît à l'écran (le personnage en pleine attaque), avec le nom de l'attaque dans une **bande** en travers, comme dans Dokkan Battle. **Toutes** les attaques spéciales en ont une. Chaque personnage attaque avec **un pouvoir** (lumière, feu noir, vampire…) tiré de son histoire ou de sa légende. Détail plus bas : « Cartes d'attaque spéciale ».
 - 💡 Voix du narrateur (à décider après l'écriture du lore) : une voix de synthèse sous licence (ElevenLabs), dans l'esprit d'un narrateur épique. Pas d'imitation de la voix d'un vrai comédien sans son accord.
 
@@ -670,6 +670,17 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 ## De côté (à ressortir si besoin)
 
 - ✅ Les anciens « de côté » (Godefroy de Bouillon, Du Guesclin, le Grand Condé, Turenne, La Fayette, Davout, Guillaume le Conquérant, Wellington, Dessalines, Geronimo) sont entrés en généraux rares le 30/11.
+
+## Vidéos d'attaque spéciale
+
+✅ Décidé (Ayoub, 22/12). Remplace, pour les attaques spéciales, les règles du 28/11 « toutes les cartes restent en manga » et « pas de style d'art par époque ».
+
+- **Style libre selon le personnage** : l'objectif est que ce soit beau. Musashi est 100 % manga. D'autres peuvent s'ouvrir sur une référence à leur culture, puis basculer vers un autre style (réaliste, par exemple).
+- **Durée** : 20 à 30 s, car ces attaques sont rares. 💡 (Claude) 8 à 10 s pour les légendaires, et un bouton pour passer l'animation.
+- **Outil** : Kling 4.5. Écartés après essai : Happy Wan (lent, rendu trop « IA ») et LTX-2 (image figée).
+- 💡 **Méthode (Claude)** : un texte précis avec une seule action par plan, plus une image du personnage ; image de départ ou de fin seulement si besoin. Isekai (Higgsfield) à tester quand une scène existante convient.
+- 💡 **Élément commun à toutes (Claude)** : la bande avec le nom de l'attaque.
+- ✅ Shin reste privé, entre amis : il ne sortira jamais publiquement.
 
 ## Cartes d'attaque spéciale
 
