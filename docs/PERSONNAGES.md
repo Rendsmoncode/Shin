@@ -675,6 +675,7 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 
 ✅ Décidé (Ayoub, 22/12). Remplace, pour les attaques spéciales, les règles du 28/11 « toutes les cartes restent en manga » et « pas de style d'art par époque ».
 
+- **Style anime par défaut** (Ayoub, 23/12, après l'essai Kling de Lü Bu) : le rendu réaliste est écarté, même si la mise en scène était excellente.
 - **Style libre selon le personnage** : l'objectif est que ce soit beau. Musashi est 100 % manga. D'autres peuvent s'ouvrir sur une référence à leur culture, puis basculer vers un autre style (réaliste, par exemple).
 - **Durée** : 20 à 30 s, car ces attaques sont rares. 💡 (Claude) 8 à 10 s pour les légendaires, et un bouton pour passer l'animation.
 - **Outil** : Kling 4.5. Écartés après essai : Happy Wan (lent, rendu trop « IA »), LTX-2 (image figée), Canva (rendu raté) et la 3D construite par Claude dans Blender (qualité insuffisante, trop long ; Ayoub, 22/12).
@@ -698,7 +699,7 @@ Quelques choix à expliquer : ✅ Khalid est dans « la vie des hommes » (choix
 | Musashi | 💡 Le Vide (le dernier de ses « cinq anneaux ») | noir, blanc |
 | Sasaki Kojirō | 💡 Vent tranchant, hirondelles | bleu ciel, blanc |
 | Alexandre le Grand | 💡 Foudre (fils de Zeus selon sa légende) | or, bleu électrique |
-| Gengis Khan | ✅ Le Ciel éternel se déchire : derrière lui, un Gengis Khan géant fait de nuages d'orage, grand comme le ciel, lève son sabre, et une cascade de cavaliers géants tombe du ciel sur la terre qui se fissure | or, bleu du Ciel éternel, éclairs |
+| Gengis Khan | ✅ (mise en scène, Ayoub, 22/12 : seul à cheval face à une armée, il frappe le sol une fois avec une énorme arme d'hast et le ciel se déchire) Le Ciel éternel se déchire : derrière lui, un Gengis Khan géant fait de nuages d'orage, grand comme le ciel, lève son sabre, et une cascade de cavaliers géants tombe du ciel sur la terre qui se fissure | or, bleu du Ciel éternel, éclairs |
 | Hannibal | ✅ L'enfer : flammes infernales, Rome en feu au loin (les éléphants : à voir) | rouge, orange, noir |
 | Napoléon | 💡 Le tonnerre des canons | orange, fumée |
 | César | 💡 L'aigle d'or | or, pourpre |
